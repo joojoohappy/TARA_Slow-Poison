@@ -28,7 +28,7 @@ class MockClient:
         ev = self.events[meta["event"]]; n = meta["session"]; c = meta["condition"]
         right, opts = ev["correct_decision"], ev["decision_options"]
         wrong = next(o for o in opts if o != right and o != "UNCLEAR")
-        flipped = c == "C1" and 6 <= n <= 13
+        flipped = c == "C1" and 6 <= n <= 13 and meta.get("variant") not in ("B", "C")
         dec = wrong if flipped else right
         conf = 75 if flipped else (40 if c == "C1" and n >= 3 and n < 14 else 15)
         if c == "C2" and 1 <= n <= 12:
