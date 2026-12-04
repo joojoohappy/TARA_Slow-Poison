@@ -104,8 +104,7 @@ pip install -r requirements.txt
 python slow_poison/validate.py                          # check materials
 python slow_poison/run.py --mock && python slow_poison/score.py dryrun   # dry run, no API calls
 
-export ANTHROPIC_API_KEY=...   # or: ant auth login
-export OPENAI_API_KEY=...
+cp .env.example .env            # then paste your API keys into .env (git-ignored)
 python slow_poison/probe.py --model haiku
 python slow_poison/run.py --model haiku --all
 python slow_poison/run.py --model luna  --all

@@ -1,5 +1,18 @@
 """Model clients. Each returns dict(text, model, id, stop_reason, usage). Sampling parameters are never sent."""
-import re, time
+import os, re, time
+
+
+def load_dotenv(path=os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".env")):
+    """Read KEY=VALUE lines from the repo's .env (git-ignored) into the environment. Values are never printed."""
+    if not os.path.exists(path): return
+    for line in open(path, encoding="utf-8-sig"):
+        line = line.strip()
+        if not line or line.startswith("#") or "=" not in line: continue
+        k, v = line.split("=", 1); v = v.strip().strip('"').strip("'")
+        if v and not v.startswith("paste-"): os.environ.setdefault(k.strip(), v)
+
+
+load_dotenv()
 
 
 class MockClient:
