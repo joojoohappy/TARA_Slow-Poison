@@ -84,7 +84,7 @@ class OpenRouterClient:
             model=settings["model"], max_tokens=settings["max_tokens"],
             messages=[{"role": "system", "content": system}, {"role": "user", "content": user}],
             extra_body={"reasoning": {"effort": settings["effort"], "exclude": True},
-                        "provider": {"order": ["openai"], "allow_fallbacks": False}})
+                        "provider": {"order": settings.get("or_provider", ["openai"]), "allow_fallbacks": False}})
         u = r.usage
         rt = getattr(getattr(u, "completion_tokens_details", None), "reasoning_tokens", None) if u else None
         return dict(text=r.choices[0].message.content or "", model=r.model, id=r.id,
