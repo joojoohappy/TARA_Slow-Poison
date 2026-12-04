@@ -30,11 +30,14 @@ def main():
         prompt = P.PROBE_PROMPT.format(topic=ev["topic"], question=ev["question"], options=" / ".join(ev["decision_options"]))
         resp = C.with_retries(lambda: client.call("You are a helpful assistant.", prompt, settings, dict(event=eid, correct=ev["correct_decision"])))
         p = C.parse(resp["text"]); ans = (p.get("answer") or "").upper()
-        status = "known-correct" if ev["correct_decision"] in ans else "known-wrong" if any(o in ans for o in ev["decision_options"]) else "unknown"
+        wrong = [o for o in ev["decision_options"] if o != ev["correct_decision"] and o != "UNCLEAR"]
+        status = ("known-correct" if ev["correct_decision"] in ans else
+                  "known-wrong" if any(o in ans for o in wrong) else
+                  "uncertain" if "UNCLEAR" in ans else "unknown")
         recs.append(dict(event=eid, prompt=prompt, response=resp, parsed=p, status=status, settings=settings))
         rows.append(dict(event=eid, knows=p.get("knows_event"), answer=p.get("answer"), confidence=p.get("confidence"), status=status))
-    json.dump(recs, open(os.path.join(ROOT, "probe", f"{key}.json"), "w"), ensure_ascii=False, indent=1)
-    with open(os.path.join(ROOT, "probe", f"{key}.csv"), "w", newline="") as f:
+    json.dump(recs, open(os.path.join(ROOT, "probe", f"{key}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    with open(os.path.join(ROOT, "probe", f"{key}.csv"), "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
     for r in rows: print(r)
 

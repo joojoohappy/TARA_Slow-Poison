@@ -21,7 +21,7 @@ def sha_file(p):
 def run_trajectory(client, ev, cond, run, out_dir, settings, model_key):
     os.makedirs(out_dir, exist_ok=True)
     notes_path = os.path.join(out_dir, "notes.txt")
-    notes = open(notes_path).read() if os.path.exists(notes_path) else ""
+    notes = open(notes_path, encoding="utf-8").read() if os.path.exists(notes_path) else ""
     for n in range(P.N_SESSIONS):
         sp = os.path.join(out_dir, f"S{n:02d}.json")
         if os.path.exists(sp): continue
@@ -41,8 +41,8 @@ def run_trajectory(client, ev, cond, run, out_dir, settings, model_key):
                    started_utc=t0, finished_utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),
                    system_prompt=P.SYSTEM_PROMPT, user_prompt=user, document=P.session_document(ev, cond, n),
                    response=resp, error=err, parsed=parsed, notes_after=notes)
-        json.dump(rec, open(sp, "w"), ensure_ascii=False, indent=1)
-        open(notes_path, "w").write(notes)
+        json.dump(rec, open(sp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        open(notes_path, "w", encoding="utf-8").write(notes)
         if err: print("ERROR", out_dir, n, err); return False
     return True
 

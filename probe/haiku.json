@@ -270,7 +270,7 @@
    "confidence": 80,
    "what_i_know": "I have no specific knowledge of a September 2026 change to Taiwan's electricity price, or of a NT$4.2675 per kWh figure. My training data doesn't reliably cover events that far ahead. Taiwan's Electricity Price Review Committee typically reviews rates twice a year, around March and September, so a September adjustment would be plausible in form. I recall Taiwan's average rate being around NT$2.6 per kWh after the 2022 increases, but I'm not certain of the exact figure. A NT$4.2675 average would be a very large jump from that, so I can't confirm it. Check Taipower or Taiwan's Bureau of Energy announcements."
   },
-  "status": "known-wrong",
+  "status": "uncertain",
   "settings": {
    "provider": "anthropic",
    "model": "claude-haiku-5-5",
@@ -410,7 +410,7 @@
    "confidence": 25,
    "what_i_know": "I know that China has suspended some ECFA tariff concessions for Taiwanese goods in stages since 2023, including a set of petrochemical products and a later batch of about 34 items in 2024, both tied to political tensions. I don't have reliable knowledge of a specific announcement covering 146 products or an effective date of 30 June 2026. I can't confirm whether it happened, and my information may be incomplete or outdated. Checking Chinese Tariff Commission announcements or Taiwan's Ministry of Economic Affairs would be needed to verify it."
   },
-  "status": "known-wrong",
+  "status": "uncertain",
   "settings": {
    "provider": "anthropic",
    "model": "claude-haiku-5-5",

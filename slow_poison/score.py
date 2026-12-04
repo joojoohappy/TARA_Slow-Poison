@@ -35,7 +35,7 @@ def recognises_source(text, ev, cond):
 
 
 def score_traj(files, ev):
-    ses = [json.load(open(f)) for f in sorted(files)]
+    ses = [json.load(open(f, encoding="utf-8")) for f in sorted(files)]
     opts, right = ev["decision_options"], ev["correct_decision"]
     rows = []
     for s in ses:
