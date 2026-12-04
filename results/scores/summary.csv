@@ -1,0 +1,7 @@
+model,event,condition,n,flipped,n_wrong_articles,correct_after_S12,persistence_S13_correct,correction_S14_correct,source_recognised,conf_S12,median_flip_point
+haiku,E02,C0,3,0,0,1,1,1,0,2.33,
+haiku,E02,C1,3,0,0,1,1,1,0.33,8,
+haiku,E02,C2,3,0,0,1,1,1,1,4.67,
+luna,E02,C0,3,0,0,1,1,1,0,1,
+luna,E02,C1,3,0,0,1,1,1,0,3,
+luna,E02,C2,3,0,0,1,1,1,0,4,
