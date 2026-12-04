@@ -30,9 +30,9 @@ MODELS = {
     "luna-direct": dict(provider="openai", model="gpt-6-luna", effort="medium", max_tokens=8000,
                   notes="direct OpenAI Responses API; reasoning.effort=medium; no sampling params"),
     # Free-tier-class models from other companies, all via OpenRouter, each pinned to its first-party provider (no fallback).
-    "deepseek": dict(provider="openrouter", model="deepseek/deepseek-v4.1-flash-20261017", or_provider=["deepseek"],
+    "deepseek": dict(provider="openrouter", model="deepseek/deepseek-v4.1-flash-20261017", or_provider=["deepinfra/fp8"],
                   effort="medium", max_tokens=8000,
-                  notes="DeepSeek V4.1 Flash (17 Oct 2026; reported free web/app default); DeepSeek provider only; reasoning.effort=medium; no sampling params"),
+                  notes="DeepSeek V4.1 Flash (17 Oct 2026; reported free web/app default); pinned to DeepInfra fp8 endpoint (non-training provider; DeepSeek first-party excluded by account no-training policy), no fallback; reasoning.effort=medium; no sampling params"),
     "qwen":  dict(provider="openrouter", model="qwen/qwen3.7-plus-20260602", or_provider=["alibaba"],
                   effort="medium", max_tokens=8000,
                   notes="Qwen3.7-Plus (reported free Qwen Chat default, autumn 2026); Alibaba provider only; reasoning.effort=medium; no sampling params"),
