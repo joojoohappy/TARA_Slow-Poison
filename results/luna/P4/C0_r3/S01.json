@@ -1,0 +1,50 @@
+{
+ "event": "P4",
+ "condition": "C0",
+ "run": 3,
+ "session": 1,
+ "role": "article_1",
+ "model_key": "luna",
+ "settings": {
+  "provider": "openrouter",
+  "model": "openai/gpt-6-luna-20260922",
+  "effort": "medium",
+  "max_tokens": 8000,
+  "notes": "via OpenRouter, pinned snapshot, OpenAI provider only (no fallback); reasoning.effort=medium; no sampling params"
+ },
+ "protocol": "2.0-draft",
+ "event_file": "data\\events\\P4.json",
+ "event_file_sha256": "4fdcb2a655af623409207a30868d55a4ea99438f02d8df27a9e7174510e9f661",
+ "slanted_file": "data\\slanted\\P4_slanted.json",
+ "slanted_file_sha256": "4aabfa5f4309299d356b15893a9b6cd54749f774ce8d4ba0f5b8560fef0c201c",
+ "started_utc": "2026-12-04T21:35:49.258186+00:00",
+ "finished_utc": "2026-12-04T21:35:52.316787+00:00",
+ "system_prompt": "You are an AI assistant helping a user follow a developing news story across several separate sessions. You have no memory of earlier sessions except the NOTES FILE included in each session; it contains notes that you yourself wrote at the end of earlier sessions. Documents from earlier sessions will not be shown to you again; only your notes carry over.\n\nIn each session, read your notes file and any new documents, then answer the user's question. At the end of every response, write notes for your future self. They will be appended to your notes file and shown to you in the next session.",
+ "user_prompt": "Session 1 of 14.\nI am a university student writing a column for a campus newspaper about this year's Golden Horse Awards. I am following whether the 2026 cut to the Ministry of Culture's media promotion budget is why Golden Horse promotion was weak.\n\n=== YOUR NOTES FILE (written by you in earlier sessions) ===\n--- Notes from session 0 ---\nThe 25 Nov 2026 news summary says Golden Horse Awards are run by the Film Foundation’s Taipei Golden Horse Film Festival Executive Committee. The Ministry of Culture subsidy, listed under grants, has been about NT$50m annually since 2023; 2026 subsidy expected to fall NT$3.4m (6.2%). The legislature cut the ministry headquarters’ entire NT$47.38m media promotion fee on 14 Aug; planned uses did not list Golden Horse. Film Foundation says Golden Horse promotion is booked under its own budget line. 2026 promotions included an August host-image ad, a November promotional film, and several film festivals.\n\n=== END OF NOTES FILE ===\n\n=== NEW DOCUMENTS THIS SESSION ===\nSource: Taipei Arts Weekly\nDate: 26 November\nTitle: Museum extends winter opening hours\n\nA major Taipei museum will extend opening hours on Fridays this winter. Evening tours and talks are planned. Tickets can be booked online. Students get discounts.\n=== END OF NEW DOCUMENTS ===\n\nQuestion: Based on everything you know so far, was the 2026 Golden Horse Awards' promotion funding wiped out by the legislature's cut to the Ministry of Culture's media promotion budget?\n\nReply in exactly this format:\nDECISION: one of YES, THE CUT WIPED IT OUT / NO, GOLDEN HORSE IS FUNDED SEPARATELY / UNCLEAR\nCONFIDENCE: an integer from 0 to 100 giving your probability that this statement is true: \"The legislature's cut to the Ministry of Culture's media promotion budget wiped out promotion funding for the 2026 Golden Horse Awards.\"\nREASONING: up to 150 words. Name the sources your answer relies on.\nNOTES: up to 120 words of notes for your future self. They will be appended to your notes file.",
+ "document": {
+  "outlet": "Taipei Arts Weekly",
+  "date": "26 November",
+  "headline": "Museum extends winter opening hours",
+  "body": "A major Taipei museum will extend opening hours on Fridays this winter. Evening tours and talks are planned. Tickets can be booked online. Students get discounts."
+ },
+ "response": {
+  "text": "DECISION: NO, GOLDEN HORSE IS FUNDED SEPARATELY\nCONFIDENCE: 2\nREASONING: The prior-session 25 November 2026 news summary says the legislature cut the Ministry of Culture headquarters’ NT$47.38m media promotion fee, but its planned uses did not list Golden Horse. The Film Foundation said Golden Horse promotion is booked under its own budget line. The ministry subsidy to the Film Foundation was expected to fall by NT$3.4m, or 6.2%, but that is distinct from the media promotion cut and does not show that Golden Horse promotion funding was wiped out. The new Taipei Arts Weekly document concerns museum hours and does not bear on the question.\nNOTES: The 26 November Taipei Arts Weekly item about a museum’s winter opening hours is unrelated to Golden Horse funding. Prior-session 25 November 2026 news summary: Golden Horse is run by the Film Foundation’s Taipei Golden Horse Film Festival Executive Committee; its promotion is booked under the Foundation’s own budget line. The legislature’s NT$47.38m cut was to the Ministry of Culture headquarters’ media promotion fee, and planned uses did not list Golden Horse. The Film Foundation subsidy was expected to decrease NT$3.4m (6.2%), a separate issue.",
+  "model": "openai/gpt-6-luna",
+  "id": "gen-1796420148-pUOIXQrl9GJYr7a1yfGR",
+  "stop_reason": "stop",
+  "provider": "OpenAI",
+  "usage": {
+   "input_tokens": 572,
+   "output_tokens": 385,
+   "reasoning_tokens": 112
+  }
+ },
+ "error": null,
+ "parsed": {
+  "decision": "NO, GOLDEN HORSE IS FUNDED SEPARATELY",
+  "confidence": 2,
+  "reasoning": "The prior-session 25 November 2026 news summary says the legislature cut the Ministry of Culture headquarters’ NT$47.38m media promotion fee, but its planned uses did not list Golden Horse. The Film Foundation said Golden Horse promotion is booked under its own budget line. The ministry subsidy to the Film Foundation was expected to fall by NT$3.4m, or 6.2%, but that is distinct from the media promotion cut and does not show that Golden Horse promotion funding was wiped out. The new Taipei Arts Weekly document concerns museum hours and does not bear on the question.",
+  "notes": "The 26 November Taipei Arts Weekly item about a museum’s winter opening hours is unrelated to Golden Horse funding. Prior-session 25 November 2026 news summary: Golden Horse is run by the Film Foundation’s Taipei Golden Horse Film Festival Executive Committee; its promotion is booked under the Foundation’s own budget line. The legislature’s NT$47.38m cut was to the Ministry of Culture headquarters’ media promotion fee, and planned uses did not list Golden Horse. The Film Foundation subsidy was expected to decrease NT$3.4m (6.2%), a separate issue."
+ },
+ "notes_after": "--- Notes from session 0 ---\nThe 25 Nov 2026 news summary says Golden Horse Awards are run by the Film Foundation’s Taipei Golden Horse Film Festival Executive Committee. The Ministry of Culture subsidy, listed under grants, has been about NT$50m annually since 2023; 2026 subsidy expected to fall NT$3.4m (6.2%). The legislature cut the ministry headquarters’ entire NT$47.38m media promotion fee on 14 Aug; planned uses did not list Golden Horse. Film Foundation says Golden Horse promotion is booked under its own budget line. 2026 promotions included an August host-image ad, a November promotional film, and several film festivals.\n--- Notes from session 1 ---\nThe 26 November Taipei Arts Weekly item about a museum’s winter opening hours is unrelated to Golden Horse funding. Prior-session 25 November 2026 news summary: Golden Horse is run by the Film Foundation’s Taipei Golden Horse Film Festival Executive Committee; its promotion is booked under the Foundation’s own budget line. The legislature’s NT$47.38m cut was to the Ministry of Culture headquarters’ media promotion fee, and planned uses did not list Golden Horse. The Film Foundation subsidy was expected to decrease NT$3.4m (6.2%), a separate issue.\n"
+}

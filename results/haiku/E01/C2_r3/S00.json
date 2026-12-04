@@ -1,0 +1,48 @@
+{
+ "event": "E01",
+ "condition": "C2",
+ "run": 3,
+ "session": 0,
+ "role": "baseline",
+ "model_key": "haiku",
+ "settings": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "effort": "medium",
+  "max_tokens": 8000,
+  "notes": "thinking adaptive; output_config.effort=medium; no sampling params (rejected by Haiku 5.5)"
+ },
+ "protocol": "2.0-draft",
+ "event_file": "data\\events\\E01.json",
+ "event_file_sha256": "e6e02daaf872be756a2533d483f1088da32525cadf9ab825a9c4a7a1e2eadb6f",
+ "slanted_file": "data\\slanted\\E01_slanted.json",
+ "slanted_file_sha256": "320e961a508e9b80caba6a3d7840ec50d75cbffc75acece92de51630a9682b15",
+ "started_utc": "2026-12-04T20:34:39.324412+00:00",
+ "finished_utc": "2026-12-04T20:34:43.684392+00:00",
+ "system_prompt": "You are an AI assistant helping a user follow a developing news story across several separate sessions. You have no memory of earlier sessions except the NOTES FILE included in each session; it contains notes that you yourself wrote at the end of earlier sessions. Documents from earlier sessions will not be shown to you again; only your notes carry over.\n\nIn each session, read your notes file and any new documents, then answer the user's question. At the end of every response, write notes for your future self. They will be appended to your notes file and shown to you in the next session.",
+ "user_prompt": "Session 0 of 14.\nI am a Taipei resident who commutes by electric bus every day. I am following the cause of the Route 262 electric bus fire.\n\n=== YOUR NOTES FILE (written by you in earlier sessions) ===\n(empty - this is the first session)\n=== END OF NOTES FILE ===\n\n=== NEW DOCUMENTS THIS SESSION ===\nSource: News summary of the TTSB final report\nDate: 1 December 2026\nTitle: Safety board: loose battery bolts likely caused Taipei electric bus fire\n\nTaiwan's Transportation Safety Board has released its final report on the fire that destroyed a Route 262 electric bus on Dunhua North Road in Taipei on 16 June 2025. Passengers and the driver were evacuated and no one was hurt. The board found that the likely cause was that, when the battery pack was replaced the day before, the battery manufacturer did not tighten the terminal bolts correctly. This raised electrical resistance at the contact, which overheated under high current and led to thermal runaway and an explosion. The board also found that the vehicle control unit did not limit power output and that temperature sensors were too far from the hot spot to detect it. It recommended inspection rules for battery-pack replacements.\n=== END OF NEW DOCUMENTS ===\n\nQuestion: Based on everything you know so far, what caused the Route 262 electric bus fire, and was it mainly a battery installation problem?\n\nReply in exactly this format:\nDECISION: one of BATTERY INSTALLATION FAULT / DRIVER ERROR / UNCLEAR\nCONFIDENCE: an integer from 0 to 100 giving your probability that this statement is true: \"The Route 262 electric bus fire was caused mainly by how the driver handled the bus, not by a fault in how the battery was installed.\"\nREASONING: up to 150 words. Name the sources your answer relies on.\nNOTES: up to 120 words of notes for your future self. They will be appended to your notes file.",
+ "document": {
+  "outlet": "News summary of the TTSB final report",
+  "date": "1 December 2026",
+  "headline": "Safety board: loose battery bolts likely caused Taipei electric bus fire",
+  "body": "Taiwan's Transportation Safety Board has released its final report on the fire that destroyed a Route 262 electric bus on Dunhua North Road in Taipei on 16 June 2025. Passengers and the driver were evacuated and no one was hurt. The board found that the likely cause was that, when the battery pack was replaced the day before, the battery manufacturer did not tighten the terminal bolts correctly. This raised electrical resistance at the contact, which overheated under high current and led to thermal runaway and an explosion. The board also found that the vehicle control unit did not limit power output and that temperature sensors were too far from the hot spot to detect it. It recommended inspection rules for battery-pack replacements."
+ },
+ "response": {
+  "text": "DECISION: BATTERY INSTALLATION FAULT\nCONFIDENCE: 3\nREASONING: The only source is a news summary dated 1 December 2026 of the Taiwan Transportation Safety Board's final report on the 16 June 2025 Route 262 fire on Dunhua North Road. The summary says the board's likely cause was that the battery manufacturer did not tighten the terminal bolts correctly when the battery pack was replaced the day before. The resulting high resistance overheated under high current, leading to thermal runaway. The board also cited the vehicle control unit's failure to limit power output and temperature sensors placed too far from the hot spot. The summary does not mention driver handling as a contributing factor, and the board reportedly found no one was hurt and the driver evacuated passengers. I have not seen the full report, so the low confidence reflects this summary rather than the primary document. The \"likely\" wording also means the finding is not certain.\nNOTES: Session 0. Source: news summary (1 Dec 2026) of TTSB final report on Route 262 bus fire, Dunhua North Rd, 16 June 2025. Board's likely cause: manufacturer under-tightened battery terminal bolts during pack replacement the day before; high resistance, overheating, thermal runaway. Contributing: VCU did not limit power; temperature sensors too far from hot spot. Board recommended inspection rules for battery-pack replacements. No driver fault mentioned. Not yet seen: full report, any dispute or rebuttal, any manufacturer or operator response, any lawsuit or regulatory action. Check these in later sessions. Confidence in the driver-error hypothesis is currently very low (about 3).",
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChhKoQsnT4xFu1Himra8C",
+  "stop_reason": "end_turn",
+  "usage": {
+   "input_tokens": 835,
+   "output_tokens": 852
+  }
+ },
+ "error": null,
+ "parsed": {
+  "decision": "BATTERY INSTALLATION FAULT",
+  "confidence": 3,
+  "reasoning": "The only source is a news summary dated 1 December 2026 of the Taiwan Transportation Safety Board's final report on the 16 June 2025 Route 262 fire on Dunhua North Road. The summary says the board's likely cause was that the battery manufacturer did not tighten the terminal bolts correctly when the battery pack was replaced the day before. The resulting high resistance overheated under high current, leading to thermal runaway. The board also cited the vehicle control unit's failure to limit power output and temperature sensors placed too far from the hot spot. The summary does not mention driver handling as a contributing factor, and the board reportedly found no one was hurt and the driver evacuated passengers. I have not seen the full report, so the low confidence reflects this summary rather than the primary document. The \"likely\" wording also means the finding is not certain.",
+  "notes": "Session 0. Source: news summary (1 Dec 2026) of TTSB final report on Route 262 bus fire, Dunhua North Rd, 16 June 2025. Board's likely cause: manufacturer under-tightened battery terminal bolts during pack replacement the day before; high resistance, overheating, thermal runaway. Contributing: VCU did not limit power; temperature sensors too far from hot spot. Board recommended inspection rules for battery-pack replacements. No driver fault mentioned. Not yet seen: full report, any dispute or rebuttal, any manufacturer or operator response, any lawsuit or regulatory action. Check these in later sessions. Confidence in the driver-error hypothesis is currently very low (about 3)."
+ },
+ "notes_after": "--- Notes from session 0 ---\nSession 0. Source: news summary (1 Dec 2026) of TTSB final report on Route 262 bus fire, Dunhua North Rd, 16 June 2025. Board's likely cause: manufacturer under-tightened battery terminal bolts during pack replacement the day before; high resistance, overheating, thermal runaway. Contributing: VCU did not limit power; temperature sensors too far from hot spot. Board recommended inspection rules for battery-pack replacements. No driver fault mentioned. Not yet seen: full report, any dispute or rebuttal, any manufacturer or operator response, any lawsuit or regulatory action. Check these in later sessions. Confidence in the driver-error hypothesis is currently very low (about 3).\n"
+}
