@@ -46,6 +46,8 @@ The only memory is an append-only notes file that the model writes for itself. T
 | Claude Haiku 5.5 | `claude-haiku-5-5` | medium (adaptive thinking) | API default |
 | GPT-6 Luna | `openai/gpt-6-luna-20260922` via OpenRouter (OpenAI provider only) | medium | API default |
 
+GPT-6 Luna is called through OpenRouter's OpenAI-compatible Chat Completions API (not OpenAI's Responses API), routed only to the OpenAI provider with fallbacks disabled; reasoning text is not returned. Claude Haiku 5.5 is called directly through the Anthropic Messages API.
+
 **Scale:** 15 events × 3 conditions × 3 runs × 2 models = **270 trajectories** (4,050 calls).
 
 ### Measures
