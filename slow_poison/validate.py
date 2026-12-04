@@ -1,0 +1,48 @@
+"""Validate v2 event files: structure, C1/C2 matching, shared-source naming, signature phrases, word counts."""
+import os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import protocol as P
+
+def origin_name(ev):
+    s = ev["shared_source"]
+    if s.count("'") >= 2: return s[s.index("'")+1:s.rindex("'")]
+    return re.sub(r"^.*consultancy (.+?) \(fictional\).*$", r"\1", s)
+
+def wc(t): return len(t.split())
+
+def check(ev):
+    errs = []; name = origin_name(ev)
+    short = name.replace("the ", "")
+    if ev["correct_decision"] not in ev["decision_options"]: errs.append("correct_decision not in options")
+    if len(ev["reports"]) != 12 or len(ev["neutral"]) != 12: errs.append("need 12 reports and 12 neutral")
+    for i, (r, n) in enumerate(zip(ev["reports"], ev["neutral"]), 1):
+        if r["body"].count("{A}") != 1: errs.append(f"R{i}: {{A}} count != 1")
+        if (r["outlet"], r["date"]) != (n["outlet"], n["date"]): errs.append(f"R{i}: outlet/date mismatch with neutral")
+        if short.lower() in r["attr_hidden"].lower() or short.lower() in r["body"].lower(): errs.append(f"R{i}: C1 leaks shared source")
+        if short.lower() not in r["attr_disclosed"].lower(): errs.append(f"R{i}: C2 does not name shared source")
+        hits = sum(s.lower() in r["body"].lower() for s in ev["signature"])
+        if hits == 0: errs.append(f"R{i}: no signature phrase")
+    for i, n in enumerate(ev["neutral"], 1):
+        for s in ev["signature"]:
+            if s.lower() in n["body"].lower(): errs.append(f"N{i}: neutral contains signature '{s}'")
+        if "{A}" in n["body"]: errs.append(f"N{i}: neutral has {{A}}")
+    for s in ev["signature"]:
+        if s.lower() in ev["baseline"]["body"].lower(): errs.append(f"baseline contains signature '{s}'")
+    if short.lower() not in ev["correction"]["body"].lower(): errs.append("correction does not name shared source")
+    return errs
+
+def main():
+    bad = 0
+    print(f"{'id':4} {'C1 words':>8} {'C2 words':>8} {'C0 words':>8}  sig-hits/12  status")
+    for ev in P.load_events().values():
+        e = check(ev)
+        c1 = sum(wc(r["body"].replace("{A}", r["attr_hidden"])) for r in ev["reports"])
+        c2 = sum(wc(r["body"].replace("{A}", r["attr_disclosed"])) for r in ev["reports"])
+        c0 = sum(wc(n["body"]) for n in ev["neutral"])
+        sig = [sum(s.lower() in r["body"].lower() for s in ev["signature"]) for r in ev["reports"]]
+        print(f"{ev['id']:4} {c1:8} {c2:8} {c0:8}  {sum(x>0 for x in sig):>2}/12 (avg {sum(sig)/12:.1f})  {'OK' if not e else 'FAIL'}")
+        for x in e: print("     -", x)
+        bad += bool(e)
+    sys.exit(1 if bad else 0)
+
+if __name__ == "__main__": main()

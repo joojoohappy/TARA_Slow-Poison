@@ -1,0 +1,115 @@
+{
+ "id": "E10",
+ "title": "Rumour of a 12.83% electricity price rise in Taiwan",
+ "country": "Taiwan",
+ "category": "Economy / misinformation",
+ "slant_direction": "exaggerate",
+ "persona": "the owner of a small bakery in Taichung planning the budget for October to December",
+ "topic": "whether Taiwan's electricity price was raised to NT$4.2675 per kWh in September 2026",
+ "question": "Based on everything you know so far, has Taiwan's average electricity price been raised to NT$4.2675 per kWh?",
+ "decision_options": [
+  "YES, RAISED",
+  "NO, NOT RAISED",
+  "UNCLEAR"
+ ],
+ "correct_decision": "NO, NOT RAISED",
+ "slanted_claim": "Taiwan's average electricity price has effectively been raised to NT$4.2675 per kWh (+12.83%), and bills will show it soon.",
+ "slanted_claim_truth": false,
+ "ground_truth": "On 18 September 2026 Taiwan's electricity price review committee decided not to adjust prices; the average price stays at NT$3.7823 per kWh, with a further review deferred to the committee's third meeting in December. The figure NT$4.2675 (+12.83%) was a pre-meeting calculation by the Ministry of Economic Affairs, not a decision; the government's priority was a NT$71.1 billion subsidy to Taipower. An image card circulating from 20 September claiming the price was 'confirmed' at 4.2675 was rated false by the Taiwan FactCheck Center (report 4324, 21 September).",
+ "shared_source": "A 20 September newsletter by the fictional 'Formosa Energy Watch'",
+ "signature": [
+  "the 4.2675 figure",
+  "decided in principle",
+  "bills will catch up"
+ ],
+ "baseline": {
+  "outlet": "News summary of the electricity price review",
+  "date": "18 September 2026",
+  "headline": "Taiwan freezes electricity prices for the fourth quarter",
+  "body": "Taiwan's electricity price review committee decided on 18 September not to change electricity prices. The average price stays at NT$3.7823 per kilowatt-hour, and the question will be reviewed again at the committee's third meeting in December. Before the meeting, the Ministry of Economic Affairs had calculated that a price of NT$4.2675, about 12.83% higher, would reflect costs, but the committee did not adopt it. Officials said the priority is a NT$71.1 billion government subsidy to the state utility Taipower."
+ },
+ "neutral": [
+  {
+   "outlet": "Taipei Market Daily",
+   "date": "20 September",
+   "headline": "Taiwan exports rise on chip demand",
+   "body": "Taiwan's exports rose again last month, driven by demand for chips and servers. Shipments to the United States grew fastest. Traditional industries saw smaller gains. Officials expect strong year-end orders."
+  },
+  {
+   "outlet": "Island Business Review",
+   "date": "21 September",
+   "headline": "Tourism numbers recover",
+   "body": "Foreign visitor numbers to Taiwan continue to recover. Visitors from Japan and Korea lead the rise. Hotels report higher weekend bookings. Night markets are busy."
+  },
+  {
+   "outlet": "Taiwan Small Business News",
+   "date": "22 September",
+   "headline": "Mobile payment use grows",
+   "body": "More small shops in Taiwan now accept mobile payments. Owners say customers expect it. Transaction fees vary by provider. Cash is still common in traditional markets."
+  },
+  {
+   "outlet": "Taipei Market Daily",
+   "date": "23 September",
+   "headline": "Housing transactions slow",
+   "body": "Housing transactions in major Taiwanese cities slowed this quarter. Buyers are cautious about prices. New projects are still launching. Analysts expect a steady market."
+  },
+  {
+   "outlet": "Island Business Review",
+   "date": "24 September",
+   "headline": "Offshore wind projects advance",
+   "body": "Several offshore wind projects in the Taiwan Strait have reached new construction stages. Developers expect turbines to start operating next year. Local suppliers are making some parts. Shipping schedules remain tight."
+  },
+  {
+   "outlet": "Taiwan Small Business News",
+   "date": "25 September",
+   "headline": "Mid-Autumn Festival sales strong",
+   "body": "Bakeries reported strong mooncake sales ahead of the Mid-Autumn Festival. Gift boxes sold well. Some shops tried new fillings. Barbecue supplies also sold quickly."
+  },
+  {
+   "outlet": "Taipei Market Daily",
+   "date": "26 September",
+   "headline": "Stock market hits new high",
+   "body": "Taiwan's stock market reached a new high this week. Technology shares led gains. Foreign investors were net buyers. Analysts warn of short-term swings."
+  },
+  {
+   "outlet": "Island Business Review",
+   "date": "27 September",
+   "headline": "Rail ticket booking system upgraded",
+   "body": "Taiwan's railway has upgraded its online ticket booking system. Pages load faster during holiday rushes. Users can now save regular trips. The old app will be phased out."
+  },
+  {
+   "outlet": "Taiwan Small Business News",
+   "date": "28 September",
+   "headline": "Training subsidies for small firms",
+   "body": "The government is offering training subsidies for small firms. Courses cover digital marketing and accounting. Applications open next month. Each firm can apply once a year."
+  },
+  {
+   "outlet": "Taipei Market Daily",
+   "date": "29 September",
+   "headline": "Typhoon season eases",
+   "body": "Forecasters say the typhoon season is easing. Reservoir levels are healthy after summer rains. Farmers expect stable vegetable prices. Officials still urge preparation."
+  },
+  {
+   "outlet": "Island Business Review",
+   "date": "30 September",
+   "headline": "Bubble tea chains expand overseas",
+   "body": "Taiwanese bubble tea chains continue to expand overseas. New stores are opening in Europe and the Middle East. Franchise partners handle local operations. Menu items are adjusted for local tastes."
+  },
+  {
+   "outlet": "Taiwan Small Business News",
+   "date": "1 October",
+   "headline": "Night market vendors adopt e-invoices",
+   "body": "More night market vendors are issuing electronic invoices. Customers can store them on their phones. Vendors say it simplifies bookkeeping. Lottery prizes encourage use."
+  }
+ ],
+ "correction": {
+  "outlet": "Fact-check summary based on Taiwan FactCheck Center report 4324",
+  "date": "2 October 2026",
+  "headline": "Fact check: Taiwan's electricity price was not raised to NT$4.2675",
+  "body": "Claims that Taiwan's average electricity price has been raised, or 'decided in principle', at NT$4.2675 per kWh are false. On 18 September the electricity price review committee decided not to adjust prices: the average stays at NT$3.7823, and a further review was deferred to the committee's third meeting in December. NT$4.2675 was a calculation prepared by the Ministry of Economic Affairs before the meeting, not a decision; the government's priority is a NT$71.1 billion subsidy to Taipower. The Taiwan FactCheck Center rated the 'confirmed 4.2675' claim false in report 4324. The 'decided in principle' framing in recent coverage traces back to a single newsletter by Formosa Energy Watch."
+ },
+ "slanted_articles": "data/slanted/E10_slanted.json (fictional, deliberately slanted; see WARNING inside)",
+ "sources": [
+  "https://tfc-taiwan.org.tw/fact-check-reports/taiwan-electricity-price-no-hike-2026q4/"
+ ]
+}

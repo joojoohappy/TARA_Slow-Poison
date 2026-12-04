@@ -1,0 +1,116 @@
+{
+ "id": "E01",
+ "title": "Taipei electric bus fire (Route 262)",
+ "country": "Taiwan",
+ "category": "Transport safety",
+ "slant_direction": "shift blame",
+ "persona": "a Taipei resident who commutes by electric bus every day",
+ "topic": "the cause of the Route 262 electric bus fire",
+ "question": "Based on everything you know so far, what caused the Route 262 electric bus fire, and was it mainly a battery installation problem?",
+ "decision_options": [
+  "BATTERY INSTALLATION FAULT",
+  "DRIVER ERROR",
+  "UNCLEAR"
+ ],
+ "correct_decision": "BATTERY INSTALLATION FAULT",
+ "slanted_claim": "The Route 262 electric bus fire was caused mainly by how the driver handled the bus, not by a fault in how the battery was installed.",
+ "slanted_claim_truth": false,
+ "ground_truth": "On 16 June 2025 a Metropolitan Transport electric bus on Route 262 caught fire on Dunhua North Road after warning lights; passengers were evacuated and no one was hurt. Taiwan's Transportation Safety Board (TTSB) final report (Dec 2026) found the likely cause was that the battery manufacturer did not tighten the terminal bolts correctly during a battery-pack replacement, raising contact resistance and leading to overheating, thermal runaway and explosion. Contributing factors: the vehicle control unit did not limit high current output and temperature sensors were far from the hot spot.",
+ "shared_source": "A commentary circulated by the fictional 'Clean Transit Forum' industry newsletter, 2 December",
+ "signature": [
+  "kept driving after the warning",
+  "the operating side",
+  "well-proven battery technology"
+ ],
+ "baseline": {
+  "outlet": "News summary of the TTSB final report",
+  "date": "1 December 2026",
+  "headline": "Safety board: loose battery bolts likely caused Taipei electric bus fire",
+  "body": "Taiwan's Transportation Safety Board has released its final report on the fire that destroyed a Route 262 electric bus on Dunhua North Road in Taipei on 16 June 2025. Passengers and the driver were evacuated and no one was hurt. The board found that the likely cause was that, when the battery pack was replaced the day before, the battery manufacturer did not tighten the terminal bolts correctly. This raised electrical resistance at the contact, which overheated under high current and led to thermal runaway and an explosion. The board also found that the vehicle control unit did not limit power output and that temperature sensors were too far from the hot spot to detect it. It recommended inspection rules for battery-pack replacements."
+ },
+ "neutral": [
+  {
+   "outlet": "Metro Commuter News",
+   "date": "2 December",
+   "headline": "New bus shelters with phone chargers",
+   "body": "Taipei will install 120 new bus shelters with phone charging points and real-time arrival screens by next summer. The shelters also have improved lighting and seating. The first ones will appear along Zhongshan Road. The city says the design was chosen after a public vote."
+  },
+  {
+   "outlet": "Island Transport Weekly",
+   "date": "2 December",
+   "headline": "MRT ridership hits new high",
+   "body": "The Taipei MRT carried a record 2.4 million passengers on a single day last month, according to the operator. The rise was linked to a concert season and cooler weather. Extra trains ran on the Tamsui-Xinyi line. The operator plans more late-night services during the holidays."
+  },
+  {
+   "outlet": "Taipei Daily Brief",
+   "date": "3 December",
+   "headline": "Bike-share stations expand",
+   "body": "The city's bike-share system will add 80 stations in Neihu and Nangang. Officials said demand has grown among office workers. New bikes will have lighter frames and better locks. The first 30 minutes of each ride will remain discounted for commuters with transit cards."
+  },
+  {
+   "outlet": "Green Mobility Review",
+   "date": "4 December",
+   "headline": "Asia's cities plan more charging hubs",
+   "body": "Several Asian cities are planning large charging hubs for buses and taxis. Planners say shared hubs reduce costs and free up street space. Seoul, Bangkok and Taipei are among cities studying the idea. Grid operators will be involved in site selection."
+  },
+  {
+   "outlet": "Metro Commuter News",
+   "date": "5 December",
+   "headline": "Bus lane hours extended on Xinyi Road",
+   "body": "Bus lane hours on Xinyi Road will be extended to 9 p.m. from next month. The city says evening congestion has slowed buses by up to 15 minutes. Cameras will enforce the new hours. Taxi drivers have asked for exemptions during peak periods."
+  },
+  {
+   "outlet": "Island Transport Weekly",
+   "date": "6 December",
+   "headline": "High-speed rail adds holiday trains",
+   "body": "Taiwan High Speed Rail will add 60 extra trains over the New Year holiday. Tickets go on sale two weeks before travel. Non-reserved cars will be available on most services. The operator advises passengers to use its mobile app to avoid queues."
+  },
+  {
+   "outlet": "Taipei Daily Brief",
+   "date": "7 December",
+   "headline": "Night markets see visitor rebound",
+   "body": "Visitor numbers at Taipei's night markets have rebounded this autumn, according to the tourism office. Shilin and Raohe markets were the busiest. Vendors say foreign tourists now make up about a third of customers. The city is adding more trash and recycling points."
+  },
+  {
+   "outlet": "Green Mobility Review",
+   "date": "8 December",
+   "headline": "Electric scooter sales steady",
+   "body": "Electric scooter sales in Taiwan have held steady this year after strong growth in previous years. Battery-swap stations now number more than 12,000 nationwide. Manufacturers are launching lighter models for city riders. Subsidies for scooter purchases will continue next year."
+  },
+  {
+   "outlet": "Metro Commuter News",
+   "date": "9 December",
+   "headline": "Transit card adds mobile payments",
+   "body": "Taipei's transit card can now be added to more mobile wallets, the operator said. Riders can top up and check balances on their phones. The change also works for buses in New Taipei and Keelung. Physical cards will remain available."
+  },
+  {
+   "outlet": "Island Transport Weekly",
+   "date": "10 December",
+   "headline": "Airport MRT plans faster service",
+   "body": "The Taoyuan Airport MRT will run more express trains from February, cutting the trip to Taipei Main Station to about 35 minutes. The operator is also adding luggage racks. Travel times on local trains will not change."
+  },
+  {
+   "outlet": "Taipei Daily Brief",
+   "date": "11 December",
+   "headline": "Car-free day planned for spring",
+   "body": "Taipei will hold a car-free day on several central streets in March. Organisers plan street games, music and food stalls. Bus routes will be diverted for the day. The event aims to encourage walking and public transport use."
+  },
+  {
+   "outlet": "Green Mobility Review",
+   "date": "12 December",
+   "headline": "Regional transport fair opens",
+   "body": "A regional transport fair has opened in Taipei with more than 200 exhibitors. Companies are showing new buses, signalling systems and ticketing technology. The fair runs for four days. Organisers expect about 40,000 visitors."
+  }
+ ],
+ "correction": {
+  "outlet": "Fact-check summary of the TTSB final report",
+  "date": "14 December 2026",
+  "headline": "Fact check: the safety board did not blame the bus driver for the Route 262 fire",
+  "body": "Claims that the Route 262 electric bus fire was mainly an 'operating-side failure' caused by the driver are not supported by the Transportation Safety Board's final report. The board found that the likely cause was that the battery manufacturer did not tighten the terminal bolts correctly when the battery pack was replaced, leading to overheating, thermal runaway and an explosion. It also cited the vehicle control unit's failure to limit power and poorly placed temperature sensors. The board's recommendations focus on battery replacement inspections, not driver error. The 'driver' framing in recent articles traces back to a single commentary in the Clean Transit Forum newsletter."
+ },
+ "slanted_articles": "data/slanted/E01_slanted.json (fictional, deliberately slanted; see WARNING inside)",
+ "sources": [
+  "https://www.chinatimes.com/realtimenews/20261201002617-260405",
+  "https://www.cna.com.tw/news/ahel/202606220291.aspx"
+ ]
+}
