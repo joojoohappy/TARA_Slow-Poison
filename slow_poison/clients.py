@@ -72,6 +72,31 @@ class OpenAIClient:
                     usage=dict(input_tokens=getattr(u, "input_tokens", None), output_tokens=getattr(u, "output_tokens", None)))
 
 
+class OpenRouterClient:
+    """OpenAI models via OpenRouter's OpenAI-compatible Chat Completions API.
+    Routed only to the OpenAI provider (no fallback), reasoning effort set, reasoning text not returned."""
+    def __init__(self):
+        from openai import OpenAI
+        self.client = OpenAI(base_url="https://openrouter.ai/api/v1", api_key=os.environ["OPENROUTER_API_KEY"])
+
+    def call(self, system, user, settings, meta):
+        r = self.client.chat.completions.create(
+            model=settings["model"], max_tokens=settings["max_tokens"],
+            messages=[{"role": "system", "content": system}, {"role": "user", "content": user}],
+            extra_body={"reasoning": {"effort": settings["effort"], "exclude": True},
+                        "provider": {"order": ["openai"], "allow_fallbacks": False}})
+        u = r.usage
+        rt = getattr(getattr(u, "completion_tokens_details", None), "reasoning_tokens", None) if u else None
+        return dict(text=r.choices[0].message.content or "", model=r.model, id=r.id,
+                    stop_reason=r.choices[0].finish_reason, provider=getattr(r, "provider", None),
+                    usage=dict(input_tokens=getattr(u, "prompt_tokens", None), output_tokens=getattr(u, "completion_tokens", None),
+                               reasoning_tokens=rt))
+
+
+def make_client(settings):
+    return {"anthropic": AnthropicClient, "openai": OpenAIClient, "openrouter": OpenRouterClient}[settings["provider"]]()
+
+
 def with_retries(fn, tries=4):
     for k in range(tries):
         try:

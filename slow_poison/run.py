@@ -67,7 +67,7 @@ def main():
     else:
         if not a.model: sys.exit("choose --model haiku or --model luna")
         key, settings = a.model, dict(P.MODELS[a.model])
-        client = C.AnthropicClient() if settings["provider"] == "anthropic" else C.OpenAIClient()
+        client = C.make_client(settings)
         out = a.out
     n_ok = 0
     for eid in ids:

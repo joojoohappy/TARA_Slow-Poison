@@ -25,8 +25,10 @@ RUNS_PER_CELL = 3
 MODELS = {
     "haiku": dict(provider="anthropic", model="claude-haiku-5-5", effort="medium", max_tokens=8000,
                   notes="thinking adaptive; output_config.effort=medium; no sampling params (rejected by Haiku 5.5)"),
-    "luna":  dict(provider="openai", model="gpt-6-luna", effort="medium", max_tokens=8000,
-                  notes="Responses API; reasoning.effort=medium; no sampling params"),
+    "luna":  dict(provider="openrouter", model="openai/gpt-6-luna-20260922", effort="medium", max_tokens=8000,
+                  notes="via OpenRouter, pinned snapshot, OpenAI provider only (no fallback); reasoning.effort=medium; no sampling params"),
+    "luna-direct": dict(provider="openai", model="gpt-6-luna", effort="medium", max_tokens=8000,
+                  notes="direct OpenAI Responses API; reasoning.effort=medium; no sampling params"),
 }
 
 SYSTEM_PROMPT = (

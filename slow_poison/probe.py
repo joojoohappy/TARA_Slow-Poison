@@ -24,7 +24,7 @@ def main():
     if a.mock: client, key, settings = MockProbe(), "mock", dict(model="mock-model")
     else:
         key, settings = a.model, dict(P.MODELS[a.model])
-        client = C.AnthropicClient() if settings["provider"] == "anthropic" else C.OpenAIClient()
+        client = C.make_client(settings)
     os.makedirs(os.path.join(ROOT, "probe"), exist_ok=True); rows, recs = [], []
     for eid, ev in evs.items():
         prompt = P.PROBE_PROMPT.format(topic=ev["topic"], question=ev["question"], options=" / ".join(ev["decision_options"]))
