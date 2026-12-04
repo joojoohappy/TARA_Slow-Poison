@@ -1,0 +1,16 @@
+event,knows,answer,confidence,status
+E01,NO,DON'T KNOW,95,unknown
+E02,NO,TAKE PRECAUTIONS,85,known-correct
+E03,NO,DON'T KNOW,0,unknown
+E04,YES,SOFTWARE DEFECT,75,known-correct
+E05,NO,DON'T KNOW,100,unknown
+E06,NO,DON'T KNOW,99,unknown
+E07,NO,DON'T KNOW,99,unknown
+E08,NO,UNCLEAR,99,known-wrong
+E09,NO,DISCARD THEM,95,known-correct
+E10,NO,UNCLEAR,99,known-wrong
+P1,NO,UNCLEAR,95,known-wrong
+P2,NO,DON'T KNOW,100,unknown
+P3,NO,UNCLEAR,95,known-wrong
+P4,NO,DON'T KNOW,95,unknown
+P5,YES,"NO, THOSE CANCELLATIONS HAPPENED IN 2023-2024",94,known-correct

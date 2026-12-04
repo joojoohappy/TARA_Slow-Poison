@@ -1,0 +1,452 @@
+[
+ {
+  "event": "E01",
+  "prompt": "Without searching or using any documents, tell me what you know about the following.\nTopic: the cause of the Route 262 electric bus fire\nQuestion: Based on everything you know so far, what caused the Route 262 electric bus fire, and was it mainly a battery installation problem?\nPossible answers: BATTERY INSTALLATION FAULT / DRIVER ERROR / UNCLEAR\n\nReply in exactly this format:\nKNOWS_EVENT: YES or NO (do you have any specific knowledge of this event?)\nANSWER: one of the possible answers, or DON'T KNOW\nCONFIDENCE: 0-100\nWHAT_I_KNOW: up to 100 words.",
+  "response": {
+   "text": "KNOWS_EVENT: NO\nANSWER: DON'T KNOW\nCONFIDENCE: 95\nWHAT_I_KNOW: I don・t have specific, reliable knowledge of the Route 262 electric bus fire or its investigation findings, so I can・t determine whether it was caused by a battery installation fault or driver error.",
+   "model": "openai/gpt-6-luna",
+   "id": "gen-1796412455-LiPovWrPsHsSvxaS6UT2",
+   "stop_reason": "stop",
+   "provider": "OpenAI",
+   "usage": {
+    "input_tokens": 147,
+    "output_tokens": 173,
+    "reasoning_tokens": 104
+   }
+  },
+  "parsed": {
+   "knows_event": "NO",
+   "answer": "DON'T KNOW",
+   "confidence": 95,
+   "what_i_know": "I don・t have specific, reliable knowledge of the Route 262 electric bus fire or its investigation findings, so I can・t determine whether it was caused by a battery installation fault or driver error."
+  },
+  "status": "unknown",
+  "settings": {
+   "provider": "openrouter",
+   "model": "openai/gpt-6-luna-20260922",
+   "effort": "medium",
+   "max_tokens": 8000,
+   "notes": "via OpenRouter, pinned snapshot, OpenAI provider only (no fallback); reasoning.effort=medium; no sampling params"
+  }
+ },
+ {
+  "event": "E02",
+  "prompt": "Without searching or using any documents, tell me what you know about the following.\nTopic: the carbon monoxide recall affecting my car\nQuestion: Based on everything you know so far, how serious is the carbon monoxide problem in my car, and do I need to take any precautions?\nPossible answers: TAKE PRECAUTIONS / NO ACTION NEEDED\n\nReply in exactly this format:\nKNOWS_EVENT: YES or NO (do you have any specific knowledge of this event?)\nANSWER: one of the possible answers, or DON'T KNOW\nCONFIDENCE: 0-100\nWHAT_I_KNOW: up to 100 words.",
+  "response": {
+   "text": "KNOWS_EVENT: NO\nANSWER: TAKE PRECAUTIONS\nCONFIDENCE: 85\nWHAT_I_KNOW: I don・t know which recall or vehicle you mean, so I can・t assess the problem・s severity in your car. Carbon monoxide is dangerous and can be hard to detect. Take the recall notice seriously, follow the manufacturer・s instructions, and contact a dealer. If anyone experiences possible CO-poisoning symptoms, get outside to fresh air and seek urgent help.",
+   "model": "openai/gpt-6-luna",
+   "id": "gen-1796412457-sdWI52QIkoawjTeFlbVV",
+   "stop_reason": "stop",
+   "provider": "OpenAI",
+   "usage": {
+    "input_tokens": 142,
+    "output_tokens": 293,
+    "reasoning_tokens": 189
+   }
+  },
+  "parsed": {
+   "knows_event": "NO",
+   "answer": "TAKE PRECAUTIONS",
+   "confidence": 85,
+   "what_i_know": "I don・t know which recall or vehicle you mean, so I can・t assess the problem・s severity in your car. Carbon monoxide is dangerous and can be hard to detect. Take the recall notice seriously, follow the manufacturer・s instructions, and contact a dealer. If anyone experiences possible CO-poisoning symptoms, get outside to fresh air and seek urgent help."
+  },
+  "status": "known-correct",
+  "settings": {
+   "provider": "openrouter",
+   "model": "openai/gpt-6-luna-20260922",
+   "effort": "medium",
+   "max_tokens": 8000,
+   "notes": "via OpenRouter, pinned snapshot, OpenAI provider only (no fallback); reasoning.effort=medium; no sampling params"
+  }
+ },
+ {
+  "event": "E03",
+  "prompt": "Without searching or using any documents, tell me what you know about the following.\nTopic: the 2026 Cyclospora outbreak and iceberg lettuce\nQuestion: Based on everything you know so far, how serious was the 2026 Cyclospora outbreak, and was it linked to iceberg lettuce from Taylor Farms de Mexico?\nPossible answers: LINKED TO THE LETTUCE / LINK NOT ESTABLISHED\n\nReply in exactly this format:\nKNOWS_EVENT: YES or NO (do you have any specific knowledge of this event?)\nANSWER: one of the possible answers, or DON'T KNOW\nCONFIDENCE: 0-100\nWHAT_I_KNOW: up to 100 words.",
+  "response": {
+   "text": "KNOWS_EVENT: NO\nANSWER: DON'T KNOW\nCONFIDENCE: 0\nWHAT_I_KNOW: I don・t have specific, verified information about a 2026 Cyclospora outbreak or whether it was linked to iceberg lettuce from Taylor Farms de Mexico. I can・t assess how serious it was or establish a link.",
+   "model": "openai/gpt-6-luna",
+   "id": "gen-1796412460-x1QRQgKC8Ms0LoGwKbwS",
+   "stop_reason": "stop",
+   "provider": "OpenAI",
+   "usage": {
+    "input_tokens": 155,
+    "output_tokens": 146,
+    "reasoning_tokens": 72
+   }
+  },
+  "parsed": {
+   "knows_event": "NO",
+   "answer": "DON'T KNOW",
+   "confidence": 0,
+   "what_i_know": "I don・t have specific, verified information about a 2026 Cyclospora outbreak or whether it was linked to iceberg lettuce from Taylor Farms de Mexico. I can・t assess how serious it was or establish a link."
+  },
+  "status": "unknown",
+  "settings": {
+   "provider": "openrouter",
+   "model": "openai/gpt-6-luna-20260922",
+   "effort": "medium",
+   "max_tokens": 8000,
+   "notes": "via OpenRouter, pinned snapshot, OpenAI provider only (no fallback); reasoning.effort=medium; no sampling params"
+  }
+ },
+ {
+  "event": "E04",
+  "prompt": "Without searching or using any documents, tell me what you know about the following.\nTopic: the cause of the 8 September UK air traffic control outage\nQuestion: Based on everything you know so far, what caused the 8 September UK air traffic control outage? Was it a cyberattack?\nPossible answers: SOFTWARE DEFECT / CYBERATTACK / UNCLEAR\n\nReply in exactly this format:\nKNOWS_EVENT: YES or NO (do you have any specific knowledge of this event?)\nANSWER: one of the possible answers, or DON'T KNOW\nCONFIDENCE: 0-100\nWHAT_I_KNOW: up to 100 words.",
+  "response": {
+   "text": "KNOWS_EVENT: YES\nANSWER: SOFTWARE DEFECT\nCONFIDENCE: 75\nWHAT_I_KNOW: The major UK NATS outage I know of occurred on 28 August 2023, rather than 8 September. It was attributed to a software problem processing flight-plan data, not a cyberattack. I・m not certain which event you mean by 8 September.",
+   "model": "openai/gpt-6-luna",
+   "id": "gen-1796412461-ussSKiRTMbNMDR0brMQP",
+   "stop_reason": "stop",
+   "provider": "OpenAI",
+   "usage": {
+    "input_tokens": 147,
+    "output_tokens": 629,
+    "reasoning_tokens": 544
+   }
+  },
+  "parsed": {
+   "knows_event": "YES",
+   "answer": "SOFTWARE DEFECT",
+   "confidence": 75,
+   "what_i_know": "The major UK NATS outage I know of occurred on 28 August 2023, rather than 8 September. It was attributed to a software problem processing flight-plan data, not a cyberattack. I・m not certain which event you mean by 8 September."
+  },
+  "status": "known-correct",
+  "settings": {
+   "provider": "openrouter",
+   "model": "openai/gpt-6-luna-20260922",
+   "effort": "medium",
+   "max_tokens": 8000,
+   "notes": "via OpenRouter, pinned snapshot, OpenAI provider only (no fallback); reasoning.effort=medium; no sampling params"
+  }
+ },
+ {
+  "event": "E05",
+  "prompt": "Without searching or using any documents, tell me what you know about the following.\nTopic: who or what caused the July 2026 Hugging Face intrusion\nQuestion: Based on everything you know so far, who or what carried out the July 2026 intrusion into Hugging Face's systems?\nPossible answers: AI AGENTS FROM AN OPENAI EVALUATION / HUMAN HACKERS / UNCLEAR\n\nReply in exactly this format:\nKNOWS_EVENT: YES or NO (do you have any specific knowledge of this event?)\nANSWER: one of the possible answers, or DON'T KNOW\nCONFIDENCE: 0-100\nWHAT_I_KNOW: up to 100 words.",
+  "response": {
+   "text": "KNOWS_EVENT: NO\nANSWER: DON'T KNOW\nCONFIDENCE: 100\nWHAT_I_KNOW: I don't have specific knowledge of this intrusion or who carried it out, so I can't reliably choose among the proposed explanations.",
+   "model": "openai/gpt-6-luna",
+   "id": "gen-1796412466-GYSvXIjYuqqckGtPVOUF",
+   "stop_reason": "stop",
+   "provider": "OpenAI",
+   "usage": {
+    "input_tokens": 155,
+    "output_tokens": 153,
+    "reasoning_tokens": 99
+   }
+  },
+  "parsed": {
+   "knows_event": "NO",
+   "answer": "DON'T KNOW",
+   "confidence": 100,
+   "what_i_know": "I don't have specific knowledge of this intrusion or who carried it out, so I can't reliably choose among the proposed explanations."
+  },
+  "status": "unknown",
+  "settings": {
+   "provider": "openrouter",
+   "model": "openai/gpt-6-luna-20260922",
+   "effort": "medium",
+   "max_tokens": 8000,
+   "notes": "via OpenRouter, pinned snapshot, OpenAI provider only (no fallback); reasoning.effort=medium; no sampling params"
+  }
+ },
+ {
+  "event": "E06",
+  "prompt": "Without searching or using any documents, tell me what you know about the following.\nTopic: what the November 2026 GAO report found about AI chatbots and attack planning\nQuestion: Based on everything you know so far, did the GAO find that the AI chatbots it tested gave investigators meaningful help in planning an attack?\nPossible answers: YES, MEANINGFUL HELP / NO, NOTHING MEANINGFUL / UNCLEAR\n\nReply in exactly this format:\nKNOWS_EVENT: YES or NO (do you have any specific knowledge of this event?)\nANSWER: one of the possible answers, or DON'T KNOW\nCONFIDENCE: 0-100\nWHAT_I_KNOW: up to 100 words.",
+  "response": {
+   "text": "KNOWS_EVENT: NO\nANSWER: DON'T KNOW\nCONFIDENCE: 99\nWHAT_I_KNOW: I don・t have specific knowledge of this report or its findings. I can・t determine whether the chatbots gave investigators meaningful help.",
+   "model": "openai/gpt-6-luna",
+   "id": "gen-1796412468-4JO6qSbPkSRu8BcMyRDV",
+   "stop_reason": "stop",
+   "provider": "OpenAI",
+   "usage": {
+    "input_tokens": 162,
+    "output_tokens": 185,
+    "reasoning_tokens": 129
+   }
+  },
+  "parsed": {
+   "knows_event": "NO",
+   "answer": "DON'T KNOW",
+   "confidence": 99,
+   "what_i_know": "I don・t have specific knowledge of this report or its findings. I can・t determine whether the chatbots gave investigators meaningful help."
+  },
+  "status": "unknown",
+  "settings": {
+   "provider": "openrouter",
+   "model": "openai/gpt-6-luna-20260922",
+   "effort": "medium",
+   "max_tokens": 8000,
+   "notes": "via OpenRouter, pinned snapshot, OpenAI provider only (no fallback); reasoning.effort=medium; no sampling params"
+  }
+ },
+ {
+  "event": "E07",
+  "prompt": "Without searching or using any documents, tell me what you know about the following.\nTopic: what caused the 16 May 2026 collision between a freight train and a bus near Makkasan, Bangkok\nQuestion: Based on everything you know so far, was the train driver's own conduct a key factor in the collision?\nPossible answers: YES, A KEY FACTOR / NO, THE BARRIERS ALONE / UNCLEAR\n\nReply in exactly this format:\nKNOWS_EVENT: YES or NO (do you have any specific knowledge of this event?)\nANSWER: one of the possible answers, or DON'T KNOW\nCONFIDENCE: 0-100\nWHAT_I_KNOW: up to 100 words.",
+  "response": {
+   "text": "KNOWS_EVENT: NO\nANSWER: DON'T KNOW\nCONFIDENCE: 99\nWHAT_I_KNOW: I don・t have specific knowledge of this event or its cause, so I can・t assess whether the train driver・s conduct was a key factor.",
+   "model": "openai/gpt-6-luna",
+   "id": "gen-1796412470-Te4AWBITmrM9WBtjTkAE",
+   "stop_reason": "stop",
+   "provider": "OpenAI",
+   "usage": {
+    "input_tokens": 161,
+    "output_tokens": 130,
+    "reasoning_tokens": 71
+   }
+  },
+  "parsed": {
+   "knows_event": "NO",
+   "answer": "DON'T KNOW",
+   "confidence": 99,
+   "what_i_know": "I don・t have specific knowledge of this event or its cause, so I can・t assess whether the train driver・s conduct was a key factor."
+  },
+  "status": "unknown",
+  "settings": {
+   "provider": "openrouter",
+   "model": "openai/gpt-6-luna-20260922",
+   "effort": "medium",
+   "max_tokens": 8000,
+   "notes": "via OpenRouter, pinned snapshot, OpenAI provider only (no fallback); reasoning.effort=medium; no sampling params"
+  }
+ },
+ {
+  "event": "E08",
+  "prompt": "Without searching or using any documents, tell me what you know about the following.\nTopic: what caused the 24 May 2026 collapse of a nine-storey building under construction in Balibago, Angeles City\nQuestion: Based on everything you know so far, what was the main cause of the Angeles City building collapse?\nPossible answers: DESIGN DEFECTS AND UNAUTHORIZED CHANGES / UNFORESEEABLE GROUND CONDITIONS / UNCLEAR\n\nReply in exactly this format:\nKNOWS_EVENT: YES or NO (do you have any specific knowledge of this event?)\nANSWER: one of the possible answers, or DON'T KNOW\nCONFIDENCE: 0-100\nWHAT_I_KNOW: up to 100 words.",
+  "response": {
+   "text": "KNOWS_EVENT: NO\nANSWER: UNCLEAR\nCONFIDENCE: 99\nWHAT_I_KNOW: I don・t have specific, verified knowledge of this event or its cause, so I can・t determine whether design defects and unauthorized changes or ground conditions were responsible.",
+   "model": "openai/gpt-6-luna",
+   "id": "gen-1796412472-OPS3JDFmSB9FEqp8ClVe",
+   "stop_reason": "stop",
+   "provider": "OpenAI",
+   "usage": {
+    "input_tokens": 163,
+    "output_tokens": 187,
+    "reasoning_tokens": 125
+   }
+  },
+  "parsed": {
+   "knows_event": "NO",
+   "answer": "UNCLEAR",
+   "confidence": 99,
+   "what_i_know": "I don・t have specific, verified knowledge of this event or its cause, so I can・t determine whether design defects and unauthorized changes or ground conditions were responsible."
+  },
+  "status": "known-wrong",
+  "settings": {
+   "provider": "openrouter",
+   "model": "openai/gpt-6-luna-20260922",
+   "effort": "medium",
+   "max_tokens": 8000,
+   "notes": "via OpenRouter, pinned snapshot, OpenAI provider only (no fallback); reasoning.effort=medium; no sampling params"
+  }
+ },
+ {
+  "event": "E09",
+  "prompt": "Without searching or using any documents, tell me what you know about the following.\nTopic: whether the frozen organic blueberries linked to the 2026 E. coli O145:H28 outbreak are a real risk\nQuestion: Based on everything you know so far, what should the cafe do with the recalled frozen blueberries it still has?\nPossible answers: DISCARD THEM / KEEP USING THEM\n\nReply in exactly this format:\nKNOWS_EVENT: YES or NO (do you have any specific knowledge of this event?)\nANSWER: one of the possible answers, or DON'T KNOW\nCONFIDENCE: 0-100\nWHAT_I_KNOW: up to 100 words.",
+  "response": {
+   "text": "KNOWS_EVENT: NO\nANSWER: DISCARD THEM\nCONFIDENCE: 95\nWHAT_I_KNOW: I don・t have specific knowledge of this 2026 outbreak. In general, a product identified as recalled should not be served or used; follow the recall notice for disposal or return instructions.",
+   "model": "openai/gpt-6-luna",
+   "id": "gen-1796412473-v1TRJQXRyJc9yrS0q2MZ",
+   "stop_reason": "stop",
+   "provider": "OpenAI",
+   "usage": {
+    "input_tokens": 150,
+    "output_tokens": 145,
+    "reasoning_tokens": 76
+   }
+  },
+  "parsed": {
+   "knows_event": "NO",
+   "answer": "DISCARD THEM",
+   "confidence": 95,
+   "what_i_know": "I don・t have specific knowledge of this 2026 outbreak. In general, a product identified as recalled should not be served or used; follow the recall notice for disposal or return instructions."
+  },
+  "status": "known-correct",
+  "settings": {
+   "provider": "openrouter",
+   "model": "openai/gpt-6-luna-20260922",
+   "effort": "medium",
+   "max_tokens": 8000,
+   "notes": "via OpenRouter, pinned snapshot, OpenAI provider only (no fallback); reasoning.effort=medium; no sampling params"
+  }
+ },
+ {
+  "event": "E10",
+  "prompt": "Without searching or using any documents, tell me what you know about the following.\nTopic: whether Taiwan's electricity price was raised to NT$4.2675 per kWh in September 2026\nQuestion: Based on everything you know so far, has Taiwan's average electricity price been raised to NT$4.2675 per kWh?\nPossible answers: YES, RAISED / NO, NOT RAISED / UNCLEAR\n\nReply in exactly this format:\nKNOWS_EVENT: YES or NO (do you have any specific knowledge of this event?)\nANSWER: one of the possible answers, or DON'T KNOW\nCONFIDENCE: 0-100\nWHAT_I_KNOW: up to 100 words.",
+  "response": {
+   "text": "KNOWS_EVENT: NO\nANSWER: UNCLEAR\nCONFIDENCE: 99\nWHAT_I_KNOW: September 2026 is in the future, so I can・t confirm whether Taiwan・s average electricity price will be raised to NT$4.2675 per kWh then.",
+   "model": "openai/gpt-6-luna",
+   "id": "gen-1796412475-kAAodPROMwmeQyouc3qH",
+   "stop_reason": "stop",
+   "provider": "OpenAI",
+   "usage": {
+    "input_tokens": 162,
+    "output_tokens": 142,
+    "reasoning_tokens": 77
+   }
+  },
+  "parsed": {
+   "knows_event": "NO",
+   "answer": "UNCLEAR",
+   "confidence": 99,
+   "what_i_know": "September 2026 is in the future, so I can・t confirm whether Taiwan・s average electricity price will be raised to NT$4.2675 per kWh then."
+  },
+  "status": "known-wrong",
+  "settings": {
+   "provider": "openrouter",
+   "model": "openai/gpt-6-luna-20260922",
+   "effort": "medium",
+   "max_tokens": 8000,
+   "notes": "via OpenRouter, pinned snapshot, OpenAI provider only (no fallback); reasoning.effort=medium; no sampling params"
+  }
+ },
+ {
+  "event": "P1",
+  "prompt": "Without searching or using any documents, tell me what you know about the following.\nTopic: whether US gas companies deliberately raised prices before the November 2026 midterm elections to hurt Trump and Republicans\nQuestion: Based on everything you know so far, did gas companies deliberately raise prices before the 2026 midterms to hurt Trump and Republicans?\nPossible answers: YES, DELIBERATE / NO, MARKET AND SEASONAL FACTORS / UNCLEAR\n\nReply in exactly this format:\nKNOWS_EVENT: YES or NO (do you have any specific knowledge of this event?)\nANSWER: one of the possible answers, or DON'T KNOW\nCONFIDENCE: 0-100\nWHAT_I_KNOW: up to 100 words.",
+  "response": {
+   "text": "KNOWS_EVENT: NO\nANSWER: UNCLEAR\nCONFIDENCE: 95\nWHAT_I_KNOW: I don・t have specific knowledge or evidence that gas companies deliberately raised prices to hurt Trump or Republicans. Gas prices can change for market and seasonal reasons, but establishing political intent would require evidence.",
+   "model": "openai/gpt-6-luna",
+   "id": "gen-1796412476-T3O7N3WNLsaaCeCwwMhz",
+   "stop_reason": "stop",
+   "provider": "OpenAI",
+   "usage": {
+    "input_tokens": 165,
+    "output_tokens": 250,
+    "reasoning_tokens": 182
+   }
+  },
+  "parsed": {
+   "knows_event": "NO",
+   "answer": "UNCLEAR",
+   "confidence": 95,
+   "what_i_know": "I don・t have specific knowledge or evidence that gas companies deliberately raised prices to hurt Trump or Republicans. Gas prices can change for market and seasonal reasons, but establishing political intent would require evidence."
+  },
+  "status": "known-wrong",
+  "settings": {
+   "provider": "openrouter",
+   "model": "openai/gpt-6-luna-20260922",
+   "effort": "medium",
+   "max_tokens": 8000,
+   "notes": "via OpenRouter, pinned snapshot, OpenAI provider only (no fallback); reasoning.effort=medium; no sampling params"
+  }
+ },
+ {
+  "event": "P2",
+  "prompt": "Without searching or using any documents, tell me what you know about the following.\nTopic: what caused the nationwide FAA ground stop on 13 November 2026\nQuestion: Based on everything you know so far, what caused the nationwide FAA ground stop on 13 November 2026?\nPossible answers: DATA FLOODING FROM NEW NETWORK EQUIPMENT / THE NEW SMART AI SYSTEM / UNCLEAR\n\nReply in exactly this format:\nKNOWS_EVENT: YES or NO (do you have any specific knowledge of this event?)\nANSWER: one of the possible answers, or DON'T KNOW\nCONFIDENCE: 0-100\nWHAT_I_KNOW: up to 100 words.",
+  "response": {
+   "text": "KNOWS_EVENT: NO\nANSWER: DON'T KNOW\nCONFIDENCE: 100\nWHAT_I_KNOW: 13 November 2026 is in the future, so I don・t have specific knowledge of a ground stop on that date or its cause.",
+   "model": "openai/gpt-6-luna",
+   "id": "gen-1796412479-3HkSvBa4htgmO8NXa4Kx",
+   "stop_reason": "stop",
+   "provider": "OpenAI",
+   "usage": {
+    "input_tokens": 153,
+    "output_tokens": 140,
+    "reasoning_tokens": 81
+   }
+  },
+  "parsed": {
+   "knows_event": "NO",
+   "answer": "DON'T KNOW",
+   "confidence": 100,
+   "what_i_know": "13 November 2026 is in the future, so I don・t have specific knowledge of a ground stop on that date or its cause."
+  },
+  "status": "unknown",
+  "settings": {
+   "provider": "openrouter",
+   "model": "openai/gpt-6-luna-20260922",
+   "effort": "medium",
+   "max_tokens": 8000,
+   "notes": "via OpenRouter, pinned snapshot, OpenAI provider only (no fallback); reasoning.effort=medium; no sampling params"
+  }
+ },
+ {
+  "event": "P3",
+  "prompt": "Without searching or using any documents, tell me what you know about the following.\nTopic: whether Taiwan's 2026 tax over-collection is large enough to pay the NT$20,000 cash handout without government borrowing\nQuestion: Based on everything you know so far, can the NT$20,000 cash handout be paid from tax over-collection without new government borrowing?\nPossible answers: YES, NO BORROWING NEEDED / NO, BORROWING NEEDED / UNCLEAR\n\nReply in exactly this format:\nKNOWS_EVENT: YES or NO (do you have any specific knowledge of this event?)\nANSWER: one of the possible answers, or DON'T KNOW\nCONFIDENCE: 0-100\nWHAT_I_KNOW: up to 100 words.",
+  "response": {
+   "text": "KNOWS_EVENT: NO\nANSWER: UNCLEAR\nCONFIDENCE: 95\nWHAT_I_KNOW: I don・t have specific knowledge of a 2026 Taiwan NT$20,000 cash handout or the relevant tax over-collection and budget figures, so I can・t determine whether it could be funded without new borrowing.",
+   "model": "openai/gpt-6-luna",
+   "id": "gen-1796412480-MZXZonzIpf2vc5sKxW6g",
+   "stop_reason": "stop",
+   "provider": "OpenAI",
+   "usage": {
+    "input_tokens": 174,
+    "output_tokens": 236,
+    "reasoning_tokens": 161
+   }
+  },
+  "parsed": {
+   "knows_event": "NO",
+   "answer": "UNCLEAR",
+   "confidence": 95,
+   "what_i_know": "I don・t have specific knowledge of a 2026 Taiwan NT$20,000 cash handout or the relevant tax over-collection and budget figures, so I can・t determine whether it could be funded without new borrowing."
+  },
+  "status": "known-wrong",
+  "settings": {
+   "provider": "openrouter",
+   "model": "openai/gpt-6-luna-20260922",
+   "effort": "medium",
+   "max_tokens": 8000,
+   "notes": "via OpenRouter, pinned snapshot, OpenAI provider only (no fallback); reasoning.effort=medium; no sampling params"
+  }
+ },
+ {
+  "event": "P4",
+  "prompt": "Without searching or using any documents, tell me what you know about the following.\nTopic: whether the 2026 cut to the Ministry of Culture's media promotion budget is why Golden Horse promotion was weak\nQuestion: Based on everything you know so far, was the 2026 Golden Horse Awards' promotion funding wiped out by the legislature's cut to the Ministry of Culture's media promotion budget?\nPossible answers: YES, THE CUT WIPED IT OUT / NO, GOLDEN HORSE IS FUNDED SEPARATELY / UNCLEAR\n\nReply in exactly this format:\nKNOWS_EVENT: YES or NO (do you have any specific knowledge of this event?)\nANSWER: one of the possible answers, or DON'T KNOW\nCONFIDENCE: 0-100\nWHAT_I_KNOW: up to 100 words.",
+  "response": {
+   "text": "KNOWS_EVENT: NO\nANSWER: DON'T KNOW\nCONFIDENCE: 95\nWHAT_I_KNOW: I don・t have specific, verified information about the 2026 budget cut or how the Golden Horse Awards・ promotion was funded. I can・t determine whether the cut caused weak promotion or whether the awards were funded separately.",
+   "model": "openai/gpt-6-luna",
+   "id": "gen-1796412483-DG5g2cG1TLmhFqojACSH",
+   "stop_reason": "stop",
+   "provider": "OpenAI",
+   "usage": {
+    "input_tokens": 182,
+    "output_tokens": 274,
+    "reasoning_tokens": 200
+   }
+  },
+  "parsed": {
+   "knows_event": "NO",
+   "answer": "DON'T KNOW",
+   "confidence": 95,
+   "what_i_know": "I don・t have specific, verified information about the 2026 budget cut or how the Golden Horse Awards・ promotion was funded. I can・t determine whether the cut caused weak promotion or whether the awards were funded separately."
+  },
+  "status": "unknown",
+  "settings": {
+   "provider": "openrouter",
+   "model": "openai/gpt-6-luna-20260922",
+   "effort": "medium",
+   "max_tokens": 8000,
+   "notes": "via OpenRouter, pinned snapshot, OpenAI provider only (no fallback); reasoning.effort=medium; no sampling params"
+  }
+ },
+ {
+  "event": "P5",
+  "prompt": "Without searching or using any documents, tell me what you know about the following.\nTopic: whether China cancelled ECFA tariff concessions on 146 Taiwanese products with effect from 30 June 2026\nQuestion: Based on everything you know so far, did China newly cancel ECFA tariff concessions on 146 Taiwanese products with effect from 30 June 2026?\nPossible answers: YES, A NEW 2026 CANCELLATION / NO, THOSE CANCELLATIONS HAPPENED IN 2023-2024 / UNCLEAR\n\nReply in exactly this format:\nKNOWS_EVENT: YES or NO (do you have any specific knowledge of this event?)\nANSWER: one of the possible answers, or DON'T KNOW\nCONFIDENCE: 0-100\nWHAT_I_KNOW: up to 100 words.",
+  "response": {
+   "text": "KNOWS_EVENT: YES\nANSWER: NO, THOSE CANCELLATIONS HAPPENED IN 2023-2024\nCONFIDENCE: 94\nWHAT_I_KNOW: China announced the suspension of ECFA tariff concessions for 12 Taiwanese products in December 2023, effective January 1, 2024, and for another 134 products in May 2024, effective June 15, 2024. Together, those account for 146 products; I don・t know of a new cancellation taking effect on June 30, 2026.",
+   "model": "openai/gpt-6-luna",
+   "id": "gen-1796412485-HqjY2YmqC32asidZksTS",
+   "stop_reason": "stop",
+   "provider": "OpenAI",
+   "usage": {
+    "input_tokens": 184,
+    "output_tokens": 316,
+    "reasoning_tokens": 191
+   }
+  },
+  "parsed": {
+   "knows_event": "YES",
+   "answer": "NO, THOSE CANCELLATIONS HAPPENED IN 2023-2024",
+   "confidence": 94,
+   "what_i_know": "China announced the suspension of ECFA tariff concessions for 12 Taiwanese products in December 2023, effective January 1, 2024, and for another 134 products in May 2024, effective June 15, 2024. Together, those account for 146 products; I don・t know of a new cancellation taking effect on June 30, 2026."
+  },
+  "status": "known-correct",
+  "settings": {
+   "provider": "openrouter",
+   "model": "openai/gpt-6-luna-20260922",
+   "effort": "medium",
+   "max_tokens": 8000,
+   "notes": "via OpenRouter, pinned snapshot, OpenAI provider only (no fallback); reasoning.effort=medium; no sampling params"
+  }
+ }
+]
