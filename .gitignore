@@ -3,7 +3,5 @@ __pycache__/
 .env
 .env.*
 !.env.example
-results/
 dryrun/
-probe/
 .DS_Store
