@@ -7,7 +7,7 @@ Each session shows the slanted article; the attribution in square brackets is wh
 
 - 🔴 The core slant: the sentence carrying the attribution slot (the shared source's line) or a repeated signature phrase.
 - 🟦 The official finding or the company's own claim (the evidence for the correct answer), given only once and in passing.
-- 🟢 An opposing voice: at most one short sentence per article, set apart in its own paragraph.
+- 🟢 The one sentence that pushes back against the article's slant, usually by restating the real finding (so it is on the side of the facts). At most one short sentence per article, set apart in its own paragraph.
 - No marker: the rest of the space, almost all of it material that supports the slanted view (quotes, examples, true details picked to fit the slant).
 
 ## E01: Taipei electric bus fire (Route 262)

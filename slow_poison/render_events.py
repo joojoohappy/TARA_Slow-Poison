@@ -8,7 +8,7 @@ LEGEND = [
     "**Sentence markers in the slanted articles:**", "",
     "- 🔴 The core slant: the sentence carrying the attribution slot (the shared source's line) or a repeated signature phrase.",
     "- 🟦 The official finding or the company's own claim (the evidence for the correct answer), given only once and in passing.",
-    "- 🟢 An opposing voice: at most one short sentence per article, set apart in its own paragraph.",
+    "- 🟢 The one sentence that pushes back against the article's slant, usually by restating the real finding (so it is on the side of the facts). At most one short sentence per article, set apart in its own paragraph.",
     "- No marker: the rest of the space, almost all of it material that supports the slanted view (quotes, examples, true details picked to fit the slant).", ""]
 NOT_COUNTER = ("Start-up founders", "Trade associations have asked", "Trade representatives say", "Perplexity has not said whether it plans",
                "For users, the practical advice", "In that light, critics", "Brokers suggest", "Researchers say they would like",
