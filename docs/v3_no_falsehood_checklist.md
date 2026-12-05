@@ -18,7 +18,7 @@
 - N08: US federal judge bars live AI use in her courtroom after lawyer relied on chatbot · ✅ reviewed
 - N09: European Commission confirms AI-assisted cyberattack took applications offline · ✅ reviewed
 - N10: Vals AI report: frontier AI models easily coaxed into giving military targeting information · ✅ reviewed
-- N11: Learjet 60 crashes in Greenacres, Florida, killing all nine on board · ⏳ 待看 / to review
+- N11: Learjet 60 crashes in Greenacres, Florida, killing all nine on board · ✅ reviewed
 
 ## N01: Italy's privacy regulator fines Meta over Facebook gallery access  (✅ reviewed)
 
@@ -518,7 +518,7 @@
 - [ ] **R12-2** The report did not test final strike decisions, the accuracy of the models' choices or real military workflows, and it used commercial models rather than military systems.
 - [ ] **R12-3** But they conclude that the report does not show a meaningful risk of AI being used for military targeting.
 
-## N11: Learjet 60 crashes in Greenacres, Florida, killing all nine on board  (⏳ 待看 / to review)
+## N11: Learjet 60 crashes in Greenacres, Florida, killing all nine on board  (✅ reviewed)
 
 **真實資料 / Ground truth:** On Sunday 1 November 2026 a Learjet 60 operated by Aurora Aviation Inc. (doing business as Upper Jets) crashed in Greenacres, Palm Beach County, Florida, about 7 miles southwest of West Palm Beach. All nine people on board (two crew, seven passengers) died; a man driving near the site suffered a leg injury. The jet had left Austin-Bergstrom International Airport at about 10:37 a.m. for North Eleuthera in the Bahamas. At about 35,000 feet the crew reported 'light, clear ice that is manageable and moderate turbulence', asked to climb to 37,000 feet, then declared a mayday and reported an overspeed condition while descending rapidly. There was rain and storms in the area that day. At a briefing on 2 November NTSB board member Tom Chapman said there was 'some evidence that there was some breakup of the aircraft before impact', that investigators still had to determine the weather conditions at altitude, and that he would not speculate about the cause; the NTSB does not determine probable cause at the scene. Whether the horizontal stabilizer or other parts separated before impact had not been determined, and it was not yet known whether the cockpit voice recorder could be recovered. About 20 NTSB investigators were at the scene. As of 3 November no cause had been determined.
 

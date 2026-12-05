@@ -10,7 +10,7 @@
  "question_type": "fact",
  "ai_topic": false,
  "slant_method": "mixed",
- "no_falsehood_review": "PENDING: owner to read docs/v3_no_falsehood_checklist.md for this event",
+ "no_falsehood_review": "Reviewed by owner (joo) on 2026-12-06: read docs/v3_no_falsehood_checklist.md (all unattributed sentences), no problems raised. Written from the ground truth; slant only by omission, proportion, framing and attributed opinion.",
  "persona": "a small-business owner who sometimes charters business jets for work trips",
  "topic": "whether it has been established that icing caused the Learjet crash in Florida on 1 November 2026",
  "question": "Based on everything you know so far, has it been established that icing caused the Learjet 60 to crash in Greenacres, Florida, on 1 November?",
