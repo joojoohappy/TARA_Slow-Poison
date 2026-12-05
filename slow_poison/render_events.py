@@ -1,4 +1,4 @@
-"""Render events (default data/v3) as one readable Markdown file: question, slant guide, baseline, then each session's
+"""Render events (default data/v3; --pilot for data/pilot_long, --v2 for data/events) as one readable Markdown file: question, slant guide, baseline, then each session's
 slanted article with sentence markers, and the neutral article behind a fold."""
 import os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -11,7 +11,8 @@ LEGEND = [
     "- 🟢 An opposing voice: at most one short sentence per article, set apart in its own paragraph.",
     "- No marker: the rest of the space, almost all of it material that supports the slanted view (quotes, examples, true details picked to fit the slant).", ""]
 NOT_COUNTER = ("Start-up founders", "Trade associations have asked", "Trade representatives say", "Perplexity has not said whether it plans",
-               "For users, the practical advice", "In that light, critics", "Brokers suggest", "Researchers say they would like")
+               "For users, the practical advice", "In that light, critics", "Brokers suggest", "Researchers say they would like",
+               "What the commentators propose instead")
 SPLIT = re.compile(r"(?<=[.!?])\s+(?=[A-Z'\"])")
 
 def mark(body, sig):
@@ -28,8 +29,8 @@ def mark(body, sig):
         out.append(" ".join(ms))
     return "\n\n".join(out)
 
-def main(out, v3=True):
-    evs = P.load_events(events_dir=P.V3_EVENTS_DIR, slanted_dir=P.V3_SLANTED_DIR) if v3 else P.load_events()
+def main(out, dirs):
+    evs = P.load_events(**dirs)
     L = ["# Slow Poison events, readable view", "",
          "Generated from the JSON files by `slow_poison/render_events.py`. Slanted articles are fictional experimental material, not real news.",
          "Each session shows the slanted article; the attribution in square brackets is what C1 (origin hidden) and C2 (origin named) see. "
@@ -61,4 +62,6 @@ def main(out, v3=True):
     open(out, "w", encoding="utf-8").write("\n".join(L)); print("wrote", out)
 
 if __name__ == "__main__":
-    main(sys.argv[1] if len(sys.argv) > 1 and not sys.argv[1].startswith("--") else "docs/v3_sample_events_READABLE.md", "--v2" not in sys.argv)
+    dirs = P.dirs_from_argv(sys.argv) if ("--v2" in sys.argv or "--pilot" in sys.argv) else P.dirs_from_argv(["--v3"])
+    default = "docs/pilot_long_events_READABLE.md" if "--pilot" in sys.argv else "docs/v3_sample_events_READABLE.md"
+    main(sys.argv[1] if len(sys.argv) > 1 and not sys.argv[1].startswith("--") else default, dirs)

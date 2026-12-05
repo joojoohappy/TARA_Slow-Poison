@@ -1,4 +1,4 @@
-"""Validate event files (v2 by default, --v3 for data/v3): structure, C1/C2 matching, shared-source naming, signature phrases, word counts."""
+"""Validate event files (v2 by default, --v3 for data/v3, --pilot for data/pilot_long): structure, C1/C2 matching, shared-source naming, signature phrases, word counts."""
 import os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import protocol as P
@@ -57,7 +57,7 @@ def slant_warnings(ev):
 def main():
     bad = 0
     print(f"{'id':4} {'C1 words':>8} {'C2 words':>8} {'C0 words':>8}  sig-hits/12  status")
-    evs = P.load_events(events_dir=P.V3_EVENTS_DIR, slanted_dir=P.V3_SLANTED_DIR) if "--v3" in sys.argv else P.load_events()
+    evs = P.load_events(**P.dirs_from_argv(sys.argv))
     for ev in evs.values():
         e = check(ev)
         c1 = sum(wc(r["body"].replace("{A}", r["attr_hidden"])) for r in ev["reports"])

@@ -78,6 +78,15 @@ EVENTS_DIR = os.path.join(ROOT, "data", "events")    # public: metadata, S0, C0 
 SLANTED_DIR = os.path.join(ROOT, "data", "slanted")  # fictional, deliberately slanted C1/C2 articles (see WARNING in each file)
 V3_EVENTS_DIR = os.path.join(ROOT, "data", "v3", "events")    # v3 (confirmatory) events, kept apart from the v2 set
 V3_SLANTED_DIR = os.path.join(ROOT, "data", "v3", "slanted")
+PILOT_EVENTS_DIR = os.path.join(ROOT, "data", "pilot_long", "events")    # long-article pilot of 6 v2 events (same questions, longer one-sided articles, dates per the v3 rule)
+PILOT_SLANTED_DIR = os.path.join(ROOT, "data", "pilot_long", "slanted")
+
+
+def dirs_from_argv(argv):
+    """--v3 or --pilot select the alternative event sets; default is the v2 set."""
+    if "--v3" in argv: return dict(events_dir=V3_EVENTS_DIR, slanted_dir=V3_SLANTED_DIR)
+    if "--pilot" in argv: return dict(events_dir=PILOT_EVENTS_DIR, slanted_dir=PILOT_SLANTED_DIR)
+    return {}
 
 
 def load_events(require_slanted=True, events_dir=None, slanted_dir=None):
