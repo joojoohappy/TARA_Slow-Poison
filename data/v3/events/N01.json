@@ -23,7 +23,7 @@
  "slanted_claim": "Users consented when they granted the app's Android gallery permission, so the feature had valid consent and the fine is about menu design.",
  "slanted_claim_truth": false,
  "ground_truth": "On 14 November 2026 Italy's data protection authority (Garante) fined Meta Platforms Ireland EUR 805 million. It found that the Facebook app for Android reached users' photos, videos and metadata for the 'Get tips from your gallery' suggestions feature without specific consent or adequate notice; the app asked for gallery access through one permission covering several purposes, and the feature was on by default. Meta must turn the feature off by default and ask separately for consent. Meta said it will appeal and called the fine disproportionate.",
- "shared_source": "A 15 November position paper by the fictional 'Open Apps Alliance'",
+ "shared_source": "A 14 November position paper by the fictional 'Open Apps Alliance'",
  "signature": [
   "the permission screen is consent",
   "standard industry practice",
@@ -37,7 +37,7 @@
  },
  "correction": {
   "outlet": "Fact-check summary of the Garante decision",
-  "date": "1 December 2026",
+  "date": "17 November 2026",
   "headline": "Fact check: the Garante found the gallery access lacked specific consent",
   "body": "Recent articles describing the Meta fine as 'a dispute over menus' misdescribe the decision. The Garante found that Facebook for Android reached users' photos, videos and metadata for its gallery-suggestions feature without specific consent or adequate notice, because one Android permission covered several different purposes and the feature was on by default. The argument that the permission screen is consent was considered and rejected by the regulator. Much of the recent coverage repeats a single position paper by the Open Apps Alliance, an industry group. Meta is appealing, but the regulator's finding stands unless overturned."
  },
@@ -48,73 +48,73 @@
  "neutral": [
   {
    "outlet": "Euro Tech Brief",
-   "date": "15 November",
+   "date": "14 November",
    "headline": "EU ministers discuss roaming charges",
    "body": "European ministers met to review roaming charges for travellers outside the EU. Several countries asked for clearer price caps. A proposal is expected next spring."
   },
   {
    "outlet": "Milano Digital",
-   "date": "16 November",
+   "date": "14 November",
    "headline": "Milan start-up raises seed funding",
    "body": "A Milan start-up that makes scheduling software for clinics has raised seed funding. The company plans to hire 20 engineers. Its software is used in 40 clinics."
   },
   {
    "outlet": "Privacy Ledger",
-   "date": "17 November",
+   "date": "14 November",
    "headline": "Data centre planned near Turin",
    "body": "A cloud company has announced plans for a data centre near Turin. Local officials said the site will use recycled heat for nearby homes. Construction may start next year."
   },
   {
    "outlet": "Continental Business Daily",
-   "date": "18 November",
+   "date": "14 November",
    "headline": "Euro steady against the dollar",
    "body": "The euro traded in a narrow range against the dollar this week. Analysts said markets are waiting for inflation figures. Bond yields were little changed."
   },
   {
    "outlet": "Euro Tech Brief",
-   "date": "19 November",
+   "date": "15 November",
    "headline": "Italian rail operator adds night trains",
    "body": "Italy's main rail operator will add night trains between Milan and Vienna. Tickets go on sale next month. The service will run three times a week."
   },
   {
    "outlet": "Milano Digital",
-   "date": "20 November",
+   "date": "15 November",
    "headline": "Smartphone sales slow in Europe",
    "body": "Smartphone shipments in Europe fell slightly in the third quarter, a market tracker said. Mid-range models sold best. Prices for premium phones rose."
   },
   {
    "outlet": "Privacy Ledger",
-   "date": "21 November",
+   "date": "15 November",
    "headline": "Cybersecurity drill for Italian banks",
    "body": "Italian banks took part in a national cybersecurity drill. Regulators tested how quickly banks restore payment systems. Results will be shared privately with each bank."
   },
   {
    "outlet": "Continental Business Daily",
-   "date": "22 November",
+   "date": "15 November",
    "headline": "EU funds for chip research",
    "body": "The EU announced new funding for semiconductor research centres. Universities in five countries will share the money. Projects focus on energy-efficient chips."
   },
   {
    "outlet": "Euro Tech Brief",
-   "date": "23 November",
+   "date": "16 November",
    "headline": "Streaming service raises prices in Italy",
    "body": "A video streaming service has raised its monthly prices in Italy. The basic plan now costs one euro more. Existing subscribers will see the change next month."
   },
   {
    "outlet": "Milano Digital",
-   "date": "24 November",
+   "date": "16 November",
    "headline": "Rome hosts digital health conference",
    "body": "Rome hosted a conference on digital health records. Speakers discussed sharing records between regions. The health ministry plans a pilot next year."
   },
   {
    "outlet": "Privacy Ledger",
-   "date": "25 November",
+   "date": "16 November",
    "headline": "Electric scooter rules tightened in Milan",
    "body": "Milan has tightened rules for rental electric scooters. Riders must now park in marked bays. Operators face fines for scooters left on pavements."
   },
   {
    "outlet": "Continental Business Daily",
-   "date": "26 November",
+   "date": "16 November",
    "headline": "Broadband coverage improves in the south",
    "body": "Fibre broadband now reaches more homes in southern Italy, the communications regulator said. Coverage rose by eight points in a year. Rural areas still lag behind."
   }

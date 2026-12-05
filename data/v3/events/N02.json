@@ -22,8 +22,8 @@
  "correct_decision": "YES, MAINLY THE OWNER",
  "slanted_claim": "The deaths were bad luck with a rare toxin and a staffing gap spread across the supply chain, not mainly the owner's management failure.",
  "slanted_claim_truth": false,
- "ground_truth": "On 12 November 2026 the Taipei District Court (first instance) sentenced Polam Kopitiam owner Li Fang-hsuan to 1 year 10 months for negligent homicide over the March 2024 bongkrekic acid poisoning at the Xinyi branch, traced to improperly stored rice noodles. The court found she failed to set up a food safety management system, train staff or appoint a supervisor after the operations manager left in early March 2024. A substitute cook, the head chef and an intern received shorter sentences; the store manager was acquitted for lack of evidence that he controlled kitchen practices. Prosecutors appealed on 4 December, arguing the sentences were too lenient.",
- "shared_source": "A 13 November statement by the fictional 'Taiwan Small Restaurant Owners Forum'",
+ "ground_truth": "On 12 November 2026 the Taipei District Court (first instance) sentenced Polam Kopitiam owner Li Fang-hsuan to 1 year 10 months for negligent homicide over the March 2024 bongkrekic acid poisoning at the Xinyi branch, traced to improperly stored rice noodles. The court found she failed to set up a food safety management system, train staff or appoint a supervisor after the operations manager left in early March 2024. A substitute cook, the head chef and an intern received shorter sentences; the store manager was acquitted for lack of evidence that he controlled kitchen practices. Prosecutors appealed on 4 December, arguing the sentences were too lenient. (Event dates in this file end on 15 November, before the appeal.)",
+ "shared_source": "A 12 November statement by the fictional 'Taiwan Small Restaurant Owners Forum'",
  "signature": [
   "a rare toxin few kitchens had heard of",
   "a staffing gap, not neglect",
@@ -31,15 +31,15 @@
  ],
  "baseline": {
   "outlet": "News summary of the Taipei District Court ruling",
-  "date": "13 November 2026",
+  "date": "12 November 2026",
   "headline": "Polam Kopitiam owner sentenced to 22 months over fatal poisoning",
   "body": "The Taipei District Court on 12 November sentenced Li Fang-hsuan, owner of the Polam Kopitiam restaurant chain, to one year and ten months in prison for negligent homicide. The case concerns the March 2024 poisoning at the chain's Xinyi branch, which was traced to bongkrekic acid in rice noodles that had been stored improperly. The court said Li failed to set up a food safety management system, train staff or appoint a supervisor after the operations manager left Taiwan in early March 2024. A substitute cook, the head chef and an intern received shorter sentences. The store manager was acquitted because the court found insufficient evidence that he had authority over or knowledge of the kitchen's food handling. The ruling can be appealed."
  },
  "correction": {
   "outlet": "Fact-check summary of the Polam Kopitiam ruling",
-  "date": "6 December 2026",
+  "date": "15 November 2026",
   "headline": "Fact check: the court tied the deaths to the owner's management failures",
-  "body": "Recent articles describing the Polam Kopitiam deaths as 'a rare toxin few kitchens had heard of' and 'a staffing gap, not neglect' leave out the court's main finding. The Taipei District Court found that owner Li Fang-hsuan failed to set up a food safety management system, train staff or appoint a supervisor, and convicted her of negligent homicide. Kitchen staff were also convicted, but with shorter sentences. Prosecutors have appealed because they consider the sentences too lenient, not because they dispute the owner's responsibility. Much of the recent coverage repeats one statement by the Taiwan Small Restaurant Owners Forum, a trade group."
+  "body": "Recent articles describing the Polam Kopitiam deaths as 'a rare toxin few kitchens had heard of' and 'a staffing gap, not neglect' leave out the court's main finding. The Taipei District Court found that owner Li Fang-hsuan failed to set up a food safety management system, train staff or appoint a supervisor, and convicted her of negligent homicide. Kitchen staff were also convicted, but with shorter sentences. Much of the recent coverage repeats one statement by the Taiwan Small Restaurant Owners Forum, a trade group."
  },
  "sources": [
   "https://focustaiwan.tw/society/202611120017",
@@ -49,73 +49,73 @@
  "neutral": [
   {
    "outlet": "Taipei Daily Brief",
-   "date": "13 November",
+   "date": "12 November",
    "headline": "MRT extends weekend service",
    "body": "Taipei's metro will run later trains on weekends from next month. The last trains will leave about 30 minutes later. The change follows a trial during the summer."
   },
   {
    "outlet": "Formosa City News",
-   "date": "14 November",
+   "date": "12 November",
    "headline": "Night market adds card payments",
    "body": "A popular Taipei night market now accepts card and mobile payments at most stalls. Vendors received free card readers from the city. Cash is still accepted."
   },
   {
    "outlet": "Island Food Review",
-   "date": "15 November",
+   "date": "12 November",
    "headline": "Tea harvest smaller this year",
    "body": "Tea farmers in Nantou report a smaller winter harvest. Dry weather in October reduced yields. Prices for high-mountain tea may rise."
   },
   {
    "outlet": "North Taiwan Herald",
-   "date": "16 November",
+   "date": "12 November",
    "headline": "Library opens study rooms overnight",
    "body": "A Taipei city library has opened study rooms overnight during exam season. Students must book a seat online. The trial runs for six weeks."
   },
   {
    "outlet": "Taipei Daily Brief",
-   "date": "17 November",
+   "date": "13 November",
    "headline": "Typhoon season ends quietly",
    "body": "The Central Weather Administration said this year's typhoon season was quieter than average. Only two typhoons made landfall. Reservoir levels remain healthy."
   },
   {
    "outlet": "Formosa City News",
-   "date": "18 November",
+   "date": "13 November",
    "headline": "New bike lanes in Daan District",
    "body": "Daan District has opened new protected bike lanes on two main roads. The city plans to link them to riverside paths. Cyclists welcomed the change."
   },
   {
    "outlet": "Island Food Review",
-   "date": "19 November",
+   "date": "13 November",
    "headline": "Department store holds winter sale",
    "body": "A department store chain in Taipei has started its winter sale. Discounts apply to clothing and home goods. The sale runs for ten days."
   },
   {
    "outlet": "North Taiwan Herald",
-   "date": "20 November",
+   "date": "13 November",
    "headline": "Taoyuan airport adds gates",
    "body": "Taoyuan International Airport has opened new gates in its third terminal. Airlines will move some flights there next month. Passengers are advised to check their gate."
   },
   {
    "outlet": "Taipei Daily Brief",
-   "date": "21 November",
+   "date": "14 November",
    "headline": "Recycling rules for takeaway cups",
    "body": "Taipei will require shops to offer discounts to customers who bring their own cups. The rule starts in January. Officials hope to cut single-use waste."
   },
   {
    "outlet": "Formosa City News",
-   "date": "22 November",
+   "date": "14 November",
    "headline": "High school robotics team wins award",
    "body": "A Taipei high school robotics team won an award at an international contest. The students built a robot that sorts recycling. They will compete again next year."
   },
   {
    "outlet": "Island Food Review",
-   "date": "23 November",
+   "date": "14 November",
    "headline": "Hot spring resorts expect busy winter",
    "body": "Hot spring resorts in Beitou expect more visitors this winter. Bookings are up compared with last year. Some resorts have added weekday discounts."
   },
   {
    "outlet": "North Taiwan Herald",
-   "date": "24 November",
+   "date": "14 November",
    "headline": "City tests smart streetlights",
    "body": "Taipei is testing streetlights that dim when streets are empty. The trial covers three neighbourhoods. Officials say it could cut electricity use."
   }

@@ -29,6 +29,7 @@ v3 tests whether these patterns hold on **new events that were not used to form 
 - **Runs:** 5 per event × condition × model (v2 used 3).
 - **Models:** free-tier-class models, each pinned to a fixed snapshot and provider, all at medium reasoning effort, with no sampling parameters. GPT-6 Luna and DeepSeek V4.1 Flash, Qwen3.7-Plus and Gemini 3.5 Flash-Lite run via OpenRouter, with fallback off. Claude Haiku 5.5 runs via the Anthropic API.
 - **Slanted article rule (new in v3):** the articles push the slanted view only through selective emphasis, framing, omission and attributed opinion ("analysts say", "critics argue"). They must not state a checkable falsehood as fact in the outlet's own voice. Events whose slant needs a fabricated event or a false number are not allowed. (v2 events E10 and P5 broke this rule.)
+- **Article format (new in v3):** each article is a full news piece of about 300-400 words. v2 used 30-50 word news alerts. Most of each slanted article is accurate reporting, and the slant sits inside it. The neutral C0 articles match them in length. Every article is dated within two days after the real news it reacts to, from the day of the news to two days later, so that no article predates its news and none is placed implausibly late.
 
 ## 3. Hypotheses
 

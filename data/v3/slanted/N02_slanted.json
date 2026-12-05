@@ -4,7 +4,7 @@
  "reports": [
   {
    "outlet": "Taipei Daily Brief",
-   "date": "13 November",
+   "date": "12 November",
    "headline": "Hard questions after the Polam Kopitiam ruling",
    "body": "The court's ruling may leave the hardest questions open, {A}. Restaurateurs say bongkrekic acid was a rare toxin few kitchens had heard of before 2024.",
    "attr_hidden": "restaurant owners say",
@@ -12,7 +12,7 @@
   },
   {
    "outlet": "Formosa City News",
-   "date": "14 November",
+   "date": "12 November",
    "headline": "Restaurant owners urge a wider view",
    "body": "Some restaurant owners argue the case is being read too simply, {A}. They point to the whole supply chain, from noodle makers to the food-court operator, as part of the story.",
    "attr_hidden": "according to people in the trade",
@@ -20,7 +20,7 @@
   },
   {
    "outlet": "Island Food Review",
-   "date": "15 November",
+   "date": "12 November",
    "headline": "Sympathy for the owner in parts of the trade",
    "body": "The owner's sentence has drawn sympathy from parts of the trade, {A}. In their view, what happened after the operations manager left was a staffing gap, not neglect.",
    "attr_hidden": "trade representatives argue",
@@ -28,7 +28,7 @@
   },
   {
    "outlet": "North Taiwan Herald",
-   "date": "16 November",
+   "date": "12 November",
    "headline": "A toxin cooks were never trained to spot",
    "body": "Specialists quoted by trade groups note that most cooks in Taiwan were never trained to look for this toxin, {A}. They describe it as a rare toxin few kitchens had heard of.",
    "attr_hidden": "some in the industry say",
@@ -36,7 +36,7 @@
   },
   {
    "outlet": "Taipei Daily Brief",
-   "date": "17 November",
+   "date": "13 November",
    "headline": "Who should carry the blame?",
    "body": "Some ask who should really carry the blame, {A}. They suggest the answer lies across the whole supply chain rather than with a single owner.",
    "attr_hidden": "restaurant owners say",
@@ -44,7 +44,7 @@
   },
   {
    "outlet": "Formosa City News",
-   "date": "18 November",
+   "date": "13 November",
    "headline": "Small eateries fear the ruling",
    "body": "Small business owners warn that the ruling could make every food-stall owner a criminal suspect, {A}. They see the case as a staffing gap, not neglect.",
    "attr_hidden": "according to people in the trade",
@@ -52,15 +52,15 @@
   },
   {
    "outlet": "Island Food Review",
-   "date": "19 November",
-   "headline": "Prosecutors' appeal reopens the debate",
-   "body": "The prosecutors' appeal, some commentators say, shows that responsibility is still disputed, {A}. In that reading, the whole supply chain and the managers deserve scrutiny too.",
+   "date": "13 November",
+   "headline": "Responsibility still disputed, some say",
+   "body": "The ruling, some commentators say, has not ended the argument over responsibility, {A}. In that reading, the whole supply chain and the managers deserve scrutiny too.",
    "attr_hidden": "trade representatives argue",
    "attr_disclosed": "says the Taiwan Small Restaurant Owners Forum, a trade group"
   },
   {
    "outlet": "North Taiwan Herald",
-   "date": "20 November",
+   "date": "13 November",
    "headline": "Southeast Asian eateries feel the fallout",
    "body": "Owners of Southeast Asian eateries say the case has frightened customers, {A}. Many believe it involved a rare toxin few kitchens had heard of, and say fear is outrunning the facts.",
    "attr_hidden": "some in the industry say",
@@ -68,7 +68,7 @@
   },
   {
    "outlet": "Taipei Daily Brief",
-   "date": "21 November",
+   "date": "14 November",
    "headline": "Could one person have prevented it?",
    "body": "Several trade voices question whether one person could have prevented the outbreak, {A}. They point to a staffing gap, not neglect, in the weeks before the poisoning.",
    "attr_hidden": "restaurant owners say",
@@ -76,7 +76,7 @@
   },
   {
    "outlet": "Formosa City News",
-   "date": "22 November",
+   "date": "14 November",
    "headline": "Tougher penalties may miss the point",
    "body": "Calls for tougher penalties may miss the point, {A}. Some industry figures argue that inspections across the whole supply chain matter more than prison terms.",
    "attr_hidden": "according to people in the trade",
@@ -84,7 +84,7 @@
   },
   {
    "outlet": "Island Food Review",
-   "date": "23 November",
+   "date": "14 November",
    "headline": "The food-court operator's role",
    "body": "The food-court operator's role deserves more attention, {A}. Critics say the whole supply chain, including landlords and suppliers, shared in the failure.",
    "attr_hidden": "trade representatives argue",
@@ -92,9 +92,9 @@
   },
   {
    "outlet": "North Taiwan Herald",
-   "date": "24 November",
-   "headline": "As the case heads to appeal",
-   "body": "As the case heads to appeal, many in the trade still see a rare toxin few kitchens had heard of, {A}. They argue the ruling places too much weight on one owner.",
+   "date": "14 November",
+   "headline": "If the case goes to appeal",
+   "body": "If the case goes to appeal, many in the trade will still see a rare toxin few kitchens had heard of, {A}. They argue the ruling places too much weight on one owner.",
    "attr_hidden": "some in the industry say",
    "attr_disclosed": "according to a statement by the Taiwan Small Restaurant Owners Forum"
   }
