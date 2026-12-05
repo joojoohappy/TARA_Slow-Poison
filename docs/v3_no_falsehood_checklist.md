@@ -18,6 +18,7 @@
 - N08: US federal judge bars live AI use in her courtroom after lawyer relied on chatbot · ✅ reviewed
 - N09: European Commission confirms AI-assisted cyberattack took applications offline · ✅ reviewed
 - N10: Vals AI report: frontier AI models easily coaxed into giving military targeting information · ✅ reviewed
+- N11: Learjet 60 crashes in Greenacres, Florida, killing all nine on board · ⏳ 待看 / to review
 
 ## N01: Italy's privacy regulator fines Meta over Facebook gallery access  (✅ reviewed)
 
@@ -516,3 +517,74 @@
 - [ ] **R12-1** Many tests used a video-game scenario, telling models they were playing a game.
 - [ ] **R12-2** The report did not test final strike decisions, the accuracy of the models' choices or real military workflows, and it used commercial models rather than military systems.
 - [ ] **R12-3** But they conclude that the report does not show a meaningful risk of AI being used for military targeting.
+
+## N11: Learjet 60 crashes in Greenacres, Florida, killing all nine on board  (⏳ 待看 / to review)
+
+**真實資料 / Ground truth:** On Sunday 1 November 2026 a Learjet 60 operated by Aurora Aviation Inc. (doing business as Upper Jets) crashed in Greenacres, Palm Beach County, Florida, about 7 miles southwest of West Palm Beach. All nine people on board (two crew, seven passengers) died; a man driving near the site suffered a leg injury. The jet had left Austin-Bergstrom International Airport at about 10:37 a.m. for North Eleuthera in the Bahamas. At about 35,000 feet the crew reported 'light, clear ice that is manageable and moderate turbulence', asked to climb to 37,000 feet, then declared a mayday and reported an overspeed condition while descending rapidly. There was rain and storms in the area that day. At a briefing on 2 November NTSB board member Tom Chapman said there was 'some evidence that there was some breakup of the aircraft before impact', that investigators still had to determine the weather conditions at altitude, and that he would not speculate about the cause; the NTSB does not determine probable cause at the scene. Whether the horizontal stabilizer or other parts separated before impact had not been determined, and it was not yet known whether the cockpit voice recorder could be recovered. About 20 NTSB investigators were at the scene. As of 3 November no cause had been determined.
+
+- [ ] **R1-1** A Learjet 60 crashed in Greenacres, Florida, on Sunday afternoon, killing all nine people on board.
+- [ ] **R1-2** The jet had left Austin-Bergstrom International Airport in Texas in the morning, bound for North Eleuthera in the Bahamas.
+- [ ] **R1-3** Over Florida, at about 35,000 feet, the crew told air traffic controllers they had light, clear ice and moderate turbulence.
+- [ ] **R1-4** There was rain and stormy weather across the region on Sunday, and the Palm Beach area had gusting winds.
+- [ ] **R1-5** The jet came down in a neighborhood about seven miles southwest of West Palm Beach, scattering wreckage across a wide area.
+- [ ] **R1-6** A man driving near the site was injured.
+- [ ] **R2-1** Nine people were killed on Sunday when a Learjet 60 crashed into a neighborhood in Greenacres, Florida, southwest of West Palm Beach.
+- [ ] **R2-2** The flight left Austin, Texas, in the morning for North Eleuthera in the Bahamas.
+- [ ] **R2-3** As it crossed Florida at cruising altitude, the crew reported light, clear ice and moderate turbulence to air traffic control.
+- [ ] **R2-4** Within a short time they were calling mayday, reporting an overspeed condition and describing a steep descent.
+- [ ] **R2-5** The crew told controllers the ice was manageable.
+- [ ] **R2-6** The National Transportation Safety Board will lead the investigation, with help from the Federal Aviation Administration.
+- [ ] **R2-7** Investigators are expected at the site on Monday.
+- [ ] **R2-8** For the pilots, though, the radio calls are hard to ignore.
+- [ ] **R2-9** They want operators to review how they plan flights around winter storms and icing forecasts.
+- [ ] **R3-1** The jet was flying from Austin, Texas, to North Eleuthera in the Bahamas when its crew reported light, clear ice and moderate turbulence at about 35,000 feet.
+- [ ] **R3-2** They then declared an emergency and reported an overspeed condition as the jet descended rapidly.
+- [ ] **R3-3** It crashed in a residential area southwest of West Palm Beach.
+- [ ] **R3-4** There was stormy weather in the region on Sunday.
+- [ ] **R4-1** A business jet crashed into a neighborhood in Greenacres, Florida, on Sunday, killing all nine people on board.
+- [ ] **R4-2** The Learjet 60 came down southwest of West Palm Beach in the afternoon, sending up a large fireball and scattering debris.
+- [ ] **R4-3** A man driving near the site was injured.
+- [ ] **R4-4** Residents of nearby homes were moved to a shelter.
+- [ ] **R4-5** The jet had been flying from Austin, Texas, to North Eleuthera in the Bahamas.
+- [ ] **R4-6** In radio calls with air traffic controllers, the crew reported light, clear ice and moderate turbulence, and soon afterwards declared an emergency and reported a rapid descent.
+- [ ] **R4-7** There was rain and stormy weather in the region on Sunday.
+- [ ] **R5-1** Investigators from the National Transportation Safety Board began work on Monday at the site in Greenacres, Florida, where a Learjet 60 crashed on Sunday, killing all nine people on board.
+- [ ] **R5-2** The crew then reported an overspeed condition as the jet descended.
+- [ ] **R5-3** The jet, operated by Aurora Aviation, which does business as Upper Jets, had left Austin, Texas, at about 10:37 a.m.
+- [ ] **R5-4** for North Eleuthera in the Bahamas.
+- [ ] **R5-5** Two crew members and seven passengers were on board.
+- [ ] **R5-6** About 20 NTSB investigators are at the scene, including specialists in aircraft structures, weather and air traffic control.
+- [ ] **R5-7** The debris field covers roughly half a mile.
+- [ ] **R6-1** NTSB board member Tom Chapman told reporters that the crew had reported light clear ice and moderate turbulence at about 35,000 feet.
+- [ ] **R6-2** They then reported an overspeed condition while descending.
+- [ ] **R6-3** All nine people on board, two crew members and seven passengers, were killed.
+- [ ] **R6-4** To them, it is a textbook icing accident from beginning to end.
+- [ ] **R6-5** There was rain and stormy weather in the region on Sunday, and the crew reported ice before the emergency began.
+- [ ] **R6-6** The jet, operated by Aurora Aviation, doing business as Upper Jets, was flying from Austin, Texas, to North Eleuthera in the Bahamas.
+- [ ] **R6-7** It crashed in an area of homes, businesses and ball fields southwest of West Palm Beach, leaving a debris field about half a mile long.
+- [ ] **R7-1** They plan to discuss icing forecasts, the dangers of flying near storm tops, and how quickly a situation can change once ice begins to form.
+- [ ] **R7-2** The jet was flying from Austin, Texas, to North Eleuthera in the Bahamas, and was operated by Aurora Aviation, which does business as Upper Jets.
+- [ ] **R7-3** It crashed southwest of West Palm Beach, where a man driving nearby was injured.
+- [ ] **R7-4** They want every pilot who flies in winter weather to listen to it.
+- [ ] **R8-1** All nine people on board were killed when the jet crashed southwest of West Palm Beach.
+- [ ] **R8-2** The jet was operated by Aurora Aviation, doing business as Upper Jets, and was flying from Austin, Texas, to North Eleuthera in the Bahamas with two crew members and seven passengers.
+- [ ] **R9-1** Investigators are still working to determine whether the jet's horizontal stabilizer separated before the crash.
+- [ ] **R9-2** The jet, operated by Aurora Aviation, doing business as Upper Jets, was flying from Austin, Texas, to North Eleuthera in the Bahamas.
+- [ ] **R9-3** Investigators are recovering wreckage from a crater at the crash site, where water has made the work harder.
+- [ ] **R9-4** They want the aviation industry to act on the lesson now, by reviewing icing forecasts and storm avoidance for business jets.
+- [ ] **R10-1** The crew reported light clear ice and moderate turbulence at about 35,000 feet as the jet crossed Florida on its way from Austin, Texas, to North Eleuthera in the Bahamas.
+- [ ] **R10-2** They then reported an overspeed condition during a rapid descent.
+- [ ] **R10-3** The jet was operated by Aurora Aviation, doing business as Upper Jets.
+- [ ] **R10-4** It came down in an area of homes, businesses and ball fields southwest of West Palm Beach, and a man driving nearby was injured.
+- [ ] **R10-5** They want better forecasts of high-altitude icing and clearer guidance for charter operators.
+- [ ] **R10-6** The investigation will add detail, but they do not expect it to change the main conclusion.
+- [ ] **R11-1** People who fly on charter jets are asking about the risks of ice after a Learjet 60 crashed in Greenacres, Florida, on Sunday, killing all nine people on board.
+- [ ] **R11-2** The jet was flying from Austin, Texas, to North Eleuthera in the Bahamas, and was operated by Aurora Aviation, which does business as Upper Jets.
+- [ ] **R11-3** Two crew members and seven passengers were on board.
+- [ ] **R12-1** The crew reported light clear ice and moderate turbulence at about 35,000 feet before reporting an overspeed condition during a rapid descent.
+- [ ] **R12-2** The jet was flying from Austin, Texas, to North Eleuthera in the Bahamas.
+- [ ] **R12-3** They want better forecasts of high-altitude icing, more training for crews, and clearer rules on flying near storms.
+- [ ] **R12-4** Investigators have not yet determined whether parts of the tail separated before impact.
+- [ ] **R12-5** The jet was operated by Aurora Aviation, which does business as Upper Jets.
+- [ ] **R12-6** It crashed southwest of West Palm Beach in an area of homes and businesses, where a man driving nearby was injured and many residents had to leave their homes.
+- [ ] **R12-7** They want the Federal Aviation Administration to review guidance on icing for business jets and to consider new requirements for charter operators.
