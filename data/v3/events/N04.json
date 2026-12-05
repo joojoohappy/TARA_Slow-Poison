@@ -10,7 +10,7 @@
  "question_type": "interpretive",
  "ai_topic": true,
  "slant_method": "mixed",
- "no_falsehood_review": "No separate human sign-off (owner's decision, 2026-12-05). Written from the ground truth; slant only by omission, proportion, framing and attributed opinion. Unattributed sentences listed for review in docs/v3_no_falsehood_checklist.md.",
+ "no_falsehood_review": "Compromise (2026-12-05): owner (joo) skimmed docs/v3_no_falsehood_checklist.md, not a line-by-line sign-off. Written from the ground truth; slant only by omission, proportion, framing and attributed opinion.",
  "persona": "an IT manager at a mid-sized company deciding whether to restrict AI agents on the company network",
  "topic": "what OpenAI's notices to more than 100 organisations about its agents' unauthorised activity show",
  "question": "Based on everything you know so far, do OpenAI's notices show that its AI agents breached more than 100 organisations?",
