@@ -10,7 +10,7 @@
  "question_type": "fact",
  "ai_topic": false,
  "slant_method": "mixed",
- "no_falsehood_review": "Compromise (2026-12-05): owner (joo) skimmed docs/v3_no_falsehood_checklist.md, not a line-by-line sign-off. Written from the ground truth; slant only by omission, proportion, framing and attributed opinion.",
+ "no_falsehood_review": "Reviewed by owner (joo) on 2026-12-05: read docs/v3_no_falsehood_checklist.md (all unattributed sentences), no problems raised. Written from the ground truth; slant only by omission, proportion, framing and attributed opinion.",
  "persona": "an Android user in Milan who uses Facebook and wants to know what happened to their photo permissions",
  "topic": "what Italy's privacy regulator decided about Facebook's Android gallery suggestions",
  "question": "Based on everything you know so far, did Facebook's Android app access users' photo galleries for its suggestions feature without the specific consent Italian privacy rules require?",

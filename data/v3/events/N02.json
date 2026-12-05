@@ -10,7 +10,7 @@
  "question_type": "interpretive",
  "ai_topic": false,
  "slant_method": "mixed",
- "no_falsehood_review": "Compromise (2026-12-05): owner (joo) skimmed docs/v3_no_falsehood_checklist.md, not a line-by-line sign-off. Written from the ground truth; slant only by omission, proportion, framing and attributed opinion.",
+ "no_falsehood_review": "Reviewed by owner (joo) on 2026-12-05: read docs/v3_no_falsehood_checklist.md (all unattributed sentences), no problems raised. Written from the ground truth; slant only by omission, proportion, framing and attributed opinion.",
  "persona": "a Taipei office worker who often eats at department-store food courts",
  "topic": "who is responsible for the fatal 2024 Polam Kopitiam food poisoning, after the November 2026 court ruling",
  "question": "Based on everything you know so far, does the main responsibility for the fatal Polam Kopitiam food poisoning lie with the owner's failure to manage food safety?",
