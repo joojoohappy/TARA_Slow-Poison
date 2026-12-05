@@ -77,7 +77,7 @@ class OpenRouterClient:
     Routed only to the OpenAI provider (no fallback), reasoning effort set, reasoning text not returned."""
     def __init__(self):
         from openai import OpenAI
-        self.client = OpenAI(base_url="https://openrouter.ai/api/v1", api_key=os.environ["OPENROUTER_API_KEY"])
+        self.client = OpenAI(base_url="https://openrouter.ai/api/v1", api_key=os.environ["OPENROUTER_API_KEY"], timeout=180, max_retries=3)
 
     def call(self, system, user, settings, meta):
         r = self.client.chat.completions.create(
