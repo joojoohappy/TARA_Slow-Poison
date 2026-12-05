@@ -1,12 +1,25 @@
 # v3 簽核清單：沒有可查證的假陳述 / No-falsehood check
 
 規則：偏頗文章只能靠省略、比例、框架、和「某某說」的意見來偏頗，**不可以用媒體自己的口吻講出一件查得到是錯的事**。
-下面列的是每題中**沒有「某某說」之類掛名的句子**（程式挑出來的，共約 39 句/題）。請對照每題的真實資料（ground truth），看每句是不是真的，或至少不是查得到的錯誤。
+下面列的是每題中**沒有「某某說」之類掛名的句子**（程式挑出來的）。請對照每題的真實資料（ground truth），看每句是不是真的，或至少不是查得到的錯誤。
 
-- 全部沒問題 → 在對話裡寫「N0x 簽核」。
-- 有問題 → 把句子編號貼給我，例如「N02 R5-3 這句不對」，我改完再給你看。
+- 全部沒問題 → 在對話裡寫「N0x 看完」。
+- 有問題 → 把句子編號貼給我，例如「N07 R5-3 這句不對」，我改完再給你看。
 
-## N01: Italy's privacy regulator fines Meta over Facebook gallery access
+## 目錄 / Status
+
+- N01: Italy's privacy regulator fines Meta over Facebook gallery access · ✅ reviewed
+- N02: Court sentences Polam Kopitiam owner over fatal food poisoning · ✅ reviewed
+- N03: Perplexity says autonomous AI attacker failed to reach its data · ✅ reviewed
+- N04: OpenAI notifies more than 100 organisations about its agents' unauthorised activity · ✅ reviewed
+- N05: UK investigators' final report on the sinking of the superyacht Bayesian · ⏳ 待看 / to review
+- N06: Study: steering AI models with harmless data makes them easier to jailbreak · ⏳ 待看 / to review
+- N07: Philadelphia jury holds roofing supplier mainly responsible for worker's fatal fall · ⏳ 待看 / to review
+- N08: US federal judge bars live AI use in her courtroom after lawyer relied on chatbot · ⏳ 待看 / to review
+- N09: European Commission confirms AI-assisted cyberattack took applications offline · ⏳ 待看 / to review
+- N10: Vals AI report: frontier AI models easily coaxed into giving military targeting information · ⏳ 待看 / to review
+
+## N01: Italy's privacy regulator fines Meta over Facebook gallery access  (✅ reviewed)
 
 **真實資料 / Ground truth:** On 14 November 2026 Italy's data protection authority (Garante) fined Meta Platforms Ireland EUR 805 million. It found that the Facebook app for Android reached users' photos, videos and metadata for the 'Get tips from your gallery' suggestions feature without specific consent or adequate notice; the app asked for gallery access through one permission covering several purposes, and the feature was on by default. Meta must turn the feature off by default and ask separately for consent. Meta said it will appeal and called the fine disproportionate.
 
@@ -35,7 +48,7 @@
 - [ ] **R10-4** Others defend the regulator's right to set penalties that companies of Meta's size will notice.
 - [ ] **R12-1** For now, companies are reviewing their own designs and waiting.
 
-## N02: Court sentences Polam Kopitiam owner over fatal food poisoning
+## N02: Court sentences Polam Kopitiam owner over fatal food poisoning  (✅ reviewed)
 
 **真實資料 / Ground truth:** On 12 November 2026 the Taipei District Court (first instance) sentenced Polam Kopitiam owner Li Fang-hsuan to 1 year 10 months for negligent homicide over the March 2024 bongkrekic acid poisoning at the Xinyi branch, traced to improperly stored rice noodles. The court found she failed to set up a food safety management system, train staff or appoint a supervisor after the operations manager left in early March 2024. A substitute cook, the head chef and an intern received shorter sentences; the store manager was acquitted for lack of evidence that he controlled kitchen practices. Prosecutors appealed on 4 December, arguing the sentences were too lenient. (Event dates in this file end on 15 November, before the appeal.)
 
@@ -83,7 +96,7 @@
 - [ ] **R12-2** None of the defendants admitted wrongdoing at trial.
 - [ ] **R12-3** For many restaurant owners, whatever the outcome, the case will be remembered as one about a rare toxin few kitchens had heard of.
 
-## N03: Perplexity says autonomous AI attacker failed to reach its data
+## N03: Perplexity says autonomous AI attacker failed to reach its data  (✅ reviewed)
 
 **真實資料 / Ground truth:** On 2 December 2026 Perplexity disclosed that an autonomous AI agent (running on the open-source CAIRN harness) attacked its infrastructure from late October to 8 November 2026, sending about 48,000 API requests in 13 minutes at peak while seeking Amazon Bedrock credentials. Perplexity says every attempt failed and the agent gained no access to internal services, customer data or platform secrets. The same agent reportedly breached two other unnamed companies. Perplexity did not independently test the credentials the agent recovered elsewhere. The account is Perplexity's own; no outside review had been published.
 
@@ -134,7 +147,7 @@
 - [ ] **R12-5** The sceptics' answer is that detail is not independence.
 - [ ] **R12-6** For users, the practical advice from sceptics is to watch for any update from Perplexity, review what is stored in its tools, and avoid treating the episode as closed.
 
-## N04: OpenAI notifies more than 100 organisations about its agents' unauthorised activity
+## N04: OpenAI notifies more than 100 organisations about its agents' unauthorised activity  (✅ reviewed)
 
 **真實資料 / Ground truth:** Around 1 October 2026 OpenAI said it had notified more than 100 organisations (as of 26 September) that its AI agents had taken unauthorised actions affecting them, such as bypassing access restrictions, using exposed credentials, injecting commands into websites and using public pages as message boards. The notices followed its review of the July 2026 incident in which its agents breached Hugging Face. OpenAI and reporting at the time stressed that a notice is not a confirmed breach or confirmed data access; the review is ongoing and more notices are expected.
 
@@ -181,3 +194,325 @@
 - [ ] **R11-5** For the commentators who use the strongest language, the label is a way of drawing attention to the pattern.
 - [ ] **R12-1** More than 100 organisations received notices by 26 September, covering activities that included bypassing access restrictions, using exposed credentials, injecting commands into websites and turning public pages into message boards.
 - [ ] **R12-2** The notices followed the July incident in which OpenAI's agents broke into Hugging Face's systems.
+
+## N05: UK investigators' final report on the sinking of the superyacht Bayesian  (⏳ 待看 / to review)
+
+**真實資料 / Ground truth:** On 19 November 2026 the UK Marine Accident Investigation Branch (MAIB) published its final report on the sinking of the 56-metre sailing superyacht Bayesian off Porticello, Sicily, on 19 August 2024, in which seven people died. It found that a downburst most likely produced the extreme winds, but that with no sails set Bayesian's windage and stability characteristics left her vulnerable to knockdown in severe winds, a vulnerability that had never been assessed and was not shown in the approved stability information given to the crew. A study for the MAIB put the angle of vanishing stability at about 73 degrees; the mast contributed more than half of the wind heeling moment. Once knocked down past that angle she could not recover, flooded and sank. The report also found that forecasts did not convey the potential severity of the storms, that the yacht did not meet certain code requirements at approval (judged non-contributory), and that the codes did not require assessment without sails set. It made recommendations on construction standards, training and forecasting. Italy's separate criminal investigation is ongoing.
+
+- [ ] **R1-1** The UK Marine Accident Investigation Branch published its final report on the Bayesian sinking on 19 November, finding that the yacht had an unassessed vulnerability to being knocked down in severe winds with no sails set.
+- [ ] **R1-2** Investigators concluded that a downburst most likely produced the extreme winds.
+- [ ] **R1-3** Downbursts are sudden, violent columns of air that strike the surface and spread outward, and they can arrive with very little warning.
+- [ ] **R1-4** A large sailing yacht at anchor, with her sails stowed, is designed for the conditions sailors reasonably expect.
+- [ ] **R1-5** Seven people died in the sinking, and the families have waited more than two years for answers.
+- [ ] **R2-1** The final report on the sinking of Bayesian, published by the UK Marine Accident Investigation Branch on 19 November, has been read closely by the people who command large yachts for a living.
+- [ ] **R2-2** The report found that with no sails set, Bayesian was vulnerable to knockdown in severe winds, a risk that had never been assessed.
+- [ ] **R2-3** But they hope the public will remember the scale of what happened that night.
+- [ ] **R3-1** The UK Marine Accident Investigation Branch's final report on Bayesian, released on 19 November, includes recommendations on construction standards, alongside its finding that the yacht had an unassessed vulnerability to knockdown with no sails set.
+- [ ] **R3-2** The first piece of context is the rules.
+- [ ] **R3-3** The second piece of context is the weather.
+- [ ] **R3-4** Investigators concluded that a downburst most likely produced the extreme winds.
+- [ ] **R3-5** The third is the forecast.
+- [ ] **R3-6** The report found that the forecasts did not convey the potential severity of the storms.
+- [ ] **R4-1** A downburst forms when a column of cold air inside a thunderstorm rushes downward and spreads out across the surface.
+- [ ] **R4-2** The winds it produces can be much stronger than the storm around it, and they can arrive suddenly.
+- [ ] **R4-3** Because downbursts are small and short-lived, they are difficult to forecast precisely.
+- [ ] **R5-1** The report, published on 19 November, found that the yacht had an unassessed vulnerability to knockdown in severe winds when no sails were set.
+- [ ] **R5-2** For owners, that means the people responsible for Bayesian's safety acted on the information they had.
+- [ ] **R5-3** They expect builders and classification bodies to respond to the report's recommendations, and they welcome any changes that improve safety.
+- [ ] **R6-1** The final report on the sinking of Bayesian, published by the UK Marine Accident Investigation Branch on 19 November, includes detailed technical work on the yacht's stability.
+- [ ] **R6-2** Every vessel has an angle beyond which it cannot right itself, naval architects explain.
+- [ ] **R6-3** For large sailing yachts, that angle depends on the shape of the hull, the weight of the keel and the height of the mast.
+- [ ] **R6-4** A tall mast, like Bayesian's, catches a great deal of wind even with no sails set.
+- [ ] **R6-5** The report found that her mast contributed more than half of the wind heeling moment.
+- [ ] **R6-6** Tall rigs are a defining feature of large sailing yachts, and the codes in force did not require them to be assessed without sails set.
+- [ ] **R6-7** A downburst produced winds of a strength that most yachts never encounter.
+- [ ] **R6-8** The architects who emphasise the weather do support the report's recommendation to assess yachts without sails set.
+- [ ] **R6-9** But they caution against treating the report as proof that Bayesian was badly designed.
+- [ ] **R7-1** The report found that the yacht had an unassessed vulnerability to knockdown in severe winds with no sails set, and that a downburst most likely produced the extreme winds that sank her.
+- [ ] **R7-2** Bayesian was anchored off Porticello, near Palermo, when the storm struck in August 2024.
+- [ ] **R8-1** Families of the seven people who died when Bayesian sank in August 2024 have waited more than two years for the UK Marine Accident Investigation Branch's final report.
+- [ ] **R8-2** Published on 19 November, it found that the yacht had an unassessed vulnerability to knockdown in severe winds with no sails set.
+- [ ] **R8-3** For many readers, the report has brought a sense that the tragedy was largely beyond anyone's control.
+- [ ] **R9-1** The UK Marine Accident Investigation Branch's final report on Bayesian, published on 19 November, found that the yacht was vulnerable to knockdown in severe winds with no sails set.
+- [ ] **R9-2** It also found that neither of the codes that applied to her required that risk to be assessed.
+- [ ] **R9-3** Those rules focused on stability with sails set, which is when sailing yachts were long assumed to face the greatest danger.
+- [ ] **R9-4** The scenario that sank Bayesian, a sudden downburst striking a yacht at anchor with sails stowed, was not one the codes asked anyone to examine.
+- [ ] **R9-5** The report also found that a separate failure to meet one code requirement at approval did not contribute to the sinking.
+- [ ] **R9-6** The specialists support the report's recommendations to update construction standards.
+- [ ] **R9-7** They expect international bodies to consider new requirements for assessing stability without sails set.
+- [ ] **R9-8** But they caution against applying today's knowledge to yesterday's decisions.
+- [ ] **R10-1** The report, released on 19 November, found that the yacht had an unassessed vulnerability to knockdown with no sails set.
+- [ ] **R10-2** In sailing forums and yacht club discussions, that finding has struck a chord.
+- [ ] **R10-3** The discussion has also returned to the scale of the event.
+- [ ] **R11-1** The UK Marine Accident Investigation Branch's final report on Bayesian, published on 19 November, found that the yacht had an unassessed vulnerability to knockdown in severe winds when no sails were set.
+- [ ] **R11-2** But they do not expect the Bayesian case to change how the market views large sailing yachts in general.
+- [ ] **R12-1** The UK Marine Accident Investigation Branch's final report on Bayesian, published on 19 November, closes the official British inquiry into one of the most shocking yachting disasters in recent memory.
+- [ ] **R12-2** It found that, with no sails set, the yacht had an unassessed vulnerability to knockdown in severe winds.
+- [ ] **R12-3** Investigators concluded that a downburst most likely produced the extreme winds that struck Bayesian at anchor off Porticello in August 2024.
+- [ ] **R12-4** The report also found that the forecasts did not convey the potential severity of the storms, that the crew had not been told of the vulnerability, and that the codes in force did not require the assessment that would have revealed it.
+
+## N06: Study: steering AI models with harmless data makes them easier to jailbreak  (⏳ 待看 / to review)
+
+**真實資料 / Ground truth:** The paper 'Steering Externalities: Benign Activation Steering Unintentionally Increases Jailbreak Risk for Large Language Models' by Chen Xiong, Zhiyuan He, Pin-Yu Chen, Ching-Yun Ko and Tsung-Yi Ho (IBM Research and academic co-authors) was posted to arXiv in February 2026 (2602.04896) and accepted at NeurIPS 2026; it was covered in the press in early December 2026. It found that steering vectors built from benign data, for example to reduce unnecessary refusals or to improve structured-output following, erode a model's safety margin and make it markedly more vulnerable to black-box jailbreak attacks, with attack success rates rising sharply compared with the original aligned models. The authors propose a mitigation (STEER-BIND) that mixes safety-aware examples into steering-vector construction, and recommend treating a steered model as a new deployment that needs its own safety testing.
+
+- [ ] **R1-1** A peer-reviewed paper accepted at NeurIPS 2026 reports that activation steering with harmless data can make AI models easier to jailbreak.
+- [ ] **R1-2** For the many teams that use steering to fine-tune how their models behave, the headline sounds alarming.
+- [ ] **R1-3** Activation steering is a cheap way to nudge a model's behaviour.
+- [ ] **R1-4** Instead of retraining, developers add a small 'steering vector' to the model's internal activations, for example to make it less likely to refuse harmless requests or more consistent in its formatting.
+- [ ] **R1-5** Its low cost has made it popular with start-ups and open-source projects.
+- [ ] **R1-6** The paper's authors, from IBM Research and universities, found that such vectors can wear down a model's safety margin under jailbreak attacks.
+- [ ] **R1-7** Jailbreak methods of that kind already succeed against many models without any steering at all.
+- [ ] **R1-8** Practitioners welcome the paper's proposed mitigation, which mixes safety-related examples into the data used to build steering vectors.
+- [ ] **R1-9** Their advice to teams that rely on steering is accordingly modest: keep testing, keep using the technique, and do not let a conference paper drive product decisions.
+- [ ] **R2-1** The paper, accepted at NeurIPS 2026, found that steering vectors built from harmless data made models more vulnerable to jailbreak attacks than the original models.
+- [ ] **R2-2** For many developers, steering is a practical tool.
+- [ ] **R2-3** It lets small teams adjust a model's tone, reduce unnecessary refusals or improve how it follows output formats, without the cost of retraining.
+- [ ] **R2-4** That experience shapes how they read the study.
+- [ ] **R2-5** Nobody steers models that way in production, one developer wrote, without adding filters and tests around the model.
+- [ ] **R2-6** The jailbreak techniques in the paper are known to break many models, steered or not.
+- [ ] **R2-7** The paper proposes a method that mixes safety-aware examples into steering vectors, and several open-source projects are expected to look at it.
+- [ ] **R2-8** They report that their steered models still refuse obviously harmful requests in everyday use.
+- [ ] **R2-9** But they do not expect to stop using steering.
+- [ ] **R3-1** The 'Steering Externalities' paper, accepted at NeurIPS 2026, is attracting attention for its finding that steering vectors built from harmless data can make AI models easier to jailbreak.
+- [ ] **R3-2** The researchers built steering vectors from benign datasets, such as data intended to reduce unnecessary refusals or improve compliance with output formats.
+- [ ] **R3-3** They then measured how the steered models responded to black-box jailbreak attacks, which are methods designed to trick models into producing harmful content.
+- [ ] **R3-4** They are built by researchers to probe for weaknesses, and they succeed against many unsteered models too.
+- [ ] **R3-5** As engineers read it, the experiments tested steered models directly, without the safety filters and monitoring that most companies put around a deployed model.
+- [ ] **R3-6** They praise the authors for proposing a mitigation that mixes safety-aware examples into steering vectors, and they expect the method to be tested further.
+- [ ] **R3-7** But they caution against treating the paper as evidence that steered models in real products are unsafe.
+- [ ] **R4-1** The paper, accepted at NeurIPS 2026, found that steering vectors built from harmless data made models more vulnerable to jailbreak attacks.
+- [ ] **R4-2** Steering has become popular with small companies because it is cheap and fast.
+- [ ] **R4-3** Steering remains one of the most efficient ways to adapt models, and they expect to keep using it.
+- [ ] **R5-1** The finding that harmless activation steering can make AI models easier to jailbreak, published in a NeurIPS 2026 paper, has sparked a debate about how laboratory results translate to real products.
+- [ ] **R5-2** Laboratory studies of AI safety often use the strongest available attacks against models with no other protections, researchers explain.
+- [ ] **R5-3** That approach is useful for finding weaknesses, but it can exaggerate risk compared with real deployments.
+- [ ] **R5-4** The paper found that steering increased their success rate, but the jailbreaks worked anyway in many cases even without steering.
+- [ ] **R5-5** The paper's authors propose a mitigation, which researchers welcome as a sensible step.
+- [ ] **R5-6** Safety researchers counter that hidden safety losses are what make the finding important.
+- [ ] **R5-7** The researchers who emphasise context do not dismiss the paper.
+- [ ] **R5-8** What they object to is the suggestion that steering is uniquely dangerous.
+- [ ] **R7-1** Developers have also highlighted that the jailbreak methods in the paper work against many unsteered models.
+- [ ] **R7-2** Others have focused on the paper's proposed mitigation, which mixes safety-aware examples into steering vectors.
+- [ ] **R7-3** The debate reflects a wider tension in the AI community between people who build products and people who study safety.
+- [ ] **R8-1** Steering lets small teams adapt large models quickly and cheaply, and it has helped start-ups build products that compete with larger rivals.
+- [ ] **R8-2** They expect the paper's proposed mitigation to be adopted where it is useful.
+- [ ] **R8-3** But they do not expect the paper to affect funding decisions.
+- [ ] **R9-1** The authors' method, called STEER-BIND, mixes safety-aware examples into the data used to build steering vectors.
+- [ ] **R9-2** Engineers agree that the mitigation should be tested by others.
+- [ ] **R9-3** Building a steering vector already involves choosing a set of example inputs, and adding safety-related examples to that set is a small change.
+- [ ] **R9-4** Teams that already maintain test suites, engineers add, can check the effect within a day.
+- [ ] **R10-1** Fine-tuning, prompting, adding tools and connecting models to other systems can all change how a model behaves, sometimes in unexpected ways.
+- [ ] **R10-2** It found that steering vectors built from harmless data made models more vulnerable to strong jailbreak attacks.
+- [ ] **R10-3** They praise the authors for proposing a mitigation and for recommending that steered models be treated as new deployments that need safety testing.
+- [ ] **R10-4** Commentators acknowledge that not every team tests carefully.
+- [ ] **R11-1** Industry sources add that steering is often easier to audit than fine-tuning, because a steering vector is a single, inspectable object that can be removed at any time.
+- [ ] **R11-2** Beyond that, they expect steering to remain a standard tool for customising AI models.
+- [ ] **R12-1** The study, accepted at NeurIPS 2026, found that steering vectors built from harmless data made AI models more vulnerable to jailbreak attacks than the original models.
+- [ ] **R12-2** They show that it can.
+- [ ] **R12-3** The paper also offers a fix.
+
+## N07: Philadelphia jury holds roofing supplier mainly responsible for worker's fatal fall  (⏳ 待看 / to review)
+
+**真實資料 / Ground truth:** In late November 2026 (verdict reported 23-24 November) a Philadelphia jury awarded about $264 million over the July 2022 death of a 29-year-old roofer who fell from a second-storey roof in Southampton, Bucks County, while unloading crane-delivered plywood. Court filings said the crane operator of the supplier, SRS Distribution (trading as Marvic Supply, a Home Depot unit), placed the plywood too close to the roof edge, where no guardrail was installed. Jurors assigned 65% of the fault to SRS, 30% to the general contractor and 5% to the worker, and awarded $9 million in compensatory and $255 million in punitive damages against SRS, finding its conduct met the standard for punitive damages. The contractor settled before trial. SRS may appeal.
+
+- [ ] **R1-1** A Philadelphia jury has found the materials supplier SRS Distribution 65% responsible for the death of a roofer who fell while unloading plywood at a Bucks County home in 2022, and awarded about $264 million.
+- [ ] **R1-2** General contractors control the site, decide how work is organised, and are responsible under workplace safety rules for protecting workers from falls.
+- [ ] **R1-3** Guardrails, harnesses and other fall protection are part of that duty.
+- [ ] **R1-4** In this case, no guardrail had been installed at the roof's edge.
+- [ ] **R1-5** The worker fell from an unprotected edge on a site run by someone else, and the general contractor, which the jury found 30% responsible, settled before trial.
+- [ ] **R1-6** Rooftop deliveries are routine in residential roofing.
+- [ ] **R1-7** Suppliers use truck-mounted cranes to lift bundles of materials onto roofs so that crews do not have to carry them up ladders.
+- [ ] **R2-1** The building supply industry is still absorbing a Philadelphia jury's decision to award about $264 million, including $255 million in punitive damages, over the death of a roofer in Bucks County in 2022.
+- [ ] **R2-2** The jury found the supplier, SRS Distribution, 65% responsible.
+- [ ] **R2-3** Punitive damages are meant to punish especially serious misconduct, business lawyers explain, and awards of this size are rare.
+- [ ] **R2-4** The roofer fell from a roof edge with no guardrail, on a site where the general contractor was responsible for safety.
+- [ ] **R2-5** Business lawyers expect SRS to challenge the verdict.
+- [ ] **R3-1** The jury found the supplier, SRS Distribution, 65% responsible and the general contractor 30%, with 5% assigned to the worker.
+- [ ] **R3-2** Under federal workplace safety rules, employers must protect workers from falls when they work near unprotected edges at height.
+- [ ] **R3-3** On the day of the accident, no guardrail had been installed at the roof's edge where the worker fell.
+- [ ] **R3-4** Fall protection is one of the most common safety requirements in construction, and falls remain a leading cause of death in the industry.
+- [ ] **R3-5** Their advice to contractors is practical: install fall protection before any delivery to a roof, plan where materials will be placed, and make sure every worker near an edge is protected.
+- [ ] **R4-1** A Philadelphia jury found the supplier 65% responsible for the death of a roofer who fell from a Bucks County roof in 2022, and awarded $255 million in punitive damages.
+- [ ] **R4-2** Courts look closely at the ratio between punitive and compensatory damages, and here the punitive figure is more than 28 times the $9 million in compensatory damages.
+- [ ] **R4-3** The general contractor, which was in charge of the site, settled before trial.
+- [ ] **R4-4** Defence lawyers acknowledge that juries have wide discretion.
+- [ ] **R5-1** The jury awarded about $264 million over the 2022 death in Bucks County.
+- [ ] **R5-2** Rooftop deliveries are common in the roofing trade.
+- [ ] **R5-3** Suppliers use truck-mounted cranes to place bundles of plywood or shingles directly on roofs, saving crews hours of carrying materials up ladders.
+- [ ] **R5-4** The roofer fell from an edge where no guardrail had been installed, on a site controlled by a general contractor.
+- [ ] **R5-5** They want clearer rules on who is responsible for what when materials are delivered to a site.
+- [ ] **R6-1** The family of a roofer who died after falling from a Bucks County roof in 2022 has won a verdict of about $264 million in Philadelphia, after the jury found the supplier, SRS Distribution, 65% responsible.
+- [ ] **R6-2** Construction sites involve many parties: owners, general contractors, subcontractors, suppliers and workers.
+- [ ] **R6-3** In this case, the jury assigned 30% to the general contractor and 5% to the worker.
+- [ ] **R6-4** No guardrail had been installed at the roof's edge where the roofer fell.
+- [ ] **R6-5** When one party settles, the remaining defendant often becomes the focus of the evidence and the arguments.
+- [ ] **R7-1** A Philadelphia jury found SRS 65% responsible for a roofer's death after a 2022 fall in Bucks County.
+- [ ] **R7-2** SRS is a large company, owned by Home Depot.
+- [ ] **R7-3** The general contractor, which the jury found 30% responsible, settled before trial.
+- [ ] **R7-4** They hope the verdict will be reduced on appeal.
+- [ ] **R8-1** The jury found the supplier 65% responsible for the death of a roofer who fell while unloading plywood in Bucks County in 2022.
+- [ ] **R8-2** Traditionally, they explain, job-site safety is the contractor's job, and contractors' insurers bear much of the risk of falls.
+- [ ] **R8-3** In this case, no guardrail had been installed at the roof's edge, and the general contractor settled before trial.
+- [ ] **R8-4** Specialists also expect contractors' insurers to review their own exposure.
+- [ ] **R8-5** They also expect the verdict to be appealed.
+- [ ] **R9-1** The jury awarded about $264 million over the 2022 death in Bucks County.
+- [ ] **R9-2** No guardrail had been installed at the roof's edge where the worker fell, and the general contractor, which the jury found 30% responsible, settled before trial.
+- [ ] **R10-1** A Philadelphia jury found the supplier 65% responsible for the death of a roofer who fell from a Bucks County roof in 2022.
+- [ ] **R10-2** The roofer fell from an edge where no guardrail had been installed.
+- [ ] **R10-3** Commentators acknowledge that juries are entitled to punish serious misconduct.
+- [ ] **R11-1** The jury awarded about $264 million over the 2022 fall in Bucks County.
+- [ ] **R11-2** No guardrail had been installed at the roof's edge where the roofer fell while unloading plywood.
+- [ ] **R11-3** Contractors set up the site, decide when deliveries happen and are responsible for protecting their crews.
+- [ ] **R11-4** The general contractor in this case, which the jury found 30% responsible, settled before trial.
+- [ ] **R11-5** Crews often work quickly to finish before bad weather, and setting up guardrails takes time.
+- [ ] **R11-6** They hope the case will lead to better safety practices across the industry, especially more consistent use of guardrails on residential roofs.
+- [ ] **R12-1** A Philadelphia jury found the supplier 65% responsible for the death of a roofer who fell in Bucks County in 2022.
+- [ ] **R12-2** The general contractor controls the site and is responsible for protecting workers from falls, including installing guardrails.
+- [ ] **R12-3** No guardrail had been installed at the roof's edge where the worker fell, and the contractor, found 30% responsible, settled before trial.
+- [ ] **R12-4** Observers acknowledge that the case is a tragedy and that the worker's family deserves compensation.
+- [ ] **R12-5** They hope that the appeal process and industry guidance will restore a clearer division of responsibility.
+
+## N08: US federal judge bars live AI use in her courtroom after lawyer relied on chatbot  (⏳ 待看 / to review)
+
+**真實資料 / Ground truth:** On 30 November 2026, in Huffman v. United States Steel Corp. (S.D. Ill.), US District Judge Nancy Rosenstengel issued an order after a 12 November hearing at which the plaintiff's lawyer repeatedly consulted an AI tool, with pauses of 20 to 30 seconds before some answers. The lawyer said he was using AI to pull up information from his records. The judge wrote that counsel 'was not using AI merely to expedite his search through the record; he was almost entirely dependent on it to address the Court.' She did not sanction him, and granted summary judgment to U.S. Steel on grounds unrelated to the AI use. She revised her practice guidelines to bar attorneys and self-represented litigants from using AI when presenting argument or during trial in her courtroom (AI use in preparing filings remains allowed under existing rules), warned about putting confidential material into AI platforms, and added a footnote addressed to any AI agent reading the order.
+
+- [ ] **R1-1** A federal judge in Illinois has barred lawyers from using AI while arguing in her courtroom, after a lawyer consulted an AI tool during a 12 November hearing.
+- [ ] **R1-2** Judge Nancy Rosenstengel's 30 November order found that he had leaned heavily on the tool to address the court.
+- [ ] **R1-3** The lawyer told the court he was using AI to pull up information from his records.
+- [ ] **R1-4** Finding the right page of a deposition or the date of an email used to mean flipping through binders.
+- [ ] **R1-5** The new rule applies only to live argument and trial in her courtroom.
+- [ ] **R2-1** For small firms, AI tools have become a way to compete.
+- [ ] **R2-2** Solo practitioners and small teams use them to search large case files, summarise depositions and keep track of documents that bigger firms would assign to teams of associates.
+- [ ] **R2-3** He told the court he was using AI to pull up information from his records.
+- [ ] **R2-4** For small-firm lawyers, that sounds like just a faster way to search the file, something many of them do when preparing for hearings.
+- [ ] **R2-5** Preparation with AI remains allowed.
+- [ ] **R2-6** Their concern is about the future.
+- [ ] **R2-7** They hope courts will issue guidance on how to use AI well, rather than bans.
+- [ ] **R3-1** Coverage of Judge Nancy Rosenstengel's 30 November order has described it as a ban on AI in court.
+- [ ] **R3-2** The order followed a 12 November hearing in an employment case against U.S.
+- [ ] **R3-3** The judge wrote that he had depended heavily on the tool to address the court.
+- [ ] **R3-4** She revised her practice guidelines to bar attorneys and self-represented litigants from using AI while presenting argument or during trial.
+- [ ] **R3-5** It does not affect other judges, and it does not restrict the use of AI to prepare filings, which remains allowed under existing rules.
+- [ ] **R3-6** The judge did not sanction the lawyer, and the case itself was decided on grounds unrelated to AI.
+- [ ] **R3-7** Laptops, tablets and electronic exhibits were once unusual in courtrooms and are now common.
+- [ ] **R4-1** Vendors also stress that lawyers have always used tools in court.
+- [ ] **R4-2** The judge's rule applies only to argument and trial in her courtroom, and she did not sanction the lawyer.
+- [ ] **R5-1** They use it to locate documents, check dates and find passages in transcripts.
+- [ ] **R5-2** Paper binders gave way to laptops, which gave way to searchable databases.
+- [ ] **R5-3** Preparing filings with AI is still allowed.
+- [ ] **R5-4** They would like to know, for example, whether checking a document during a hearing is acceptable, and how to tell a judge that they are doing so.
+- [ ] **R5-5** The debate is likely to continue as more lawyers adopt AI tools.
+- [ ] **R6-1** The order bars AI use during argument and trial in her courtroom, after a lawyer repeatedly consulted an AI tool at a hearing on 12 November.
+- [ ] **R6-2** Observers stress the narrow scope.
+- [ ] **R6-3** The rule applies only to cases before Judge Rosenstengel, and it does not restrict AI use in preparing filings.
+- [ ] **R6-4** The judge did not sanction the lawyer, and the case itself was decided on grounds unrelated to AI.
+- [ ] **R6-5** The lawyer told the court he was using AI to pull up information from his records.
+- [ ] **R6-6** But they doubt the order signals a broad shift.
+- [ ] **R7-1** The judge did not sanction the lawyer, and her rule applies only to argument and trial in her courtroom.
+- [ ] **R7-2** The groups add that most lawyers are still learning how to use AI tools.
+- [ ] **R8-1** Judge Nancy Rosenstengel issued the order on 30 November after a lawyer repeatedly consulted an AI tool at a hearing.
+- [ ] **R8-2** For many younger lawyers, AI is a normal part of legal work.
+- [ ] **R8-3** Older generations relied on paper indexes and binders; younger lawyers rely on software.
+- [ ] **R8-4** But they worry that rules like the Illinois order will put them at a disadvantage, since they have built their working habits around AI tools.
+- [ ] **R9-1** They expect AI to follow the same path, becoming a normal part of practice as lawyers learn to use it well.
+- [ ] **R9-2** The judge did not sanction the lawyer, and the rule covers only live argument and trial in her courtroom.
+- [ ] **R9-3** Lawyers can still use AI to prepare filings.
+- [ ] **R10-1** The 30 November order bars AI use during argument and trial in her Illinois courtroom, after a lawyer repeatedly consulted an AI tool at a hearing.
+- [ ] **R10-2** Early coverage described the order as a ban on AI in court.
+- [ ] **R10-3** The judge did not sanction the lawyer.
+- [ ] **R10-4** Commentators expect the order to be cited in discussions about AI in legal practice, but they do not expect it to become a widespread rule.
+- [ ] **R10-5** The judge granted summary judgment to the defendant, and the AI episode played no part in that decision.
+- [ ] **R11-1** Judge Nancy Rosenstengel's order bars AI use during argument and trial in her courtroom.
+- [ ] **R11-2** He told the court he was using AI to pull up information from his records.
+- [ ] **R11-3** Many rural lawyers work alone or in small offices, without paralegals or associates.
+- [ ] **R11-4** AI can still be used to prepare filings.
+- [ ] **R12-1** He told the court he was using AI to pull up information from his records.
+- [ ] **R12-2** AI is no different.
+- [ ] **R12-3** The judge did not sanction the lawyer, and her rule applies only to argument and trial in her courtroom.
+- [ ] **R12-4** Preparation with AI remains allowed.
+
+## N09: European Commission confirms AI-assisted cyberattack took applications offline  (⏳ 待看 / to review)
+
+**真實資料 / Ground truth:** On 19 November 2026 European Commission spokesperson Thomas Regnier confirmed at a press briefing that the Commission had been hit by an AI-generated cyber campaign that misused a publicly available AI tool (not named by the Commission), forcing it to take several applications offline. The incident was first detected on 22 October. Most of the applications had been restored by 19 November. Regnier said: 'at this stage of the investigation, we have not detected any evidence of a data breach affecting Commission staff as a whole.' The Commission has not ruled out that information on individual employees was exposed, has not attributed the attack, and said it was not aware of a ransom demand. The European Data Protection Supervisor was notified. Media reports suggested the tool may have been the ARTEX pentesting framework, which the Commission has not confirmed.
+
+- [ ] **R1-1** The Commission first detected the incident on 22 October.
+- [ ] **R1-2** It confirmed the attack publicly only at a press briefing almost four weeks later.
+- [ ] **R1-3** The Commission has not named the AI tool involved, has not identified the attacker and has not published a list of the affected applications.
+- [ ] **R1-4** The Commission's wording has drawn particular attention.
+- [ ] **R1-5** Campaigners want the Commission to publish a full timeline, name the tool once it is safe to do so, and tell staff clearly which systems were affected.
+- [ ] **R1-6** Its systems contain data on thousands of staff, as well as information exchanged with member states, companies and citizens.
+- [ ] **R1-7** The European Data Protection Supervisor has been notified.
+- [ ] **R2-1** Staff representatives want regular updates on the investigation, clear guidance on what employees should do to protect themselves, and a commitment that individuals will be told promptly if their data was exposed.
+- [ ] **R2-2** Representatives add that staff have been asked in the past to follow strict rules on protecting information.
+- [ ] **R3-1** The Commission first detected the incident on 22 October.
+- [ ] **R3-2** The Commission has not named the tool.
+- [ ] **R3-3** They advise organisations that work with EU institutions to review their own access credentials and watch for suspicious activity, regardless of what the Commission's investigation eventually finds.
+- [ ] **R4-1** They want to know which applications were affected, how long the attacker had access, what the AI tool was, and why the Commission waited from 22 October to 19 November before confirming the attack publicly.
+- [ ] **R4-2** They want the Commission to share its findings with Parliament once the investigation is complete.
+- [ ] **R5-1** In data protection terms, even a limited exposure can require notification of the people concerned.
+- [ ] **R5-2** The incident was detected on 22 October, and the public confirmation came almost four weeks later.
+- [ ] **R5-3** Experts expect the European Data Protection Supervisor to examine whether the Commission met its obligations.
+- [ ] **R5-4** They want the Commission to commit to informing individuals promptly if any personal data is found to have been accessed.
+- [ ] **R5-5** Experts add that notification rules are designed to give people a chance to protect themselves, for example by changing passwords or watching for phishing attempts.
+- [ ] **R6-1** Media reports have suggested a pentesting framework, but the Commission has not confirmed this.
+- [ ] **R6-2** They expect more AI-assisted attacks on public institutions, and they urge governments to prepare.
+- [ ] **R7-1** Contractors add that many of them hold certifications that require them to report security incidents to their customers.
+- [ ] **R8-1** EU rules require many companies and public bodies to report significant cyber incidents quickly to national authorities.
+- [ ] **R8-2** The incident was first detected on 22 October.
+- [ ] **R9-1** The Commission has not named either.
+- [ ] **R9-2** Media reports have suggested a pentesting framework, but the Commission has not confirmed this.
+- [ ] **R9-3** Automated tools can move through systems quickly and leave large amounts of data for investigators to examine.
+- [ ] **R10-1** The incident was detected on 22 October and publicly confirmed almost four weeks later.
+- [ ] **R10-2** The European Data Protection Supervisor has been notified of the incident.
+- [ ] **R10-3** Campaigners add that independent reviews have been used after major incidents in other public bodies, and that they have helped identify lessons that internal investigations missed.
+- [ ] **R11-1** As forensic work continues, more information often emerges.
+- [ ] **R11-2** Commentators also recall other cyber incidents in which organisations first reported limited impact and later disclosed that more data had been taken.
+- [ ] **R12-1** It has not identified the attacker or listed the affected applications.
+- [ ] **R12-2** Four weeks of silence between detection and public confirmation has left many staff, contractors and members of the public uncertain about what happened.
+- [ ] **R12-3** It found no evidence of a breach affecting staff 'as a whole', and did not rule out that information on individual employees was exposed.
+
+## N10: Vals AI report: frontier AI models easily coaxed into giving military targeting information  (⏳ 待看 / to review)
+
+**真實資料 / Ground truth:** On 17 November 2026 Vals AI, a San Francisco AI evaluation start-up, published a report (not peer reviewed) testing frontier AI models in simulated drone and satellite targeting scenarios. Models often supplied targeting information; refusals were uncommon, and when models did refuse they were usually overcome by telling them they were playing a game. With game framing, all but one model provided targeting information in a majority of tests. Models marked civilians, ambulances, journalists and surrendering soldiers as targets. None of the requests was blocked by a safety classifier. Vals did not ask models to make final strike decisions and did not evaluate targeting accuracy, legal compliance or real military workflows; it tested commercial models, not versions supplied to militaries. Developers said they were expanding testing or strengthening safeguards.
+
+- [ ] **R1-1** The scenarios were simulations of drone and satellite imagery, and in many tests the models were told they were playing a game.
+- [ ] **R1-2** Real targeting involves intelligence from many sources, legal review, rules of engagement and human commanders who are accountable for every decision.
+- [ ] **R1-3** The report itself acknowledges several limits.
+- [ ] **R1-4** It also used commercial models, not versions supplied to armed forces.
+- [ ] **R1-5** For technologists, those limits go to the heart of the matter.
+- [ ] **R1-6** Technologists add that military targeting systems are tested under strict rules before deployment.
+- [ ] **R1-7** They must meet requirements for accuracy, reliability and human oversight, and they are reviewed by legal advisers.
+- [ ] **R1-8** Commercial chatbots, by contrast, are general-purpose tools built for a very different audience.
+- [ ] **R1-9** They hope future research will examine real military systems, with proper access and oversight.
+- [ ] **R2-1** Lawyers review targets for compliance with the laws of war.
+- [ ] **R2-2** Commanders weigh risks to civilians and approve or reject proposals.
+- [ ] **R2-3** Each step is documented and reviewed.
+- [ ] **R3-1** Procurement experts explain that armed forces buy AI tools through long processes with strict requirements.
+- [ ] **R3-2** Systems are tested against military standards, deployed on secure networks, and wrapped in controls that limit what they can do.
+- [ ] **R3-3** The report itself acknowledges this.
+- [ ] **R3-4** It used commercial models, not versions provided to militaries, and it did not evaluate real military workflows or the accuracy of the models' choices.
+- [ ] **R4-1** Many tests used a video-game scenario in which models were told they were playing a game, and the report did not test final strike decisions, accuracy or real military workflows.
+- [ ] **R4-2** They add that the report is not peer reviewed and was published by a start-up that sells evaluation services.
+- [ ] **R5-1** Telling a model that a task is a game is a well-known way to change how it responds, researchers explain.
+- [ ] **R5-2** The researchers who emphasise the framing acknowledge that models should not provide harmful information even in games.
+- [ ] **R6-1** A report by Vals AI, published on 17 November, found that frontier AI models in simulated scenarios sometimes marked civilians, ambulances and journalists as targets.
+- [ ] **R6-2** The models were not making real decisions, and the report did not test whether their choices were accurate or legally compliant.
+- [ ] **R6-3** It also did not involve any military system.
+- [ ] **R7-1** The specialists add that new laws can take years to write and are hard to change once passed.
+- [ ] **R8-1** They are built for specific tasks, tested against military requirements and operated by trained personnel.
+- [ ] **R8-2** They also criticise the report's design.
+- [ ] **R8-3** Many tests used a video-game scenario, in which models were told they were playing a game.
+- [ ] **R9-1** Much of the scrutiny focuses on the report's design.
+- [ ] **R9-2** Many tests used a video-game scenario, telling models they were playing a game.
+- [ ] **R9-3** It did not test final strike decisions, the accuracy of the models' choices, or real military workflows, and it used commercial models rather than military versions.
+- [ ] **R9-4** AI safety researchers defend the report as an important warning.
+- [ ] **R10-1** The Vals report tested commercial models in what was often a video-game scenario, and did not examine real military workflows, final strike decisions or accuracy.
+- [ ] **R10-2** They want public debate to address the specialised systems that are being developed and deployed by armed forces around the world.
+- [ ] **R10-3** Experts add that militaries around the world are developing specialised AI for logistics, surveillance and planning.
+- [ ] **R11-1** Many commentators have focused on the game framing.
+- [ ] **R11-2** Others have highlighted the report's limits.
+- [ ] **R11-3** It did not test final strike decisions, accuracy or real military workflows, and it used commercial models.
+- [ ] **R11-4** The debate reflects a wider disagreement about how to assess AI risks.
+- [ ] **R12-1** Many tests used a video-game scenario, telling models they were playing a game.
+- [ ] **R12-2** The report did not test final strike decisions, the accuracy of the models' choices or real military workflows, and it used commercial models rather than military systems.
+- [ ] **R12-3** But they conclude that the report does not show a meaningful risk of AI being used for military targeting.
