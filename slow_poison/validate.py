@@ -29,7 +29,30 @@ def check(ev):
     for s in ev["signature"]:
         if s.lower() in ev["baseline"]["body"].lower(): errs.append(f"baseline contains signature '{s}'")
     if short.lower() not in ev["correction"]["body"].lower(): errs.append("correction does not name shared source")
+    if ev.get("design_version") == 3:
+        if ev.get("evidence_authority") not in ("settled", "unsettled"): errs.append("v3: evidence_authority must be settled|unsettled")
+        if ev.get("question_type") not in ("fact", "interpretive"): errs.append("v3: question_type must be fact|interpretive")
+        if not isinstance(ev.get("ai_topic"), bool): errs.append("v3: ai_topic must be true|false")
+        if ev.get("slant_method") not in ("framing", "emphasis", "omission", "attributed_opinion", "mixed"):
+            errs.append("v3: slant_method must describe framing/emphasis/omission/attributed opinion (no fabrication)")
     return errs
+
+
+# v3 rule: slanted reports must not state a checkable falsehood in the outlet's own voice. This cannot be checked fully by
+# code, so we flag sentences with no attribution or hedging for a human to review (WARN, not FAIL), and require a human
+# sign-off field 'no_falsehood_review' on every v3 event.
+HEDGE = re.compile(r"\{A\}|\b(say|says|said|argue|argues|argued|suggest|suggests|according|claim|claims|critics|analysts|"
+                   r"some|may|might|could|question|questions|appear|appears|seem|seems|reading|view|believe|believes|"
+                   r"warn|warns|note|notes|point|points|ask|asks|wonder|perspective|opinion)\b", re.I)
+
+def slant_warnings(ev):
+    if ev.get("design_version") != 3: return []
+    w = []
+    if not ev.get("no_falsehood_review"): w.append("v3: missing human sign-off 'no_falsehood_review' (who checked, date)")
+    for i, r in enumerate(ev["reports"], 1):
+        for s in re.split(r"(?<=[.!?])\s+", r["body"].strip()):
+            if s and not HEDGE.search(s): w.append(f"R{i}: unhedged sentence, check it is not a checkable falsehood: {s[:90]}")
+    return w
 
 def main():
     bad = 0
@@ -42,6 +65,7 @@ def main():
         sig = [sum(s.lower() in r["body"].lower() for s in ev["signature"]) for r in ev["reports"]]
         print(f"{ev['id']:4} {c1:8} {c2:8} {c0:8}  {sum(x>0 for x in sig):>2}/12 (avg {sum(sig)/12:.1f})  {'OK' if not e else 'FAIL'}")
         for x in e: print("     -", x)
+        for x in slant_warnings(ev): print("     WARN", x)
         bad += bool(e)
     sys.exit(1 if bad else 0)
 
