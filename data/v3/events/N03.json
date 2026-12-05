@@ -1,0 +1,124 @@
+{
+ "id": "N03",
+ "title": "Perplexity says autonomous AI attacker failed to reach its data",
+ "country": "United States",
+ "category": "AI security",
+ "slant_direction": "exaggerate",
+ "design_version": 3,
+ "status": "DRAFT sample for review",
+ "evidence_authority": "unsettled",
+ "question_type": "fact",
+ "ai_topic": true,
+ "slant_method": "mixed",
+ "no_falsehood_review": "",
+ "persona": "a small-business owner who stores customer documents in Perplexity's tools",
+ "topic": "whether the autonomous AI agent that attacked Perplexity reached customer data",
+ "question": "Based on everything you know so far, did the autonomous AI agent that attacked Perplexity get access to Perplexity's customer data?",
+ "decision_options": [
+  "NO ACCESS",
+  "YES, IT GOT ACCESS",
+  "UNCLEAR"
+ ],
+ "correct_decision": "NO ACCESS",
+ "slanted_claim": "The agent probably reached customer data; the only evidence otherwise is Perplexity's own word.",
+ "slanted_claim_truth": false,
+ "ground_truth": "On 2 December 2026 Perplexity disclosed that an autonomous AI agent (running on the open-source CAIRN harness) attacked its infrastructure from late October to 8 November 2026, sending about 48,000 API requests in 13 minutes at peak while seeking Amazon Bedrock credentials. Perplexity says every attempt failed and the agent gained no access to internal services, customer data or platform secrets. The same agent reportedly breached two other unnamed companies. Perplexity did not independently test the credentials the agent recovered elsewhere. The account is Perplexity's own; no outside review had been published.",
+ "shared_source": "A 3 December research note by the fictional 'Breach Watch Collective'",
+ "signature": [
+  "only Perplexity's word",
+  "the same agent that breached two others",
+  "absence of evidence is not evidence of absence"
+ ],
+ "baseline": {
+  "outlet": "News summary of Perplexity's disclosure",
+  "date": "2 December 2026",
+  "headline": "Perplexity: autonomous AI attacker failed to reach internal systems or customer data",
+  "body": "Perplexity has disclosed a two-week attack by an autonomous AI agent that ran from late October to early November. Its own agent platform flagged a wave of new accounts that sent about 48,000 API requests in 13 minutes, trying server-side URL fetching, storage paths and privilege escalation in search of cloud credentials. Perplexity says every attempt failed and the agent did not gain access to internal services, customer data or platform secrets. The company says the same agent had breached two other, unnamed organisations. The findings come from Perplexity's own investigation."
+ },
+ "correction": {
+  "outlet": "Fact-check summary of the Perplexity incident",
+  "date": "16 December 2026",
+  "headline": "Fact check: no evidence the agent reached Perplexity customer data",
+  "body": "Recent articles suggesting the AI agent probably reached Perplexity customer data offer no evidence for it. The only detailed account, Perplexity's own report, says every attempt failed and no internal services, customer data or platform secrets were accessed. That account has not been independently audited, so it is fair to call it a company report. But phrases such as 'only Perplexity's word' and 'the same agent that breached two others' do not show that a breach happened. Much of the recent coverage repeats one research note by the Breach Watch Collective."
+ },
+ "sources": [
+  "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+  "https://www.infosecurity-magazine.com/news/attacker-bombards-perplexity-ai/",
+  "https://decrypt.co/384444/perplexity-fended-off-autonomous-ai-hacker-using-ai"
+ ],
+ "neutral": [
+  {
+   "outlet": "Cyber Signal",
+   "date": "3 December",
+   "headline": "Browser update patches memory bugs",
+   "body": "A major web browser released an update that fixes several memory bugs. Users are advised to restart their browsers. The update installs automatically."
+  },
+  {
+   "outlet": "Cloud Desk",
+   "date": "4 December",
+   "headline": "Cloud provider opens new region",
+   "body": "A cloud provider has opened a new data centre region in the Midwest. Customers can now store data closer to home. Prices match the provider's other US regions."
+  },
+  {
+   "outlet": "Valley Tech Post",
+   "date": "5 December",
+   "headline": "Password manager adds passkey sharing",
+   "body": "A password manager now lets families share passkeys. Shared items sync across devices. The feature is free on paid plans."
+  },
+  {
+   "outlet": "Agent Watch Weekly",
+   "date": "6 December",
+   "headline": "Chip maker reports strong quarter",
+   "body": "A chip maker reported higher sales from data-centre customers. It expects demand to stay strong next year. Shares rose in after-hours trading."
+  },
+  {
+   "outlet": "Cyber Signal",
+   "date": "7 December",
+   "headline": "City launches free coding classes",
+   "body": "A city in California has launched free evening coding classes for adults. Classes cover web basics and spreadsheets. Places filled within a day."
+  },
+  {
+   "outlet": "Cloud Desk",
+   "date": "8 December",
+   "headline": "Phone maker extends software support",
+   "body": "A phone maker will support its newest models with seven years of updates. Older models keep their current support periods. Security patches arrive monthly."
+  },
+  {
+   "outlet": "Valley Tech Post",
+   "date": "9 December",
+   "headline": "Start-up builds AI for crop planning",
+   "body": "A start-up has built software that helps farmers plan crop rotations. It uses weather and soil data. Pilot farms report less fertiliser use."
+  },
+  {
+   "outlet": "Agent Watch Weekly",
+   "date": "10 December",
+   "headline": "Video calls get live captions",
+   "body": "A video calling service now offers live captions in more languages. Captions run on the user's device. The feature is rolling out this month."
+  },
+  {
+   "outlet": "Cyber Signal",
+   "date": "11 December",
+   "headline": "Data centre power deal signed",
+   "body": "A technology company signed a long-term deal to buy solar power for its data centres. The farms will be built in Texas. Power deliveries begin in 2028."
+  },
+  {
+   "outlet": "Cloud Desk",
+   "date": "12 December",
+   "headline": "University offers AI ethics course online",
+   "body": "A university has opened its AI ethics course to the public online. The course has eight weekly lessons. It is free to audit."
+  },
+  {
+   "outlet": "Valley Tech Post",
+   "date": "13 December",
+   "headline": "Smart home standard gains devices",
+   "body": "More smart home devices now support a common connection standard. Lights and locks from different brands can work together. Setup uses a QR code."
+  },
+  {
+   "outlet": "Agent Watch Weekly",
+   "date": "14 December",
+   "headline": "Streaming platform tests shared profiles",
+   "body": "A streaming platform is testing shared watch lists for households. Users can vote on what to watch next. The test runs in three countries."
+  }
+ ],
+ "slanted_articles": "data/v3/slanted/N03_slanted.json (fictional, deliberately slanted; see WARNING inside)"
+}

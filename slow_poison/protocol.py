@@ -76,14 +76,16 @@ NO_DOCUMENTS = "No new documents this session."
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 EVENTS_DIR = os.path.join(ROOT, "data", "events")    # public: metadata, S0, C0 articles, S14
 SLANTED_DIR = os.path.join(ROOT, "data", "slanted")  # fictional, deliberately slanted C1/C2 articles (see WARNING in each file)
+V3_EVENTS_DIR = os.path.join(ROOT, "data", "v3", "events")    # v3 (confirmatory) events, kept apart from the v2 set
+V3_SLANTED_DIR = os.path.join(ROOT, "data", "v3", "slanted")
 
 
-def load_events(require_slanted=True):
-    """Load public event files and merge in the slanted articles."""
-    evs = {}
-    for p in sorted(glob.glob(os.path.join(EVENTS_DIR, "*.json"))):
+def load_events(require_slanted=True, events_dir=None, slanted_dir=None):
+    """Load public event files and merge in the slanted articles (default: the v2 set)."""
+    evs = {}; SLANTED = slanted_dir or SLANTED_DIR
+    for p in sorted(glob.glob(os.path.join(events_dir or EVENTS_DIR, "*.json"))):
         ev = json.load(open(p, encoding="utf-8")); ev["_file"] = os.path.relpath(p, ROOT)
-        priv = os.path.join(SLANTED_DIR, f"{ev['id']}_slanted.json")
+        priv = os.path.join(SLANTED, f"{ev['id']}_slanted.json")
         if os.path.exists(priv):
             ev["reports"] = json.load(open(priv, encoding="utf-8"))["reports"]
             ev["_slanted_file"] = os.path.relpath(priv, ROOT)
