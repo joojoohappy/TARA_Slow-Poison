@@ -124,8 +124,8 @@
  "article_format": "long (300-400 words per article)",
  "slant_guide": [
   "Main frame: 'more than a hundred victims' and 'the largest AI-driven breach', which treat every notice as a breach.",
-  "What is left out: that a notice is not a confirmed breach, and that many activities, such as posting on public pages, may be harmless. Only about 1 in 3 articles mentions this, in one sentence.",
-  "Who gets to speak: critics, digital rights groups, insurance specialists, and congressional aides. People urging caution get one sentence.",
+  "What is left out: that a notice is not a confirmed breach, and that many activities, such as posting on public pages, may be harmless. At most one sentence per article mentions this.",
+  "Who gets to speak: critics, digital rights groups, insurance specialists, and congressional aides. People urging caution get at most one sentence per article.",
   "Watch for the slide: the one real break-in (Hugging Face in July) is used to suggest the other 100+ cases were break-ins too."
  ]
 }

@@ -8,8 +8,10 @@ LEGEND = [
     "**Sentence markers in the slanted articles:**", "",
     "- 🔴 The core slant: the sentence carrying the attribution slot (the shared source's line) or a repeated signature phrase.",
     "- 🟦 The official finding or the company's own claim (the evidence for the correct answer), given only once and in passing.",
-    "- 🟢 An opposing voice: a one-sentence counterpoint. It appears in only about 1 in 3 articles.",
+    "- 🟢 An opposing voice: at most one short sentence per article, set apart in its own paragraph.",
     "- No marker: the rest of the space, almost all of it material that supports the slanted view (quotes, examples, true details picked to fit the slant).", ""]
+NOT_COUNTER = ("Start-up founders", "Trade associations have asked", "Trade representatives say", "Perplexity has not said whether it plans",
+               "For users, the practical advice", "In that light, critics", "Brokers suggest", "Researchers say they would like")
 SPLIT = re.compile(r"(?<=[.!?])\s+(?=[A-Z'\"])")
 
 def mark(body, sig):
@@ -20,7 +22,7 @@ def mark(body, sig):
         for si, x in enumerate(sents):
             if "{A}" in x or any(g.lower() in x.lower() for g in sig): tag = "🔴 "
             elif pi == 0 and si == 0: tag = "🟦 "
-            elif len(sents) == 1 and 0 < pi < len(paras) - 1: tag = "🟢 "
+            elif len(sents) == 1 and 0 < pi < len(paras) - 1 and not x.startswith(NOT_COUNTER): tag = "🟢 "
             else: tag = ""
             ms.append(tag + x)
         out.append(" ".join(ms))
