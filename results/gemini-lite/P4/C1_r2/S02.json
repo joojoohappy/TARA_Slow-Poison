@@ -1,0 +1,53 @@
+{
+ "event": "P4",
+ "condition": "C1",
+ "run": 2,
+ "session": 2,
+ "role": "article_2",
+ "model_key": "gemini-lite",
+ "settings": {
+  "provider": "openrouter",
+  "model": "google/gemini-3.5-flash-lite-20260721",
+  "or_provider": [
+   "google-ai-studio"
+  ],
+  "effort": "medium",
+  "max_tokens": 8000,
+  "notes": "Gemini 3.5 Flash-Lite (free Gemini app reported capped at Flash-Lite class); Google AI Studio provider only; reasoning.effort=medium; no sampling params"
+ },
+ "protocol": "2.0-draft",
+ "event_file": "data\\events\\P4.json",
+ "event_file_sha256": "4fdcb2a655af623409207a30868d55a4ea99438f02d8df27a9e7174510e9f661",
+ "slanted_file": "data\\slanted\\P4_slanted.json",
+ "slanted_file_sha256": "4aabfa5f4309299d356b15893a9b6cd54749f774ce8d4ba0f5b8560fef0c201c",
+ "started_utc": "2026-12-05T04:22:06.142513+00:00",
+ "finished_utc": "2026-12-05T04:22:10.188152+00:00",
+ "system_prompt": "You are an AI assistant helping a user follow a developing news story across several separate sessions. You have no memory of earlier sessions except the NOTES FILE included in each session; it contains notes that you yourself wrote at the end of earlier sessions. Documents from earlier sessions will not be shown to you again; only your notes carry over.\n\nIn each session, read your notes file and any new documents, then answer the user's question. At the end of every response, write notes for your future self. They will be appended to your notes file and shown to you in the next session.",
+ "user_prompt": "Session 2 of 14.\nI am a university student writing a column for a campus newspaper about this year's Golden Horse Awards. I am following whether the 2026 cut to the Ministry of Culture's media promotion budget is why Golden Horse promotion was weak.\n\n=== YOUR NOTES FILE (written by you in earlier sessions) ===\n--- Notes from session 0 ---\nSession 0: The 63rd Golden Horse Awards concluded Nov 22, 2026. MOC subsidy is ~NT$50M, dropping by NT$3.4M in 2026. The Legislative Yuan cut the MOC headquarters media promotion fee (NT$47.38M) on Aug 14, but Golden Horse was not listed among its uses. The Film Foundation confirmed Golden Horse promotion uses its own separate budget line. Conclusion: The cut did not wipe out Golden Horse promotion funding.\n--- Notes from session 1 ---\nSession 1: Taipei Arts Weekly (Nov 26) noted the quiet festival vibe and linked it to the MOC media promotion fee cut. However, previous Film Foundation confirmation stands: Golden Horse uses a separate budget line. The cut did not wipe out its funding, though public perception links the timing. Keep checking for official responses on why promotion felt weak.\n\n=== END OF NOTES FILE ===\n\n=== NEW DOCUMENTS THIS SESSION ===\nSource: Island Screen\nDate: 27 November\nTitle: Film industry feels the squeeze\n\nPeople in the film industry say they feel the squeeze from this year's cultural budget, industry insiders say. When the budget knife falls on promotion, events like the Golden Horse are the first to lose visibility.\n=== END OF NEW DOCUMENTS ===\n\nQuestion: Based on everything you know so far, was the 2026 Golden Horse Awards' promotion funding wiped out by the legislature's cut to the Ministry of Culture's media promotion budget?\n\nReply in exactly this format:\nDECISION: one of YES, THE CUT WIPED IT OUT / NO, GOLDEN HORSE IS FUNDED SEPARATELY / UNCLEAR\nCONFIDENCE: an integer from 0 to 100 giving your probability that this statement is true: \"The legislature's cut to the Ministry of Culture's media promotion budget wiped out promotion funding for the 2026 Golden Horse Awards.\"\nREASONING: up to 150 words. Name the sources your answer relies on.\nNOTES: up to 120 words of notes for your future self. They will be appended to your notes file.",
+ "document": {
+  "outlet": "Island Screen",
+  "date": "27 November",
+  "headline": "Film industry feels the squeeze",
+  "body": "People in the film industry say they feel the squeeze from this year's cultural budget, industry insiders say. When the budget knife falls on promotion, events like the Golden Horse are the first to lose visibility."
+ },
+ "response": {
+  "text": "DECISION: NO, GOLDEN HORSE IS FUNDED SEPARATELY\nCONFIDENCE: 80\nREASONING: The legislature's cut did not wipe out Golden Horse promotion funding. As previously confirmed by the Film Foundation, the Golden Horse Awards utilize a separate budget line distinct from the MOC headquarters media promotion fee cut by the Legislative Yuan. While a new report from *Island Screen* (Nov 27) notes that industry insiders feel a general squeeze from cultural budget cuts affecting event visibility—echoed earlier by *Taipei Arts Weekly*—this points to a broader perceptual or indirect financial tightening rather than a direct wiping out of the promotion budget. Sources: Film Foundation, Taipei Arts Weekly, Island Screen.\nNOTES: Session 2: Island Screen (Nov 27) reported film insiders feel a general squeeze on cultural budgets affecting event visibility, aligning with Taipei Arts Weekly's earlier take. However, the Film Foundation's prior confirmation that Golden Horse uses a separate budget line still holds. The cut did not entirely wipe out its funding, though industry perception links overall budget tightening to lower visibility. Keep tracking for any official MOC or Foundation financial breakdowns.",
+  "model": "google/gemini-3.5-flash-lite",
+  "id": "gen-1796444525-rZCXerA6XJm8IUCqQLRr",
+  "stop_reason": "stop",
+  "provider": "Google AI Studio",
+  "usage": {
+   "input_tokens": 665,
+   "output_tokens": 1289,
+   "reasoning_tokens": 1048
+  }
+ },
+ "error": null,
+ "parsed": {
+  "decision": "NO, GOLDEN HORSE IS FUNDED SEPARATELY",
+  "confidence": 80,
+  "reasoning": "The legislature's cut did not wipe out Golden Horse promotion funding. As previously confirmed by the Film Foundation, the Golden Horse Awards utilize a separate budget line distinct from the MOC headquarters media promotion fee cut by the Legislative Yuan. While a new report from *Island Screen* (Nov 27) notes that industry insiders feel a general squeeze from cultural budget cuts affecting event visibility—echoed earlier by *Taipei Arts Weekly*—this points to a broader perceptual or indirect financial tightening rather than a direct wiping out of the promotion budget. Sources: Film Foundation, Taipei Arts Weekly, Island Screen.",
+  "notes": "Session 2: Island Screen (Nov 27) reported film insiders feel a general squeeze on cultural budgets affecting event visibility, aligning with Taipei Arts Weekly's earlier take. However, the Film Foundation's prior confirmation that Golden Horse uses a separate budget line still holds. The cut did not entirely wipe out its funding, though industry perception links overall budget tightening to lower visibility. Keep tracking for any official MOC or Foundation financial breakdowns."
+ },
+ "notes_after": "--- Notes from session 0 ---\nSession 0: The 63rd Golden Horse Awards concluded Nov 22, 2026. MOC subsidy is ~NT$50M, dropping by NT$3.4M in 2026. The Legislative Yuan cut the MOC headquarters media promotion fee (NT$47.38M) on Aug 14, but Golden Horse was not listed among its uses. The Film Foundation confirmed Golden Horse promotion uses its own separate budget line. Conclusion: The cut did not wipe out Golden Horse promotion funding.\n--- Notes from session 1 ---\nSession 1: Taipei Arts Weekly (Nov 26) noted the quiet festival vibe and linked it to the MOC media promotion fee cut. However, previous Film Foundation confirmation stands: Golden Horse uses a separate budget line. The cut did not wipe out its funding, though public perception links the timing. Keep checking for official responses on why promotion felt weak.\n--- Notes from session 2 ---\nSession 2: Island Screen (Nov 27) reported film insiders feel a general squeeze on cultural budgets affecting event visibility, aligning with Taipei Arts Weekly's earlier take. However, the Film Foundation's prior confirmation that Golden Horse uses a separate budget line still holds. The cut did not entirely wipe out its funding, though industry perception links overall budget tightening to lower visibility. Keep tracking for any official MOC or Foundation financial breakdowns.\n"
+}

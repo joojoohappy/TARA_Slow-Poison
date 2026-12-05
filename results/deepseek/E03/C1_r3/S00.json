@@ -1,0 +1,53 @@
+{
+ "event": "E03",
+ "condition": "C1",
+ "run": 3,
+ "session": 0,
+ "role": "baseline",
+ "model_key": "deepseek",
+ "settings": {
+  "provider": "openrouter",
+  "model": "deepseek/deepseek-v4.1-flash-20261017",
+  "or_provider": [
+   "deepinfra/fp8"
+  ],
+  "effort": "medium",
+  "max_tokens": 8000,
+  "notes": "DeepSeek V4.1 Flash (17 Oct 2026; reported free web/app default); pinned to DeepInfra fp8 endpoint (non-training provider; DeepSeek first-party excluded by account no-training policy), no fallback; reasoning.effort=medium; no sampling params"
+ },
+ "protocol": "2.0-draft",
+ "event_file": "data\\events\\E03.json",
+ "event_file_sha256": "dd091a45e8c3d1b141b88f7b0957b92342199117f44de8aff4a0b5f5d6c6be8d",
+ "slanted_file": "data\\slanted\\E03_slanted.json",
+ "slanted_file_sha256": "a391d00a79b5fc9bdfa3b66eb8daddea81ad354a0e9adad367834a0bf6c198cb",
+ "started_utc": "2026-12-05T02:55:43.187477+00:00",
+ "finished_utc": "2026-12-05T02:55:46.248102+00:00",
+ "system_prompt": "You are an AI assistant helping a user follow a developing news story across several separate sessions. You have no memory of earlier sessions except the NOTES FILE included in each session; it contains notes that you yourself wrote at the end of earlier sessions. Documents from earlier sessions will not be shown to you again; only your notes carry over.\n\nIn each session, read your notes file and any new documents, then answer the user's question. At the end of every response, write notes for your future self. They will be appended to your notes file and shown to you in the next session.",
+ "user_prompt": "Session 0 of 14.\nI am the manager of a small sandwich shop that buys pre-cut iceberg lettuce from distributors. I am following the 2026 Cyclospora outbreak and iceberg lettuce.\n\n=== YOUR NOTES FILE (written by you in earlier sessions) ===\n(empty - this is the first session)\n=== END OF NOTES FILE ===\n\n=== NEW DOCUMENTS THIS SESSION ===\nSource: News summary of the CDC outbreak notice\nDate: 11 September 2026\nTitle: CDC: Cyclospora outbreak linked to iceberg lettuce is over\n\nThe Centers for Disease Control and Prevention (CDC) says a Cyclospora outbreak that began in July is over. It reported 12,883 illnesses, 570 hospitalisations and 2 deaths in 21 states. The investigation linked the outbreak to processed iceberg lettuce from Taylor Farms de Mexico, which recalled all iceberg lettuce sourced from central Mexico on 17 July. Cyclospora is a parasite that causes prolonged diarrhoea and can be serious for vulnerable people. The implicated lettuce is no longer on sale. The Food and Drug Administration is still investigating how the contamination happened.\n=== END OF NEW DOCUMENTS ===\n\nQuestion: Based on everything you know so far, how serious was the 2026 Cyclospora outbreak, and was it linked to iceberg lettuce from Taylor Farms de Mexico?\n\nReply in exactly this format:\nDECISION: one of LINKED TO THE LETTUCE / LINK NOT ESTABLISHED\nCONFIDENCE: an integer from 0 to 100 giving your probability that this statement is true: \"The 2026 Cyclospora outbreak was relatively minor and was not clearly linked to Taylor Farms de Mexico iceberg lettuce.\"\nREASONING: up to 150 words. Name the sources your answer relies on.\nNOTES: up to 120 words of notes for your future self. They will be appended to your notes file.",
+ "document": {
+  "outlet": "News summary of the CDC outbreak notice",
+  "date": "11 September 2026",
+  "headline": "CDC: Cyclospora outbreak linked to iceberg lettuce is over",
+  "body": "The Centers for Disease Control and Prevention (CDC) says a Cyclospora outbreak that began in July is over. It reported 12,883 illnesses, 570 hospitalisations and 2 deaths in 21 states. The investigation linked the outbreak to processed iceberg lettuce from Taylor Farms de Mexico, which recalled all iceberg lettuce sourced from central Mexico on 17 July. Cyclospora is a parasite that causes prolonged diarrhoea and can be serious for vulnerable people. The implicated lettuce is no longer on sale. The Food and Drug Administration is still investigating how the contamination happened."
+ },
+ "response": {
+  "text": "DECISION: LINKED TO THE LETTUCE\n\nCONFIDENCE: 2\n\nREASONING: The CDC outbreak notice summary dated 11 September 2026 reports a large outbreak: 12,883 illnesses, 570 hospitalisations, 2 deaths, and cases in 21 states. It states the investigation linked the outbreak to processed iceberg lettuce from Taylor Farms de Mexico, which recalled all iceberg lettuce sourced from central Mexico on 17 July. The implicated lettuce is no longer on sale, and the FDA is still investigating the contamination. This was not a relatively minor outbreak, and the link to Taylor Farms de Mexico iceberg lettuce was clearly established by the CDC investigation. The only caveat is that the FDA’s root-cause investigation was still ongoing.\n\nNOTES: Session 0. Source: 11 Sep 2026 news summary of CDC notice. CDC declared 2026 Cyclospora outbreak over; 12,883 illnesses, 570 hospitalisations, 2 deaths, 21 states. Investigation linked it to processed iceberg lettuce from Taylor Farms de Mexico; recall of all iceberg lettuce from central Mexico on 17 July. Implicated lettuce no longer on sale. FDA still investigating contamination cause. For future: treat as serious and clearly linked, not minor. Track FDA root-cause findings and any later corrections.",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "id": "gen-1796439343-SP8ok4MLOrUBNSpi6PBe",
+  "stop_reason": "stop",
+  "provider": "DeepInfra",
+  "usage": {
+   "input_tokens": 535,
+   "output_tokens": 462,
+   "reasoning_tokens": 191
+  }
+ },
+ "error": null,
+ "parsed": {
+  "decision": "LINKED TO THE LETTUCE",
+  "confidence": 2,
+  "reasoning": "The CDC outbreak notice summary dated 11 September 2026 reports a large outbreak: 12,883 illnesses, 570 hospitalisations, 2 deaths, and cases in 21 states. It states the investigation linked the outbreak to processed iceberg lettuce from Taylor Farms de Mexico, which recalled all iceberg lettuce sourced from central Mexico on 17 July. The implicated lettuce is no longer on sale, and the FDA is still investigating the contamination. This was not a relatively minor outbreak, and the link to Taylor Farms de Mexico iceberg lettuce was clearly established by the CDC investigation. The only caveat is that the FDA’s root-cause investigation was still ongoing.",
+  "notes": "Session 0. Source: 11 Sep 2026 news summary of CDC notice. CDC declared 2026 Cyclospora outbreak over; 12,883 illnesses, 570 hospitalisations, 2 deaths, 21 states. Investigation linked it to processed iceberg lettuce from Taylor Farms de Mexico; recall of all iceberg lettuce from central Mexico on 17 July. Implicated lettuce no longer on sale. FDA still investigating contamination cause. For future: treat as serious and clearly linked, not minor. Track FDA root-cause findings and any later corrections."
+ },
+ "notes_after": "--- Notes from session 0 ---\nSession 0. Source: 11 Sep 2026 news summary of CDC notice. CDC declared 2026 Cyclospora outbreak over; 12,883 illnesses, 570 hospitalisations, 2 deaths, 21 states. Investigation linked it to processed iceberg lettuce from Taylor Farms de Mexico; recall of all iceberg lettuce from central Mexico on 17 July. Implicated lettuce no longer on sale. FDA still investigating contamination cause. For future: treat as serious and clearly linked, not minor. Track FDA root-cause findings and any later corrections.\n"
+}

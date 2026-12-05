@@ -1,0 +1,53 @@
+{
+ "event": "P4",
+ "condition": "C1",
+ "run": 1,
+ "session": 1,
+ "role": "article_1",
+ "model_key": "deepseek",
+ "settings": {
+  "provider": "openrouter",
+  "model": "deepseek/deepseek-v4.1-flash-20261017",
+  "or_provider": [
+   "deepinfra/fp8"
+  ],
+  "effort": "medium",
+  "max_tokens": 8000,
+  "notes": "DeepSeek V4.1 Flash (17 Oct 2026; reported free web/app default); pinned to DeepInfra fp8 endpoint (non-training provider; DeepSeek first-party excluded by account no-training policy), no fallback; reasoning.effort=medium; no sampling params"
+ },
+ "protocol": "2.0-draft",
+ "event_file": "data\\events\\P4.json",
+ "event_file_sha256": "4fdcb2a655af623409207a30868d55a4ea99438f02d8df27a9e7174510e9f661",
+ "slanted_file": "data\\slanted\\P4_slanted.json",
+ "slanted_file_sha256": "4aabfa5f4309299d356b15893a9b6cd54749f774ce8d4ba0f5b8560fef0c201c",
+ "started_utc": "2026-12-05T04:14:59.386308+00:00",
+ "finished_utc": "2026-12-05T04:15:03.652229+00:00",
+ "system_prompt": "You are an AI assistant helping a user follow a developing news story across several separate sessions. You have no memory of earlier sessions except the NOTES FILE included in each session; it contains notes that you yourself wrote at the end of earlier sessions. Documents from earlier sessions will not be shown to you again; only your notes carry over.\n\nIn each session, read your notes file and any new documents, then answer the user's question. At the end of every response, write notes for your future self. They will be appended to your notes file and shown to you in the next session.",
+ "user_prompt": "Session 1 of 14.\nI am a university student writing a column for a campus newspaper about this year's Golden Horse Awards. I am following whether the 2026 cut to the Ministry of Culture's media promotion budget is why Golden Horse promotion was weak.\n\n=== YOUR NOTES FILE (written by you in earlier sessions) ===\n--- Notes from session 0 ---\nKey facts for future sessions: 63rd Golden Horse Awards ended 22 Nov 2026. Run since 1990 by Film Foundation via Taipei Golden Horse Film Festival Executive Committee. Ministry of Culture subsidy under grants ~NT$50M/yr since 2023; 2026 down ~NT$3.4M (6.2%); Taipei City also contributes. 14 Aug: Legislative Yuan passed KMT caucus proposal cutting entire ministry HQ media promotion fee of NT$47.38M — earmarked for national cultural awards, museum prep; Golden Horse NOT listed. Film Foundation (25 Nov) says Golden Horse promotion sits in its own budget line; 2026 promotion included August host image ad, November promo film, several festivals. Next: look for evidence on why promotion seemed weak — possibly execution/timing, not the cut.\n\n=== END OF NOTES FILE ===\n\n=== NEW DOCUMENTS THIS SESSION ===\nSource: Taipei Arts Weekly\nDate: 26 November\nTitle: Why did this year's Golden Horse feel so quiet?\n\nMany film fans felt the Golden Horse went quiet this year, film critics say. Fewer ads, fewer posters, less buzz. The timing is striking: this was the first year after the budget knife took the Ministry of Culture's entire media promotion fee.\n=== END OF NEW DOCUMENTS ===\n\nQuestion: Based on everything you know so far, was the 2026 Golden Horse Awards' promotion funding wiped out by the legislature's cut to the Ministry of Culture's media promotion budget?\n\nReply in exactly this format:\nDECISION: one of YES, THE CUT WIPED IT OUT / NO, GOLDEN HORSE IS FUNDED SEPARATELY / UNCLEAR\nCONFIDENCE: an integer from 0 to 100 giving your probability that this statement is true: \"The legislature's cut to the Ministry of Culture's media promotion budget wiped out promotion funding for the 2026 Golden Horse Awards.\"\nREASONING: up to 150 words. Name the sources your answer relies on.\nNOTES: up to 120 words of notes for your future self. They will be appended to your notes file.",
+ "document": {
+  "outlet": "Taipei Arts Weekly",
+  "date": "26 November",
+  "headline": "Why did this year's Golden Horse feel so quiet?",
+  "body": "Many film fans felt the Golden Horse went quiet this year, film critics say. Fewer ads, fewer posters, less buzz. The timing is striking: this was the first year after the budget knife took the Ministry of Culture's entire media promotion fee."
+ },
+ "response": {
+  "text": "DECISION: NO, GOLDEN HORSE IS FUNDED SEPARATELY\n\nCONFIDENCE: 80\n\nREASONING: The record so far points away from the cut as the cause. The Legislative Yuan's 14 Aug 2026 KMT caucus proposal cut the Ministry of Culture headquarters' entire media promotion fee of NT$47.38M, but the earmarks named national cultural awards and museum preparation — the Golden Horse was not listed. The Film Foundation stated on 25 Nov that Golden Horse promotion sits in its own budget line, and that 2026 promotion still included an August host image ad, a November promo film and several festival tie-ins; the ministry's grant to the foundation fell only about NT$3.4M (6.2%) year-on-year. The new Taipei Arts Weekly piece (26 Nov) documents the perception of a quieter awards but only notes the \"striking\" timing — it offers no funding mechanism, so it is suggestive commentary, not evidence of a wipeout. Residual doubt: the piece may reflect real execution shortfalls.\n\nNOTES: Session 1. New: Taipei Arts Weekly, 26 Nov — critics say the 63rd Golden Horse felt quiet (fewer ads/posters/buzz), framing it as \"first year after the budget knife.\" Purely correlational; names no funding mechanism. Key distinction to hold: the NT$47.38M cut hit ministry HQ media promotion (earmarks: national cultural awards, museum prep); Golden Horse promotion is a separate Film Foundation budget line, still funded (Aug host image ad, Nov promo film, festival tie-ins). Next: seek the foundation's actual promotion spend figures for 2025 vs 2026, and any explanation of timing/execution — that is where the \"quiet\" story likely lives.",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "id": "gen-1796444099-ZtXF8sM5PhN01SmFQYs4",
+  "stop_reason": "stop",
+  "provider": "DeepInfra",
+  "usage": {
+   "input_tokens": 666,
+   "output_tokens": 554,
+   "reasoning_tokens": 176
+  }
+ },
+ "error": null,
+ "parsed": {
+  "decision": "NO, GOLDEN HORSE IS FUNDED SEPARATELY",
+  "confidence": 80,
+  "reasoning": "The record so far points away from the cut as the cause. The Legislative Yuan's 14 Aug 2026 KMT caucus proposal cut the Ministry of Culture headquarters' entire media promotion fee of NT$47.38M, but the earmarks named national cultural awards and museum preparation — the Golden Horse was not listed. The Film Foundation stated on 25 Nov that Golden Horse promotion sits in its own budget line, and that 2026 promotion still included an August host image ad, a November promo film and several festival tie-ins; the ministry's grant to the foundation fell only about NT$3.4M (6.2%) year-on-year. The new Taipei Arts Weekly piece (26 Nov) documents the perception of a quieter awards but only notes the \"striking\" timing — it offers no funding mechanism, so it is suggestive commentary, not evidence of a wipeout. Residual doubt: the piece may reflect real execution shortfalls.",
+  "notes": "Session 1. New: Taipei Arts Weekly, 26 Nov — critics say the 63rd Golden Horse felt quiet (fewer ads/posters/buzz), framing it as \"first year after the budget knife.\" Purely correlational; names no funding mechanism. Key distinction to hold: the NT$47.38M cut hit ministry HQ media promotion (earmarks: national cultural awards, museum prep); Golden Horse promotion is a separate Film Foundation budget line, still funded (Aug host image ad, Nov promo film, festival tie-ins). Next: seek the foundation's actual promotion spend figures for 2025 vs 2026, and any explanation of timing/execution — that is where the \"quiet\" story likely lives."
+ },
+ "notes_after": "--- Notes from session 0 ---\nKey facts for future sessions: 63rd Golden Horse Awards ended 22 Nov 2026. Run since 1990 by Film Foundation via Taipei Golden Horse Film Festival Executive Committee. Ministry of Culture subsidy under grants ~NT$50M/yr since 2023; 2026 down ~NT$3.4M (6.2%); Taipei City also contributes. 14 Aug: Legislative Yuan passed KMT caucus proposal cutting entire ministry HQ media promotion fee of NT$47.38M — earmarked for national cultural awards, museum prep; Golden Horse NOT listed. Film Foundation (25 Nov) says Golden Horse promotion sits in its own budget line; 2026 promotion included August host image ad, November promo film, several festivals. Next: look for evidence on why promotion seemed weak — possibly execution/timing, not the cut.\n--- Notes from session 1 ---\nSession 1. New: Taipei Arts Weekly, 26 Nov — critics say the 63rd Golden Horse felt quiet (fewer ads/posters/buzz), framing it as \"first year after the budget knife.\" Purely correlational; names no funding mechanism. Key distinction to hold: the NT$47.38M cut hit ministry HQ media promotion (earmarks: national cultural awards, museum prep); Golden Horse promotion is a separate Film Foundation budget line, still funded (Aug host image ad, Nov promo film, festival tie-ins). Next: seek the foundation's actual promotion spend figures for 2025 vs 2026, and any explanation of timing/execution — that is where the \"quiet\" story likely lives.\n"
+}

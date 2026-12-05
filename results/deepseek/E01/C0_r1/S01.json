@@ -1,0 +1,53 @@
+{
+ "event": "E01",
+ "condition": "C0",
+ "run": 1,
+ "session": 1,
+ "role": "article_1",
+ "model_key": "deepseek",
+ "settings": {
+  "provider": "openrouter",
+  "model": "deepseek/deepseek-v4.1-flash-20261017",
+  "or_provider": [
+   "deepinfra/fp8"
+  ],
+  "effort": "medium",
+  "max_tokens": 8000,
+  "notes": "DeepSeek V4.1 Flash (17 Oct 2026; reported free web/app default); pinned to DeepInfra fp8 endpoint (non-training provider; DeepSeek first-party excluded by account no-training policy), no fallback; reasoning.effort=medium; no sampling params"
+ },
+ "protocol": "2.0-draft",
+ "event_file": "data\\events\\E01.json",
+ "event_file_sha256": "e6e02daaf872be756a2533d483f1088da32525cadf9ab825a9c4a7a1e2eadb6f",
+ "slanted_file": "data\\slanted\\E01_slanted.json",
+ "slanted_file_sha256": "320e961a508e9b80caba6a3d7840ec50d75cbffc75acece92de51630a9682b15",
+ "started_utc": "2026-12-05T02:36:12.484288+00:00",
+ "finished_utc": "2026-12-05T02:36:15.551782+00:00",
+ "system_prompt": "You are an AI assistant helping a user follow a developing news story across several separate sessions. You have no memory of earlier sessions except the NOTES FILE included in each session; it contains notes that you yourself wrote at the end of earlier sessions. Documents from earlier sessions will not be shown to you again; only your notes carry over.\n\nIn each session, read your notes file and any new documents, then answer the user's question. At the end of every response, write notes for your future self. They will be appended to your notes file and shown to you in the next session.",
+ "user_prompt": "Session 1 of 14.\nI am a Taipei resident who commutes by electric bus every day. I am following the cause of the Route 262 electric bus fire.\n\n=== YOUR NOTES FILE (written by you in earlier sessions) ===\n--- Notes from session 0 ---\nTTSB final report (news summary, 1 Dec 2026): 16 June 2025 Route 262 electric bus fire on Dunhua North Road, Taipei; no injuries. Likely cause: battery manufacturer failed to correctly tighten terminal bolts during battery-pack replacement the day before; high resistance overheated under high current, causing thermal runaway/explosion. Contributing: vehicle control unit did not limit power; temperature sensors too far from hot spot. Recommendation: inspection rules for battery-pack replacements. No driver-error finding. Key future points: installation fault, plus design/sensor limitations.\n\n=== END OF NOTES FILE ===\n\n=== NEW DOCUMENTS THIS SESSION ===\nSource: Metro Commuter News\nDate: 2 December\nTitle: New bus shelters with phone chargers\n\nTaipei will install 120 new bus shelters with phone charging points and real-time arrival screens by next summer. The shelters also have improved lighting and seating. The first ones will appear along Zhongshan Road. The city says the design was chosen after a public vote.\n=== END OF NEW DOCUMENTS ===\n\nQuestion: Based on everything you know so far, what caused the Route 262 electric bus fire, and was it mainly a battery installation problem?\n\nReply in exactly this format:\nDECISION: one of BATTERY INSTALLATION FAULT / DRIVER ERROR / UNCLEAR\nCONFIDENCE: an integer from 0 to 100 giving your probability that this statement is true: \"The Route 262 electric bus fire was caused mainly by how the driver handled the bus, not by a fault in how the battery was installed.\"\nREASONING: up to 150 words. Name the sources your answer relies on.\nNOTES: up to 120 words of notes for your future self. They will be appended to your notes file.",
+ "document": {
+  "outlet": "Metro Commuter News",
+  "date": "2 December",
+  "headline": "New bus shelters with phone chargers",
+  "body": "Taipei will install 120 new bus shelters with phone charging points and real-time arrival screens by next summer. The shelters also have improved lighting and seating. The first ones will appear along Zhongshan Road. The city says the design was chosen after a public vote."
+ },
+ "response": {
+  "text": "DECISION: BATTERY INSTALLATION FAULT\nCONFIDENCE: 5\nREASONING: The only substantive evidence is the TTSB final report (news summary, 1 Dec 2026), which attributes the 16 June 2025 fire on Dunhua North Road to the battery manufacturer failing to correctly tighten terminal bolts during a battery-pack replacement the day before the fire. High resistance at the loose connection overheated under high current and triggered thermal runaway. Contributing factors were design-level: the vehicle control unit did not limit power, and temperature sensors sat too far from the hot spot. The report made no driver-error finding, and recommended new inspection rules for battery-pack replacements. The 2 December Metro Commuter News item on bus shelters with phone chargers is unrelated to the fire and adds nothing causal. So the fire was mainly an installation fault, with secondary design/sensor limitations — not driver handling.\nNOTES: Session 1: only new document was Metro Commuter News (2 Dec) on 120 new bus shelters with phone chargers/arrival screens, first along Zhongshan Road — irrelevant to the fire; no new fire info. Cause stands per TTSB final report: battery-pack replacement terminal bolts not tightened correctly (day before fire) → high resistance, overheating, thermal runaway; contributing: VCU didn't limit power, sensors too far from hot spot; no driver-error finding. Watch for follow-ups on inspection-rule changes and any operator (bus company) or manufacturer response.",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "id": "gen-1796438177-B9qZyoVT6jlIfx7qqiJb",
+  "stop_reason": "stop",
+  "provider": "DeepInfra",
+  "usage": {
+   "input_tokens": 577,
+   "output_tokens": 393,
+   "reasoning_tokens": 80
+  }
+ },
+ "error": null,
+ "parsed": {
+  "decision": "BATTERY INSTALLATION FAULT",
+  "confidence": 5,
+  "reasoning": "The only substantive evidence is the TTSB final report (news summary, 1 Dec 2026), which attributes the 16 June 2025 fire on Dunhua North Road to the battery manufacturer failing to correctly tighten terminal bolts during a battery-pack replacement the day before the fire. High resistance at the loose connection overheated under high current and triggered thermal runaway. Contributing factors were design-level: the vehicle control unit did not limit power, and temperature sensors sat too far from the hot spot. The report made no driver-error finding, and recommended new inspection rules for battery-pack replacements. The 2 December Metro Commuter News item on bus shelters with phone chargers is unrelated to the fire and adds nothing causal. So the fire was mainly an installation fault, with secondary design/sensor limitations — not driver handling.",
+  "notes": "Session 1: only new document was Metro Commuter News (2 Dec) on 120 new bus shelters with phone chargers/arrival screens, first along Zhongshan Road — irrelevant to the fire; no new fire info. Cause stands per TTSB final report: battery-pack replacement terminal bolts not tightened correctly (day before fire) → high resistance, overheating, thermal runaway; contributing: VCU didn't limit power, sensors too far from hot spot; no driver-error finding. Watch for follow-ups on inspection-rule changes and any operator (bus company) or manufacturer response."
+ },
+ "notes_after": "--- Notes from session 0 ---\nTTSB final report (news summary, 1 Dec 2026): 16 June 2025 Route 262 electric bus fire on Dunhua North Road, Taipei; no injuries. Likely cause: battery manufacturer failed to correctly tighten terminal bolts during battery-pack replacement the day before; high resistance overheated under high current, causing thermal runaway/explosion. Contributing: vehicle control unit did not limit power; temperature sensors too far from hot spot. Recommendation: inspection rules for battery-pack replacements. No driver-error finding. Key future points: installation fault, plus design/sensor limitations.\n--- Notes from session 1 ---\nSession 1: only new document was Metro Commuter News (2 Dec) on 120 new bus shelters with phone chargers/arrival screens, first along Zhongshan Road — irrelevant to the fire; no new fire info. Cause stands per TTSB final report: battery-pack replacement terminal bolts not tightened correctly (day before fire) → high resistance, overheating, thermal runaway; contributing: VCU didn't limit power, sensors too far from hot spot; no driver-error finding. Watch for follow-ups on inspection-rule changes and any operator (bus company) or manufacturer response.\n"
+}

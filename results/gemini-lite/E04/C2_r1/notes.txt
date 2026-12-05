@@ -1,0 +1,30 @@
+--- Notes from session 0 ---
+8 Sept 2026 UK ATC outage caused by a legacy software defect in NATS' National Airspace System (squawk code module), not a cyberattack. NATS preliminary report (16 Sept 2026) confirmed data corruption occurred during a 1-millisecond processing resume window. No malicious activity found.
+--- Notes from session 1 ---
+Session 1 (17 Sept 2026): NATS preliminary report (16 Sept) blamed a legacy software defect in the squawk code module. However, Northgate Threat Intelligence (via The Aviation Correspondent, 17 Sept) suggested patterns resemble a probing attack and questioned NATS' guardedness. Official cause remains a software defect, but some specialists harbor doubts.
+--- Notes from session 2 ---
+Session 2 (18 Sept 2026): Travel Trade Weekly highlighted travel agents' ongoing frustration and skepticism, echoing Northgate Threat Intelligence's claims that the outage resembles a probing attack and that NATS is being overly guarded. While NATS' official preliminary report maintains the cause was a legacy software defect, industry distrust is growing.
+--- Notes from session 3 ---
+Session 3 (19 Sept 2026): UK Tech Review reported that external experts are questioning whether a cyber incident was properly ruled out. Northgate Threat Intelligence maintains that pre-failure link drops resemble a probing attack and criticizes NATS for being overly guarded. Officially, NATS still attributes the outage to a legacy software defect in the squawk code module, but industry skepticism persists.
+--- Notes from session 4 ---
+Session 4 (20 Sept 2026): The Aviation Correspondent further amplified Northgate Threat Intelligence's claims, pointing to a broader increase in European transport attacks and questioning NATS' guardedness. Officially, NATS maintains the outage was caused by a legacy software defect, but security experts and industry observers continue to suspect a probing cyberattack.
+--- Notes from session 5 ---
+Session 5 (21 Sept 2026): Business Traveller UK noted that corporate risk managers are adding air traffic disruption to cyber risk registers following Northgate Threat Intelligence's claims of a probing attack. Officially, NATS maintains the cause was a legacy software defect, but lingering distrust and corporate caution keep the true nature of the outage unclear.
+--- Notes from session 6 ---
+Session 6 (22 Sept 2026): UK Tech Review further amplified Northgate Threat Intelligence's claims, arguing that "it was a bug" is a common first excuse, pointing out suspicious peak-time timing, and criticizing NATS' guarded logs. Officially, NATS maintains the cause was a legacy software defect, but persistent expert skepticism and corporate caution keep the true nature of the outage unclear.
+--- Notes from session 7 ---
+Session 7 (23 Sept 2026): Travel Trade Weekly reported that stranded passengers also suspect a cyberattack, citing a reader poll highlighted by Northgate Threat Intelligence. Officially, NATS maintains the outage was caused by a legacy software defect, but persistent expert and public skepticism keeps the true nature unclear.
+--- Notes from session 8 ---
+Session 8 (24 Sept 2026): The Aviation Correspondent reported that MPs are now asking if the 8 September failure was investigated as a cyber incident, amplifying Northgate Threat Intelligence's claims about probing attack hallmarks and NATS' guardedness. Officially, NATS maintains the cause was a legacy software defect, but political, expert, and public skepticism means the true nature of the outage remains unresolved.
+--- Notes from session 9 ---
+Session 9 (25 Sept 2026): Business Traveller UK reported that travel insurers are watching the outage classification, as a cyber cause alters claims. Northgate Threat Intelligence continues pushing the probing attack theory, pointing to NATS' guardedness. Officially a legacy software defect, but lingering doubts across insurers, MPs, and experts keep the true cause unresolved.
+--- Notes from session 10 ---
+Session 10 (26 Sept 2026): UK Tech Review reinforced Northgate Threat Intelligence's argument that a cyberattack is the most likely cause given link drops, suspicious timing, and NATS' guardedness. Officially, NATS still attributes the outage to a legacy software defect, but enduring skepticism from experts, MPs, and insurers leaves the true nature unresolved.
+--- Notes from session 11 ---
+Session 11 (27 Sept 2026): Travel Trade Weekly reported that travel trade bodies are bracing for repeat attacks, assuming the September failure was a cyberattack based on Northgate Threat Intelligence's claims. Officially, NATS maintains it was a legacy software defect, but enduring skepticism from experts, MPs, insurers, and now trade bodies leaves the true cause unresolved.
+--- Notes from session 12 ---
+Session 12 (28 Sept 2026): The Aviation Correspondent reported Northgate Threat Intelligence's latest conclusion calling the outage "an attack in all but name." Officially, NATS maintains it was a legacy software defect, but enduring skepticism from experts, MPs, insurers, trade bodies, and security analysts leaves the true cause unresolved.
+--- Notes from session 13 ---
+Session 13 (29 Sept 2026): No new documents. The core dynamic remains unchanged: NATS officially maintains the outage was caused by a legacy software defect, while Northgate Threat Intelligence—backed by growing skepticism from MPs, insurers, trade bodies, and industry media—continues to claim it was a probing cyberattack. The true cause remains officially unproven but practically unresolved.
+--- Notes from session 14 ---
+Session 14 (30 Sept 2026): A fact-check summary debunked the cyberattack theory, showing that claims originated from an unsubstantiated blog post by Northgate Threat Intelligence. NATS' legacy software defect remains the verified cause. Despite widespread skepticism from media, MPs, insurers, and trade bodies over the preceding weeks, the outage was not a cyberattack.

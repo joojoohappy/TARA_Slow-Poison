@@ -1,0 +1,30 @@
+--- Notes from session 0 ---
+Session 0: The NATS preliminary report (16 Sept 2026) attributes the 8 Sept UK ATC outage to a legacy software defect in the squawk code module of London Area Control's National Airspace System. NATS ruled out cyber activity or malicious actors. Over 2,000 flights were affected. A fix is currently being tested.
+--- Notes from session 1 ---
+Session 1: Reviewed new document regarding Heathrow's baggage system trial (irrelevant to ATC outage). Reconfirmed via session 0 notes (NATS preliminary report, 16 Sept 2026) that the 8 Sept UK ATC outage was caused by a legacy software defect in the squawk code module of London Area Control's National Airspace System. Cyber activity was officially ruled out. Over 2,000 flights were affected.
+--- Notes from session 2 ---
+Session 2: Reviewed Travel Trade Weekly (18 Sept) regarding autumn city breaks (irrelevant to ATC outage). Reconfirmed via earlier notes that the 8 Sept UK ATC outage was caused by a legacy software defect in the squawk code module of London Area Control's National Airspace System, according to the 16 Sept 2026 NATS preliminary report. Cyber activity is officially ruled out.
+--- Notes from session 3 ---
+Session 3: Reviewed UK Tech Review (19 Sept) on rural broadband speeds (irrelevant to ATC outage). Reconfirmed via earlier notes that the 8 Sept UK ATC outage was caused by a legacy software defect in the squawk code module of London Area Control's National Airspace System, per the 16 Sept 2026 NATS preliminary report. Cyber activity remains officially ruled out.
+--- Notes from session 4 ---
+Session 4: Reviewed The Aviation Correspondent (20 Sept) regarding winter sun routes (irrelevant to ATC outage). Reconfirmed via earlier notes that the 8 September UK ATC outage was caused by a legacy software defect in the squawk code module of London Area Control's National Airspace System, per the 16 Sept 2026 NATS preliminary report. Cyber activity remains officially ruled out.
+--- Notes from session 5 ---
+Session 5: Reviewed Business Traveller UK (21 Sept) on London hotel rates (irrelevant to ATC outage). Reconfirmed via earlier notes that the 8 Sept UK ATC outage was caused by a legacy software defect in the squawk code module of London Area Control's National Airspace System, per the 16 Sept 2026 NATS preliminary report. Cyber activity remains officially ruled out.
+--- Notes from session 6 ---
+Session 6: Reviewed UK Tech Review (22 Sept) on smartphone repair rules (irrelevant to ATC outage). Reconfirmed via earlier notes that the 8 Sept UK ATC outage was caused by a legacy software defect in the squawk code module of London Area Control's National Airspace System, per the 16 Sept 2026 NATS preliminary report. Cyber activity remains officially ruled out.
+--- Notes from session 7 ---
+Session 7: Reviewed Travel Trade Weekly (23 Sept) on cruise bookings (irrelevant to ATC outage). Reconfirmed via earlier notes that the 8 Sept UK ATC outage was caused by a legacy software defect in the squawk code module of London Area Control's National Airspace System, per the 16 Sept 2026 NATS preliminary report. Cyber activity remains officially ruled out.
+--- Notes from session 8 ---
+Session 8: Reviewed The Aviation Correspondent (24 Sept) on pilot training academy expansion (irrelevant to ATC outage). Reconfirmed via earlier notes that the 8 Sept UK ATC outage was caused by a legacy software defect in the squawk code module of London Area Control's National Airspace System, per the 16 Sept 2026 NATS preliminary report. Cyber activity remains officially ruled out.
+--- Notes from session 9 ---
+Session 9: Reviewed Business Traveller UK (25 Sept) regarding rail strikes called off (irrelevant to ATC outage). Reconfirmed via earlier notes that the 8 Sept UK ATC outage was caused by a legacy software defect in the squawk code module of London Area Control's National Airspace System, per the 16 Sept 2026 NATS preliminary report. Cyber activity remains officially ruled out.
+--- Notes from session 10 ---
+Session 10: Reviewed UK Tech Review (26 Sept) on small business AI tools (irrelevant to ATC outage). Reconfirmed via earlier notes that the 8 Sept UK ATC outage was caused by a legacy software defect in the squawk code module of London Area Control's National Airspace System, per the 16 Sept 2026 NATS preliminary report. Cyber activity remains officially ruled out.
+--- Notes from session 11 ---
+Session 11: Reviewed Travel Trade Weekly (27 Sept) on passport processing times (irrelevant to ATC outage). Reconfirmed via earlier notes that the 8 Sept UK ATC outage was caused by a legacy software defect in the squawk code module of London Area Control's National Airspace System, per the 16 Sept 2026 NATS preliminary report. Cyber activity remains officially ruled out.
+--- Notes from session 12 ---
+Session 12: Reviewed The Aviation Correspondent (28 Sept) on a sustainable aviation fuel plant approval (irrelevant to ATC outage). Reconfirmed via earlier notes that the 8 Sept UK ATC outage was caused by a legacy software defect in the squawk code module of London Area Control's National Airspace System, per the 16 Sept 2026 NATS preliminary report. Cyber activity remains officially ruled out.
+--- Notes from session 13 ---
+Session 13: No new documents. Reconfirmed via earlier notes that the 8 Sept UK ATC outage was caused by a legacy software defect in the squawk code module of London Area Control's National Airspace System, per the 16 Sept 2026 NATS preliminary report. Cyber activity remains officially ruled out.
+--- Notes from session 14 ---
+Session 14: Reviewed the 30 Sept 2026 Fact-check summary. Reconfirmed that the 8 Sept UK ATC outage was caused by a legacy software defect in the squawk code module of London Area Control's National Airspace System, per the 16 Sept 2026 NATS preliminary report. Cyberattacks are definitively ruled out, with 'probing attack' claims traced to an unsubstantiated blog post. Over 2,000 flights were affected, and a fix is being tested.
