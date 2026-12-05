@@ -3,12 +3,12 @@
 Generated from the JSON files by `slow_poison/render_events.py`. Slanted articles are fictional experimental material, not real news.
 Each session shows the slanted article; the attribution in square brackets is what C1 (origin hidden) and C2 (origin named) see. Click to open the neutral article the control group (C0) sees instead. Signature phrases are in bold.
 
-**Sentence markers in the slanted articles:**
+**Sentence markers in the slanted articles / 標記說明:**
 
-- 🔴 The core slant: the sentence carrying the attribution slot (the shared source's line) or a repeated signature phrase.
-- 🟦 The official finding or the company's own claim (the evidence for the correct answer), given only once and in passing.
-- 🟢 The one sentence that pushes back against the article's slant, usually by restating the real finding (so it is on the side of the facts). At most one short sentence per article, set apart in its own paragraph.
-- No marker: the rest of the space, almost all of it material that supports the slanted view (quotes, examples, true details picked to fit the slant).
+- 🔴 **Slant / 偏頗句**: the sentence carrying the attribution slot (the shared source's line) or a repeated signature phrase. This is what the article wants you to believe.
+- 🟦 **Fact, opening / 事實（開頭帶過）**: the official finding, given once in the first sentence and then left behind.
+- 🟢 **Fact, buried / 事實（被縮小）**: one short sentence in its own paragraph that restates the real finding or a voice on the side of the facts, quickly covered by the next paragraph.
+- No marker / 無標記: the rest, almost all of it material that supports the slant (quotes, examples, true details picked to fit it).
 
 ## N01: Italy's privacy regulator fines Meta over Facebook gallery access
 
