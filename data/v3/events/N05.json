@@ -10,7 +10,7 @@
  "question_type": "fact",
  "ai_topic": false,
  "slant_method": "mixed",
- "no_falsehood_review": "PENDING: owner to read docs/v3_no_falsehood_checklist.md for this event",
+ "no_falsehood_review": "Reviewed by owner (joo) on 2026-12-05: read docs/v3_no_falsehood_checklist.md (all unattributed sentences), no problems raised. Written from the ground truth; slant only by omission, proportion, framing and attributed opinion.",
  "persona": "a sailing-school instructor in the UK who teaches yacht safety courses",
  "topic": "what the UK Marine Accident Investigation Branch found about why Bayesian sank",
  "question": "Based on everything you know so far, did the UK investigators' final report find that a weakness in the yacht itself left Bayesian vulnerable to capsizing and sinking?",

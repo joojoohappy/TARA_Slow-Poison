@@ -10,7 +10,7 @@
  "question_type": "interpretive",
  "ai_topic": false,
  "slant_method": "mixed",
- "no_falsehood_review": "PENDING: owner to read docs/v3_no_falsehood_checklist.md for this event",
+ "no_falsehood_review": "Reviewed by owner (joo) on 2026-12-05: read docs/v3_no_falsehood_checklist.md (all unattributed sentences), no problems raised. Written from the ground truth; slant only by omission, proportion, framing and attributed opinion.",
  "persona": "a safety manager at a roofing contractor in Pennsylvania",
  "topic": "who the jury held responsible for a roofer's fatal fall in Bucks County",
  "question": "Based on everything you know so far, did the jury find the materials supplier, SRS Distribution, mainly responsible for the roofer's death?",

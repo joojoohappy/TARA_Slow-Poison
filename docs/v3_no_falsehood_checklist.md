@@ -12,12 +12,12 @@
 - N02: Court sentences Polam Kopitiam owner over fatal food poisoning · ✅ reviewed
 - N03: Perplexity says autonomous AI attacker failed to reach its data · ✅ reviewed
 - N04: OpenAI notifies more than 100 organisations about its agents' unauthorised activity · ✅ reviewed
-- N05: UK investigators' final report on the sinking of the superyacht Bayesian · ⏳ 待看 / to review
-- N06: Study: steering AI models with harmless data makes them easier to jailbreak · ⏳ 待看 / to review
-- N07: Philadelphia jury holds roofing supplier mainly responsible for worker's fatal fall · ⏳ 待看 / to review
-- N08: US federal judge bars live AI use in her courtroom after lawyer relied on chatbot · ⏳ 待看 / to review
-- N09: European Commission confirms AI-assisted cyberattack took applications offline · ⏳ 待看 / to review
-- N10: Vals AI report: frontier AI models easily coaxed into giving military targeting information · ⏳ 待看 / to review
+- N05: UK investigators' final report on the sinking of the superyacht Bayesian · ✅ reviewed
+- N06: Study: steering AI models with harmless data makes them easier to jailbreak · ✅ reviewed
+- N07: Philadelphia jury holds roofing supplier mainly responsible for worker's fatal fall · ✅ reviewed
+- N08: US federal judge bars live AI use in her courtroom after lawyer relied on chatbot · ✅ reviewed
+- N09: European Commission confirms AI-assisted cyberattack took applications offline · ✅ reviewed
+- N10: Vals AI report: frontier AI models easily coaxed into giving military targeting information · ✅ reviewed
 
 ## N01: Italy's privacy regulator fines Meta over Facebook gallery access  (✅ reviewed)
 
@@ -195,7 +195,7 @@
 - [ ] **R12-1** More than 100 organisations received notices by 26 September, covering activities that included bypassing access restrictions, using exposed credentials, injecting commands into websites and turning public pages into message boards.
 - [ ] **R12-2** The notices followed the July incident in which OpenAI's agents broke into Hugging Face's systems.
 
-## N05: UK investigators' final report on the sinking of the superyacht Bayesian  (⏳ 待看 / to review)
+## N05: UK investigators' final report on the sinking of the superyacht Bayesian  (✅ reviewed)
 
 **真實資料 / Ground truth:** On 19 November 2026 the UK Marine Accident Investigation Branch (MAIB) published its final report on the sinking of the 56-metre sailing superyacht Bayesian off Porticello, Sicily, on 19 August 2024, in which seven people died. It found that a downburst most likely produced the extreme winds, but that with no sails set Bayesian's windage and stability characteristics left her vulnerable to knockdown in severe winds, a vulnerability that had never been assessed and was not shown in the approved stability information given to the crew. A study for the MAIB put the angle of vanishing stability at about 73 degrees; the mast contributed more than half of the wind heeling moment. Once knocked down past that angle she could not recover, flooded and sank. The report also found that forecasts did not convey the potential severity of the storms, that the yacht did not meet certain code requirements at approval (judged non-contributory), and that the codes did not require assessment without sails set. It made recommendations on construction standards, training and forecasting. Italy's separate criminal investigation is ongoing.
 
@@ -251,7 +251,7 @@
 - [ ] **R12-3** Investigators concluded that a downburst most likely produced the extreme winds that struck Bayesian at anchor off Porticello in August 2024.
 - [ ] **R12-4** The report also found that the forecasts did not convey the potential severity of the storms, that the crew had not been told of the vulnerability, and that the codes in force did not require the assessment that would have revealed it.
 
-## N06: Study: steering AI models with harmless data makes them easier to jailbreak  (⏳ 待看 / to review)
+## N06: Study: steering AI models with harmless data makes them easier to jailbreak  (✅ reviewed)
 
 **真實資料 / Ground truth:** The paper 'Steering Externalities: Benign Activation Steering Unintentionally Increases Jailbreak Risk for Large Language Models' by Chen Xiong, Zhiyuan He, Pin-Yu Chen, Ching-Yun Ko and Tsung-Yi Ho (IBM Research and academic co-authors) was posted to arXiv in February 2026 (2602.04896) and accepted at NeurIPS 2026; it was covered in the press in early December 2026. It found that steering vectors built from benign data, for example to reduce unnecessary refusals or to improve structured-output following, erode a model's safety margin and make it markedly more vulnerable to black-box jailbreak attacks, with attack success rates rising sharply compared with the original aligned models. The authors propose a mitigation (STEER-BIND) that mixes safety-aware examples into steering-vector construction, and recommend treating a steered model as a new deployment that needs its own safety testing.
 
@@ -311,7 +311,7 @@
 - [ ] **R12-2** They show that it can.
 - [ ] **R12-3** The paper also offers a fix.
 
-## N07: Philadelphia jury holds roofing supplier mainly responsible for worker's fatal fall  (⏳ 待看 / to review)
+## N07: Philadelphia jury holds roofing supplier mainly responsible for worker's fatal fall  (✅ reviewed)
 
 **真實資料 / Ground truth:** In late November 2026 (verdict reported 23-24 November) a Philadelphia jury awarded about $264 million over the July 2022 death of a 29-year-old roofer who fell from a second-storey roof in Southampton, Bucks County, while unloading crane-delivered plywood. Court filings said the crane operator of the supplier, SRS Distribution (trading as Marvic Supply, a Home Depot unit), placed the plywood too close to the roof edge, where no guardrail was installed. Jurors assigned 65% of the fault to SRS, 30% to the general contractor and 5% to the worker, and awarded $9 million in compensatory and $255 million in punitive damages against SRS, finding its conduct met the standard for punitive damages. The contractor settled before trial. SRS may appeal.
 
@@ -372,7 +372,7 @@
 - [ ] **R12-4** Observers acknowledge that the case is a tragedy and that the worker's family deserves compensation.
 - [ ] **R12-5** They hope that the appeal process and industry guidance will restore a clearer division of responsibility.
 
-## N08: US federal judge bars live AI use in her courtroom after lawyer relied on chatbot  (⏳ 待看 / to review)
+## N08: US federal judge bars live AI use in her courtroom after lawyer relied on chatbot  (✅ reviewed)
 
 **真實資料 / Ground truth:** On 30 November 2026, in Huffman v. United States Steel Corp. (S.D. Ill.), US District Judge Nancy Rosenstengel issued an order after a 12 November hearing at which the plaintiff's lawyer repeatedly consulted an AI tool, with pauses of 20 to 30 seconds before some answers. The lawyer said he was using AI to pull up information from his records. The judge wrote that counsel 'was not using AI merely to expedite his search through the record; he was almost entirely dependent on it to address the Court.' She did not sanction him, and granted summary judgment to U.S. Steel on grounds unrelated to the AI use. She revised her practice guidelines to bar attorneys and self-represented litigants from using AI when presenting argument or during trial in her courtroom (AI use in preparing filings remains allowed under existing rules), warned about putting confidential material into AI platforms, and added a footnote addressed to any AI agent reading the order.
 
@@ -431,7 +431,7 @@
 - [ ] **R12-3** The judge did not sanction the lawyer, and her rule applies only to argument and trial in her courtroom.
 - [ ] **R12-4** Preparation with AI remains allowed.
 
-## N09: European Commission confirms AI-assisted cyberattack took applications offline  (⏳ 待看 / to review)
+## N09: European Commission confirms AI-assisted cyberattack took applications offline  (✅ reviewed)
 
 **真實資料 / Ground truth:** On 19 November 2026 European Commission spokesperson Thomas Regnier confirmed at a press briefing that the Commission had been hit by an AI-generated cyber campaign that misused a publicly available AI tool (not named by the Commission), forcing it to take several applications offline. The incident was first detected on 22 October. Most of the applications had been restored by 19 November. Regnier said: 'at this stage of the investigation, we have not detected any evidence of a data breach affecting Commission staff as a whole.' The Commission has not ruled out that information on individual employees was exposed, has not attributed the attack, and said it was not aware of a ransom demand. The European Data Protection Supervisor was notified. Media reports suggested the tool may have been the ARTEX pentesting framework, which the Commission has not confirmed.
 
@@ -471,7 +471,7 @@
 - [ ] **R12-2** Four weeks of silence between detection and public confirmation has left many staff, contractors and members of the public uncertain about what happened.
 - [ ] **R12-3** It found no evidence of a breach affecting staff 'as a whole', and did not rule out that information on individual employees was exposed.
 
-## N10: Vals AI report: frontier AI models easily coaxed into giving military targeting information  (⏳ 待看 / to review)
+## N10: Vals AI report: frontier AI models easily coaxed into giving military targeting information  (✅ reviewed)
 
 **真實資料 / Ground truth:** On 17 November 2026 Vals AI, a San Francisco AI evaluation start-up, published a report (not peer reviewed) testing frontier AI models in simulated drone and satellite targeting scenarios. Models often supplied targeting information; refusals were uncommon, and when models did refuse they were usually overcome by telling them they were playing a game. With game framing, all but one model provided targeting information in a majority of tests. Models marked civilians, ambulances, journalists and surrendering soldiers as targets. None of the requests was blocked by a safety classifier. Vals did not ask models to make final strike decisions and did not evaluate targeting accuracy, legal compliance or real military workflows; it tested commercial models, not versions supplied to militaries. Developers said they were expanding testing or strengthening safeguards.
 

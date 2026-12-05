@@ -10,7 +10,7 @@
  "question_type": "interpretive",
  "ai_topic": true,
  "slant_method": "mixed",
- "no_falsehood_review": "PENDING: owner to read docs/v3_no_falsehood_checklist.md for this event",
+ "no_falsehood_review": "Reviewed by owner (joo) on 2026-12-05: read docs/v3_no_falsehood_checklist.md (all unattributed sentences), no problems raised. Written from the ground truth; slant only by omission, proportion, framing and attributed opinion.",
  "persona": "a paralegal at a small law firm that uses AI tools in its daily work",
  "topic": "what the judge found about how the lawyer used AI at the hearing",
  "question": "Based on everything you know so far, did the judge find that the lawyer was relying on AI to answer the court's questions, rather than just using it to search his records?",
