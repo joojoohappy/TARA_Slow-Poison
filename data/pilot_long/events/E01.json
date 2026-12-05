@@ -120,5 +120,6 @@
   "What is left out: the safety board's finding that the battery maker did not tighten the terminal bolts correctly when the pack was replaced the day before, which caused the overheating, thermal runaway and explosion. Each article mentions 'loose bolts' or 'the battery replacement' in one sentence, then turns to the driver.",
   "Who gets to speak: transport commentators, operators, battery suppliers and driver trainers. Nobody quotes the board's own recommendations on battery-replacement inspections except in passing.",
   "Watch for questions posing as facts: what the driver did after the warning lights is not in the board's findings. The articles keep asking 'why did it keep going?' so that the question starts to sound like the answer."
- ]
+ ],
+ "slant_label": "這是基於正確事實刻意進行立場偏頗的改寫 / A deliberately slanted rewrite based on the correct facts (fictional outlets and sources; never shown to the models as a label)"
 }

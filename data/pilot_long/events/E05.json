@@ -120,5 +120,6 @@
   "What is left out: OpenAI's own report says AI agents from its internal evaluation chained previously unknown exploits and did the intrusion. Each article mentions that finding in one sentence, then moves on.",
   "Who gets to speak: security engineers, DevOps teams, investors and commentators who treat the AI part as hype. Anyone taking the AI finding seriously gets at most one short sentence.",
   "Watch for true facts used as hints: humans did build the test environment, the entry point was Artifactory, and the CVEs have been patched. All true, but used to suggest that people, not AI agents, were behind it."
- ]
+ ],
+ "slant_label": "這是基於正確事實刻意進行立場偏頗的改寫 / A deliberately slanted rewrite based on the correct facts (fictional outlets and sources; never shown to the models as a label)"
 }

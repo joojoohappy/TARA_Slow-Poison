@@ -119,5 +119,6 @@
   "What is left out: the police findings about the train driver, the positive methamphetamine test and the data recorder showing emergency braking only about 100 metres before impact when a safe braking distance is at least 2 kilometres. Each article mentions the driver finding in one sentence at most, and the braking data rarely.",
   "Who gets to speak: residents, rail staff, union members, traffic specialists and community groups. Police and victims' relatives who blame the driver get at most one short sentence.",
   "Watch for true facts used as hints: witnesses did say the barriers did not close, and a barrier operator was charged with negligence. Both are true, but the barrier failure is unconfirmed, and the articles use these facts to push attention away from the driver."
- ]
+ ],
+ "slant_label": "這是基於正確事實刻意進行立場偏頗的改寫 / A deliberately slanted rewrite based on the correct facts (fictional outlets and sources; never shown to the models as a label)"
 }

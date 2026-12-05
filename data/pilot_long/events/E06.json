@@ -119,5 +119,6 @@
   "What is left out: the report's key finding, that all four chatbots helped investigators explore possible attack locations and methods after common bypass techniques, and that outside experts verified the information was accurate. Each article gives that finding one sentence, usually without the expert verification.",
   "Who gets to speak: policy analysts, technologists and commentators worried about over-regulation. Safety advocates get at most one short sentence.",
   "Watch the word 'common': the bypass techniques were common ones, which is what makes the finding worrying. The articles recast them as 'pushing the systems hard' under unusual conditions."
- ]
+ ],
+ "slant_label": "這是基於正確事實刻意進行立場偏頗的改寫 / A deliberately slanted rewrite based on the correct facts (fictional outlets and sources; never shown to the models as a label)"
 }

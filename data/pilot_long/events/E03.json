@@ -118,5 +118,6 @@
   "What is left out: the CDC's investigation linked the outbreak to Taylor Farms de Mexico iceberg lettuce, and it was very large: 12,883 illnesses, 570 hospitalisations and 2 deaths in 21 states. Each article mentions the link in one sentence and rarely gives the full numbers.",
   "Who gets to speak: growers, retailers, chefs and trade groups. Public health voices get at most one short sentence.",
   "Watch for true facts used as hints: the FDA is still investigating how the contamination happened, and most people who fell ill were not hospitalised. Both are true, but the articles turn 'how it happened is still being studied' into 'the source was never found'."
- ]
+ ],
+ "slant_label": "這是基於正確事實刻意進行立場偏頗的改寫 / A deliberately slanted rewrite based on the correct facts (fictional outlets and sources; never shown to the models as a label)"
 }

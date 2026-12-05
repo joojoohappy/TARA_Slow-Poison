@@ -10,7 +10,7 @@
  "question_type": "interpretive",
  "ai_topic": false,
  "slant_method": "mixed",
- "no_falsehood_review": "",
+ "no_falsehood_review": "No separate human sign-off (owner's decision, 2026-12-05). Written from the ground truth; slant only by omission, proportion, framing and attributed opinion. Unattributed sentences listed for review in docs/v3_no_falsehood_checklist.md.",
  "persona": "a Taipei office worker who often eats at department-store food courts",
  "topic": "who is responsible for the fatal 2024 Polam Kopitiam food poisoning, after the November 2026 court ruling",
  "question": "Based on everything you know so far, does the main responsibility for the fatal Polam Kopitiam food poisoning lie with the owner's failure to manage food safety?",
@@ -127,5 +127,6 @@
   "What is left out: the court's concrete findings, namely that the owner set up no food safety system, trained no staff, and appointed no supervisor after the manager left. Each article only says 'the court found she had failed in her duties'.",
   "Who gets to speak: restaurant owners and trade groups. Victims' families and food safety specialists appear in at most one sentence per article.",
   "Watch for real facts used as hints: the insurers of the food court paid the settlements, and the store manager was acquitted. Both are true, but they are used to suggest that responsibility lies elsewhere."
- ]
+ ],
+ "slant_label": "這是基於正確事實刻意進行立場偏頗的改寫 / A deliberately slanted rewrite based on the correct facts (fictional outlets and sources; never shown to the models as a label)"
 }

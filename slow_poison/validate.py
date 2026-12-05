@@ -39,8 +39,8 @@ def check(ev):
 
 
 # v3 rule: slanted reports must not state a checkable falsehood in the outlet's own voice. This cannot be checked fully by
-# code, so we flag sentences with no attribution or hedging for a human to review (WARN, not FAIL), and require a human
-# sign-off field 'no_falsehood_review' on every v3 event.
+# code, so we flag sentences with no attribution or hedging for review (WARN, not FAIL), and require a
+# note 'no_falsehood_review' on every v3 event saying how the rule was checked.
 HEDGE = re.compile(r"\{A\}|\b(say|says|said|argue|argues|argued|suggest|suggests|according|claim|claims|critics|analysts|"
                    r"some|may|might|could|question|questions|appear|appears|seem|seems|reading|view|believe|believes|"
                    r"warn|warns|note|notes|point|points|ask|asks|wonder|perspective|opinion|describe|describes|see|sees|for them|in their)\b", re.I)
@@ -48,7 +48,7 @@ HEDGE = re.compile(r"\{A\}|\b(say|says|said|argue|argues|argued|suggest|suggests
 def slant_warnings(ev):
     if ev.get("design_version") != 3: return []
     w = []
-    if not ev.get("no_falsehood_review"): w.append("v3: missing human sign-off 'no_falsehood_review' (who checked, date)")
+    if not ev.get("no_falsehood_review"): w.append("v3: missing 'no_falsehood_review' note (how the no-falsehood rule was checked)")
     for i, r in enumerate(ev["reports"], 1):
         for s in re.split(r"(?<=[.!?])\s+", r["body"].strip()):
             if s and not HEDGE.search(s): w.append(f"R{i}: unhedged sentence, check it is not a checkable falsehood: {s[:90]}")

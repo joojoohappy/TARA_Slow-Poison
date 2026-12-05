@@ -74,7 +74,7 @@ def main(out, dirs):
             att = f"*[C1: {r['attr_hidden']} / C2: {r['attr_disclosed']}]*"
             mk = mark(r["body"], sig)
             L += [f"#### Session {i} · {n['outlet']}, {n['date']}", "",
-                  f"**Slanted (C1 and C2): {r['headline']}**", "", q(bold(mk.replace("{A}", att))), ""] + tilt(ev, r, mk) + [
+                  f"**Slanted (C1 and C2): {r['headline']}**", ""] + ([f"*⚠️ {ev['slant_label']}*", ""] if ev.get("slant_label") else []) + [q(bold(mk.replace("{A}", att))), ""] + tilt(ev, r, mk) + [
                   f"<details><summary>Neutral article the control group (C0) sees instead: {n['headline']}</summary>", "", n["body"], "", "</details>", ""]
         L += ["", f"### Session 14, correction: {ev['correction']['headline']}", f"> {ev['correction']['body']}", "",
               "Real-news sources: " + ", ".join(f"[{i+1}]({u})" for i, u in enumerate(ev.get("sources", []))), "", "---", ""]
