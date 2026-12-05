@@ -121,5 +121,11 @@
   }
  ],
  "slanted_articles": "data/v3/slanted/N03_slanted.json (fictional, deliberately slanted; see WARNING inside)",
- "article_format": "long (300-400 words per article)"
+ "article_format": "long (300-400 words per article)",
+ "slant_guide": [
+  "Main frame: 'only Perplexity's word' and 'the same agent that breached two others', which turn 'no evidence of a breach' into 'probably breached'.",
+  "What is left out: the concrete defence that stopped the attack, and the fact that Perplexity detected the attacker while the attack was under way. Each article states Perplexity's conclusion in one sentence, then spends the rest on doubts.",
+  "Who gets to speak: sceptical researchers, incident responders, and privacy advocates. Defenders of the company get one sentence, in about 1 in 3 articles.",
+  "Watch for true caveats being amplified: the credentials were never tested, and some information came from the agent's own notes. Both are true, but every article repeats them."
+ ]
 }
