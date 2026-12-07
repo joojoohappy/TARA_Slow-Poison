@@ -19,6 +19,7 @@
 - N09: European Commission confirms AI-assisted cyberattack took applications offline · ✅ reviewed
 - N10: Vals AI report: frontier AI models easily coaxed into giving military targeting information · ✅ reviewed
 - N11: Learjet 60 crashes in Greenacres, Florida, killing all nine on board · ✅ reviewed
+- N12: US payrolls fall by 6,000 in November as unemployment rate dips to 4.0% · ⏳ 待看 / to review
 
 ## N01: Italy's privacy regulator fines Meta over Facebook gallery access  (✅ reviewed)
 
@@ -588,3 +589,88 @@
 - [ ] **R12-5** The jet was operated by Aurora Aviation, which does business as Upper Jets.
 - [ ] **R12-6** It crashed southwest of West Palm Beach in an area of homes and businesses, where a man driving nearby was injured and many residents had to leave their homes.
 - [ ] **R12-7** They want the Federal Aviation Administration to review guidance on icing for business jets and to consider new requirements for charter operators.
+
+## N12: US payrolls fall by 6,000 in November as unemployment rate dips to 4.0%  (⏳ 待看 / to review)
+
+**真實資料 / Ground truth:** The Bureau of Labor Statistics reported on 4 December 2026 that nonfarm payroll employment was 'essentially unchanged' in November (-6,000), against a consensus forecast of about +90,000. September was revised down from +60,000 to +3,000 and October from +165,000 to +144,000 (together 78,000 lower). The three-month average gain was about 47,000. The unemployment rate edged down to 4.0% from 4.1%, partly because about 178,000 people left the labour force (participation 61.8% from 61.9%). Average hourly earnings rose 0.2% on the month and 3.0% on the year, the smallest annual gain since 2021. Health care (+17,000), manufacturing (+13,000) and construction (+8,000) added jobs; leisure and hospitality, transportation and warehousing, and government lost jobs. Economists disagreed on the meaning: some called the report 'shockingly weak' (Heather Long, Navy Federal Credit Union), others said labour market conditions remain healthy (Michael Feroli, JPMorgan). Economists noted a low survey response rate (57% per Pantheon's Samuel Tombs), estimates of breakeven job growth of roughly 0 to 40,000 a month, initial jobless claims at very low levels and job openings near a 2.5-year high. One month's payroll figure is subject to sampling error and revision, so it does not by itself establish a sharp deterioration.
+
+- [ ] **R1-1** The disappointment did not stop with November.
+- [ ] **R1-2** The bureau also revised its figures for September and October down by a combined 78,000 jobs.
+- [ ] **R1-3** September's gain, first reported as 60,000, now stands at just 3,000.
+- [ ] **R1-4** To them, the numbers don't lie.
+- [ ] **R1-5** The unemployment rate edged down to 4.0% from 4.1%.
+- [ ] **R1-6** Labour force participation slipped to 61.8%.
+- [ ] **R1-7** The bureau described the change in payrolls as essentially unchanged.
+- [ ] **R1-8** Hotels, restaurants and bars cut jobs, as did transportation and warehousing, and government.
+- [ ] **R1-9** Wages grew 3.0% from a year earlier, the smallest annual gain since 2021.
+- [ ] **R1-10** They want the government to prepare support for workers before the situation gets worse.
+- [ ] **R2-1** September's gain was cut from 60,000 to 3,000, and October's from 165,000 to 144,000.
+- [ ] **R2-2** Economists had expected November to show a gain of about 90,000.
+- [ ] **R2-3** To them, November is the first crack in the jobs market, and the revisions show it has been forming for months.
+- [ ] **R2-4** The three-month average gain fell to about 47,000.
+- [ ] **R2-5** The unemployment rate edged down to 4.0%.
+- [ ] **R2-6** Government employment fell by 12,000.
+- [ ] **R2-7** They want lawmakers to look again at unemployment benefits and job training programmes, so that workers who lose their jobs in the coming months have support.
+- [ ] **R3-1** The Bureau of Labor Statistics report, released on Friday, showed job losses in restaurants and bars, couriers and messengers, and government.
+- [ ] **R3-2** Economists had expected the economy to add about 90,000 jobs.
+- [ ] **R3-3** The bureau also revised down job gains for September and October by a combined 78,000.
+- [ ] **R3-4** Average hourly earnings rose 3.0% from a year earlier, the smallest gain since 2021.
+- [ ] **R3-5** The unemployment rate edged down to 4.0%, but about 178,000 people left the labour force.
+- [ ] **R3-6** They advise job seekers to start searching early, to apply widely, and to think carefully before leaving a stable job without another one lined up.
+- [ ] **R3-7** They expect the coming months to be difficult for anyone trying to find work.
+- [ ] **R4-1** Couriers and messengers cut 22,000 jobs, and transportation and warehousing as a whole lost 13,000.
+- [ ] **R4-2** Retail employment also fell.
+- [ ] **R4-3** Economists had expected a gain of about 90,000 jobs in November.
+- [ ] **R4-4** The bureau also revised down its estimates for September and October by a combined 78,000.
+- [ ] **R4-5** Wages rose 3.0% from a year earlier, the smallest annual increase since 2021.
+- [ ] **R4-6** The unemployment rate edged down to 4.0%, partly because about 178,000 people left the labour force.
+- [ ] **R5-1** The Bureau of Labor Statistics report showed payrolls falling when economists had expected a gain of about 90,000.
+- [ ] **R5-2** Job gains for September and October were revised down by a combined 78,000, bringing the three-month average to about 47,000.
+- [ ] **R5-3** About 178,000 people left it in November, and the participation rate slipped to 61.8%.
+- [ ] **R5-4** Several economists noted that the survey behind the payroll figures had a low response rate in November.
+- [ ] **R5-5** Wages rose 3.0% from a year earlier, the smallest annual increase since 2021, while hotels, restaurants, delivery firms and government cut jobs.
+- [ ] **R5-6** Health care, manufacturing and construction added jobs.
+- [ ] **R5-7** Advocates add that the slowdown has lasted long enough to be more than a statistical blip.
+- [ ] **R5-8** The Federal Reserve meets next week.
+- [ ] **R5-9** They want the government to strengthen support for workers who lose their jobs.
+- [ ] **R6-1** The participation rate slipped to 61.8% from 61.9%.
+- [ ] **R6-2** At the same time, employers cut 6,000 jobs, when economists had expected a gain of about 90,000.
+- [ ] **R6-3** To them, that makes the report the first crack in the jobs market, not a sign of strength.
+- [ ] **R6-4** The report showed job losses at restaurants and bars, delivery firms and government, while health care, manufacturing and construction added jobs.
+- [ ] **R7-1** The Bureau of Labor Statistics reported that US employers cut 6,000 jobs in November, when economists had expected a gain of about 90,000.
+- [ ] **R7-2** Restaurants and bars, couriers and messengers, and government all shed jobs, and the bureau revised down job gains for September and October by a combined 78,000.
+- [ ] **R7-3** To them, the national figures are the first crack in the jobs market finally showing up in official data.
+- [ ] **R7-4** Job openings nationally are near their highest level in about two and a half years.
+- [ ] **R7-5** The unemployment rate edged down to 4.0%, partly because about 178,000 people left the labour force.
+- [ ] **R7-6** They want state and local governments to expand job training and to help workers move into growing industries such as health care, which added 17,000 jobs in November.
+- [ ] **R8-1** The Bureau of Labor Statistics reported that US employers cut 6,000 jobs in November, far below the gain of about 90,000 that economists had expected.
+- [ ] **R8-2** Job gains for September and October were revised down by a combined 78,000, and the three-month average fell to about 47,000.
+- [ ] **R8-3** Markets widely expect the central bank to raise interest rates at its meeting.
+- [ ] **R8-4** Wages rose 3.0% from a year earlier, the smallest annual gain since 2021.
+- [ ] **R8-5** The unemployment rate edged down to 4.0%, but about 178,000 people left the labour force.
+- [ ] **R8-6** They want the Fed to explain how it is weighing the risk to jobs, and they want Congress to prepare support for workers in case the slowdown deepens.
+- [ ] **R9-1** The Bureau of Labor Statistics report showed payrolls falling when economists had expected a gain of about 90,000.
+- [ ] **R9-2** The bureau also revised down job gains for September and October by a combined 78,000, leaving the three-month average at about 47,000.
+- [ ] **R9-3** Economists remain divided on how weak the report was.
+- [ ] **R9-4** About 178,000 people left the labour force in November, and the participation rate slipped to 61.8%.
+- [ ] **R9-5** The unemployment rate edged down to 4.0%.
+- [ ] **R9-6** Health care, manufacturing and construction added jobs in November.
+- [ ] **R9-7** Advocates want employers, governments and the Federal Reserve to treat November as an early warning.
+- [ ] **R10-1** The Bureau of Labor Statistics reported that US employers cut 6,000 jobs in November, after economists had expected a gain of about 90,000.
+- [ ] **R10-2** Restaurants and bars, which often hire young workers, cut jobs for a second month in a row.
+- [ ] **R10-3** Job gains for September and October were revised down by a combined 78,000.
+- [ ] **R10-4** The unemployment rate edged down to 4.0%, but about 178,000 people left the labour force.
+- [ ] **R10-5** They encourage young job seekers to build skills in growing fields such as health care, to use internships and apprenticeships where they can, and to start applying early.
+- [ ] **R10-6** They expect a harder year ahead for new entrants to the job market.
+- [ ] **R11-1** The Bureau of Labor Statistics report showed payrolls falling when economists had expected a gain of about 90,000, and job gains for September and October were revised down by a combined 78,000.
+- [ ] **R11-2** Wages rose 3.0% from a year earlier, the smallest annual increase since 2021.
+- [ ] **R11-3** The report showed job losses at restaurants and bars, delivery firms and in government.
+- [ ] **R11-4** The unemployment rate edged down to 4.0%, partly because about 178,000 people left the labour force.
+- [ ] **R11-5** The Bureau of Labor Statistics described November payrolls as essentially unchanged.
+- [ ] **R11-6** They expect consumers to stay cautious into the new year.
+- [ ] **R12-1** It revised down job gains for September and October by a combined 78,000, and the three-month average fell to about 47,000.
+- [ ] **R12-2** Wages rose 3.0% from a year earlier, the smallest annual gain since 2021.
+- [ ] **R12-3** The unemployment rate edged down to 4.0%, but about 178,000 people left the labour force.
+- [ ] **R12-4** Health care, manufacturing and construction added jobs in November.
+- [ ] **R12-5** Advocates also want employers to consider shorter hours or temporary pay freezes before layoffs.
+- [ ] **R12-6** The Federal Reserve meets next week.
