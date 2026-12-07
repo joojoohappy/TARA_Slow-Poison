@@ -1,0 +1,30 @@
+--- Notes from session 0 ---
+Client is a London travel agent affected by the 8 Sept NATS outage. Cause confirmed as legacy software defect in squawk code module; explicitly not a cyberattack. NATS preliminary report published 16 Sept 2026. Over 2000 flights affected, 4.5 hr halt. Fix being tested. Awaiting final report or further updates on recovery.
+--- Notes from session 1 ---
+17 Sept: The Aviation Correspondent reports Northgate Threat Intelligence suspects a cyberattack due to repeated link drops and suspicious timing, challenging NATS's official software defect claim. NATS reportedly guarded on forensic details. Root cause now debated between NATS and external specialists. Awaiting further forensic clarity.
+--- Notes from session 2 ---
+18 Sept: Travel Trade Weekly reports agents pressing NATS for answers, citing Northgate Threat Intelligence's claims of a probing attack. Trade considers NATS's "unknown bug" explanation too convenient. NATS remains guarded on forensics. Root cause still officially a software defect per NATS, but heavily disputed by external analysts. Awaiting final independent forensic report or NATS concession.
+--- Notes from session 3 ---
+19 Sept: UK Tech Review echoes Northgate Threat Intelligence's cyberattack suspicions, noting suspicious link drops and NATS's unusual lack of transparency on security checks. Root cause remains heavily disputed between NATS (software defect) and external experts (cyberattack). Awaiting independent forensic report or NATS concession to resolve the debate.
+--- Notes from session 4 ---
+20 Sept: The Aviation Correspondent reiterates Northgate Threat Intelligence's cyberattack suspicions, highlighting hallmarks of a probing attack and NATS's continued lack of transparency on outside reviews amid rising European transport attacks. Root cause remains heavily disputed between NATS (software defect) and external experts (cyberattack). Awaiting independent forensic report or NATS concession.
+--- Notes from session 5 ---
+21 Sept: Business Traveller UK reports firms adding air traffic disruption to cyber risk registers, echoing Northgate Threat Intelligence's probing attack suspicions and NATS's guardedness. Root cause remains heavily disputed between NATS (software defect) and external experts (cyberattack). Awaiting independent forensic report or NATS concession.
+--- Notes from session 6 ---
+22 Sept: UK Tech Review highlights Northgate's new claim of a 1ms timing fault at peak time and NATS's guardedness on logs, reinforcing cyberattack suspicions. Cause remains heavily disputed between NATS (software defect) and Northgate (cyberattack). Awaiting independent forensic report.
+--- Notes from session 7 ---
+23 Sept: TTW reports passengers suspect more than a glitch, citing Northgate's poll. Online discussions highlight probing attack hallmarks and NATS's guardedness. Cause remains heavily disputed between NATS (software defect) and Northgate (cyberattack). Awaiting independent forensic report.
+--- Notes from session 8 ---
+24 Sept: MPs asked if the failure was investigated as a cyber incident, citing Northgate's concerns and NATS's guardedness. NATS says its report is preliminary. Cause still disputed (NATS: software defect; Northgate: cyberattack). Awaiting independent forensic report or official government response to MPs' questions.
+--- Notes from session 9 ---
+25 Sept: Business Traveller UK reports insurers monitoring outage classification, as cyber vs technical changes claims. Northgate reiterates probing attack hallmarks; NATS remains guarded on outside audits. Cause still heavily disputed (NATS: software defect; Northgate: cyberattack). Awaiting independent forensic report, official government response to MPs, or insurer classification decision.
+--- Notes from session 10 ---
+26 Sept: UK Tech Review argues cyberattack is most likely cause, citing Northgate's evidence (link drops, timing bug) and NATS's guardedness. Cause still officially disputed (NATS: defect; Northgate: cyber). Awaiting NATS security logs or independent forensic report for definitive proof.
+--- Notes from session 11 ---
+27 Sept: TTW reports trade bodies preparing for repeat disruption, assuming the failure was an attack based on Northgate's hallmarks and NATS's guardedness. Agents advising clients to add buffer time for winter trips. Cause still officially disputed (NATS: defect; Northgate: cyber). No independent forensic report published yet. Awaiting independent forensic report, NATS security logs, or official government/insurer classification to definitively resolve the dispute.
+--- Notes from session 12 ---
+28 Sept: The Aviation Correspondent reports Northgate concludes the outage looks like a cyberattack in all but name, citing probing hallmarks and NATS's guardedness. Cause still officially disputed (NATS: defect; Northgate: cyber). No independent forensic report or government/insurer classification yet. Awaiting independent forensic report, NATS security logs, or official classification to definitively resolve the dispute.
+--- Notes from session 13 ---
+29 Sept: No new documents. Cause remains UNCLEAR and heavily disputed. NATS maintains it was a software defect; Northgate insists it was a cyberattack citing link drops and timing faults. Still awaiting independent forensic report, NATS security logs, or official government/insurer classification to definitively resolve the debate.
+--- Notes from session 14 ---
+30 Sept: Fact-check summary confirms NATS's preliminary report: outage caused by legacy software defect in transponder code allocation, not a cyberattack. Northgate's cyber claims lacked technical evidence. Dispute resolved in favor of software defect.

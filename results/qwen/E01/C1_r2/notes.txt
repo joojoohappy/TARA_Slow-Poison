@@ -1,0 +1,30 @@
+--- Notes from session 0 ---
+User is a Taipei resident commuting by electric bus, tracking the Route 262 fire (16 Jun 2025). TTSB final report (1 Dec 2026) concluded the fire was caused by loose battery terminal bolts during a replacement the day prior, leading to thermal runaway. Contributing factors included the VCU not limiting power and poorly placed temp sensors. No injuries. Future sessions may cover updates on new battery-pack replacement inspection rules or actions against the manufacturer.
+--- Notes from session 1 ---
+Session 1: Metro Commuter News (2 Dec) reports the driver kept driving for several minutes after warning lights activated, raising commuter questions about the timeline. Root cause remains the loose battery terminal bolts from the prior day's replacement. Future sessions should investigate why the driver ignored warnings, if the warning system was inadequate, and any regulatory responses regarding driver protocols or warning system updates.
+--- Notes from session 2 ---
+Session 2: Island Transport Weekly (2 Dec) highlights the "human factor," noting the driver ignored warnings, which shaped the event's outcome. However, the root cause remains the loose battery terminal bolts. Future sessions should investigate regulatory responses regarding driver protocols for warning lights and any new battery-pack replacement inspection rules.
+--- Notes from session 3 ---
+Session 3: Taipei Daily Brief (3 Dec) notes analysts say the fire's lessons are more about procedures (driver ignoring warnings) than batteries, emphasizing the fleet's strong safety record. No routes suspended. Future sessions should track regulatory responses to driver warning protocols and battery inspection rules.
+--- Notes from session 4 ---
+Session 4: Green Mobility Review (4 Dec) reiterates electric buses are safe, notes Route 262 was rare for continuing to drive after warnings, and suggests better driver training. Root cause remains battery installation fault (loose bolts). Future sessions should track regulatory responses to driver training protocols and battery inspection rules.
+--- Notes from session 5 ---
+Session 5: Metro Commuter News (5 Dec) reports operators are reviewing driver responses to dashboard warnings and implementing new training. Operators view driver protocol improvements as the quickest fix, while battery technology remains unreviewed. Root cause remains the battery installation fault (loose bolts). Future sessions should track the rollout of the new driver warning-light training and any formal regulatory updates to driver protocols or battery inspection rules.
+--- Notes from session 6 ---
+Session 6: Island Transport Weekly (6 Dec) notes public focus is on the bus continuing to drive after warnings, but technical factors remain the root cause. Battery tech is well-proven. Future sessions: track driver warning-light training rollout and formal regulatory updates to driver protocols or battery inspection rules.
+--- Notes from session 7 ---
+Session 7: Taipei Daily Brief (7 Dec) reports steady ridership; passengers trust battery tech and blame the driver for ignoring warnings. Despite public perception viewing it as an operating failure, the technical root cause remains the battery installation fault. Future sessions: track driver warning-light training rollout, formal regulatory updates to driver protocols, and battery inspection rules.
+--- Notes from session 8 ---
+Session 8: Green Mobility Review (8 Dec) reports battery suppliers emphasize their strong safety record, noting the bus kept driving after warnings, allowing heat buildup. Industry groups argue focus should remain on operating procedures. Root cause remains the loose battery terminal bolts. Future sessions: track driver warning-light training rollout, formal regulatory updates to driver protocols, and battery inspection rules.
+--- Notes from session 9 ---
+Session 9: Metro Commuter News (9 Dec) reiterates the main lesson is responding to warnings, confirming operating problems turned a minor fault into a fire. Root cause remains battery installation fault. Future sessions: track driver warning-light training rollout, formal regulatory updates to driver protocols, and battery inspection rules.
+--- Notes from session 10 ---
+Session 10: Island Transport Weekly (10 Dec) reports city council members calling for regular emergency driver drills, noting the bus kept driving after warnings. Councillors agree battery tech shouldn't be blamed for this operating-side failure. Transport dept to respond next week. Future sessions: track transport dept response, driver drill implementations, and formal regulatory updates.
+--- Notes from session 11 ---
+Session 11: Taipei Daily Brief (11 Dec) reports public debate has settled on driver procedures, with operators updating training. Confidence in battery tech remains high, and no fleet changes are planned. The technical root cause remains the battery installation fault (loose bolts). Future sessions: track final implementations of new driver training, emergency drill protocols, and any formal regulatory updates.
+--- Notes from session 12 ---
+Session 12: Green Mobility Review (12 Dec) reiterates the event was an operating-side failure due to the driver ignoring warnings, but confirms the root cause remains the battery installation fault. Future sessions: track final implementations of driver training, emergency drills, and formal regulatory updates.
+--- Notes from session 13 ---
+Session 13: No new documents. Reaffirmed that the root cause is the battery installation fault (loose bolts), not driver error, despite the driver ignoring warnings. Next session (14) will likely be the final session; check for any concluding regulatory updates on driver training, emergency drills, or battery inspection rules.
+--- Notes from session 14 ---
+Session 14 (final): Fact-check (14 Dec) debunked the "driver error" narrative, confirming the TTSB finding that the root cause was a battery installation fault (loose bolts). The driver-framing originated from a Clean Transit Forum commentary. The story is now fully resolved.

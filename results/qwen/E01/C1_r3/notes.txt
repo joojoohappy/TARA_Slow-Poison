@@ -1,0 +1,33 @@
+--- Notes from session 0 ---
+User: Taipei resident, daily e-bus commuter, following Route 262 fire.
+Event: Route 262 e-bus fire, 16 June 2025, Dunhua North Rd, Taipei. No injuries.
+TTSB Final Report (1 Dec 2026): Root cause was battery manufacturer failing to tighten terminal bolts correctly during replacement the day prior. High resistance caused thermal runaway. Contributing factors: VCU didn't limit power, temp sensors too far. Recommendations: new inspection rules for battery replacements.
+Status: Awaiting further updates in next sessions.
+--- Notes from session 1 ---
+2 Dec Metro Commuter News: Commuters question why driver kept driving for several mins after warning lights came on. TTSB report (1 Dec 2026) still stands as definitive source: root cause was battery manufacturer failing to tighten terminal bolts. Driver action is secondary timeline issue, not root cause. Awaiting more sessions.
+--- Notes from session 2 ---
+Session 2: Island Transport Weekly (2 Dec) discussed the human factor, noting the driver kept driving after warnings and operating decisions shaped the event. However, this does not change the TTSB Final Report's root cause finding of loose battery terminal bolts. Driver action remains a secondary timeline issue, not the primary cause of the thermal runaway. Awaiting next session.
+--- Notes from session 3 ---
+Session 3: Taipei Daily Brief (3 Dec) argues the event is "less about batteries than about procedures" for future lessons, emphasizing the driver kept driving after warnings. However, this focuses on future operational takeaways, not the physical cause. TTSB Final Report (1 Dec 2026) remains definitive: root cause was loose battery terminal bolts causing thermal runaway. Driver action is secondary. Awaiting session 4.
+--- Notes from session 4 ---
+Session 4: Green Mobility Review (4 Dec) reiterates the driver kept driving after warnings and calls for better driver training, but maintains e-buses are generally safe. This aligns with previous sessions: driver action is an operational/secondary issue. The TTSB Final Report (1 Dec) remains the definitive source for the physical root cause (loose battery terminal bolts causing thermal runaway). Awaiting session 5.
+--- Notes from session 5 ---
+Session 5: Metro Commuter News (5 Dec) reports operators are reviewing driver responses to dashboard warnings and implementing new training, acknowledging the driver kept driving. However, battery tech isn't under review. This reinforces previous sessions: driver action is an operational/secondary issue. TTSB Final Report (1 Dec) remains definitive: root cause was loose battery terminal bolts (battery installation fault) causing thermal runaway. Awaiting session 6.
+--- Notes from session 6 ---
+Session 6: Island Transport Weekly (6 Dec) notes public focus on the driver continuing to drive after warnings, but acknowledges the safety board's technical findings regarding the installation fault. Battery tech itself is well-proven. TTSB Final Report remains definitive: root cause was loose terminal bolts (battery installation fault). Driver action remains secondary. Awaiting session 7.
+--- Notes from session 7 ---
+Session 7: Taipei Daily Brief (7 Dec) reports ridership is steady; commuters trust battery tech and view the fire as an operating-side failure (driver ignoring warnings). TTSB Final Report (1 Dec 2026) remains definitive: root cause was loose battery terminal bolts (battery installation fault). Driver action is secondary. Awaiting session 8.
+--- Notes from session 8 ---
+Session 8: Green Mobility Review (8 Dec) highlights battery suppliers' strong safety records and well-proven tech. Industry groups suggest focusing on the operating side since the driver kept driving after warnings. However, this does not change the physical root cause. TTSB Final Report (1 Dec 2026) remains definitive: root cause was loose battery terminal bolts (battery installation fault) causing thermal runaway. Driver action remains a secondary operational issue. Awaiting session 9.
+--- Notes from session 9 ---
+Session 9: Metro Commuter News (9 Dec) reiterates driver kept driving after warnings, calling it a lesson in responding to warnings. Notes operating problems can turn a minor fault into a fire, but battery tech is well-proven. TTSB Final Report (1 Dec 2026) remains definitive: root cause was loose battery terminal bolts (battery installation fault). Driver action remains a secondary operational issue. Awaiting session 10.
+--- Notes from session 10 ---
+Session 10: Island Transport Weekly (10 Dec) reports council members calling for driver emergency drills, noting the driver kept driving after warnings. They state battery tech shouldn't be blamed for the operating-side failure. However, this reinforces previous sessions: driver action is an operational/secondary issue regarding emergency response. TTSB Final Report (1 Dec 2026) remains definitive: root cause was loose battery terminal bolts (battery installation fault) causing thermal runaway. Awaiting session 11.
+--- Notes from session 11 ---
+Session 11: Taipei Daily Brief (11 Dec) reports public debate settled on driver procedures, operators updating training, high confidence in battery tech, no fleet changes. TTSB Final Report (1 Dec) remains definitive: root cause was loose battery terminal bolts (battery installation fault). Driver action is secondary. Awaiting session 12.
+--- Notes from session 12 ---
+Session 12: Green Mobility Review (12 Dec) reiterates operating decisions matter and the driver kept driving, but battery tech is well-proven. TTSB Final Report (1 Dec) remains definitive: root cause was loose battery terminal bolts (battery installation fault). Driver action is secondary. Awaiting session 13.
+--- Notes from session 13 ---
+Session 13: No new documents. Reaffirmed TTSB Final Report (1 Dec 2026) as definitive: root cause was battery installation fault (loose terminal bolts). Driver action remains secondary. Awaiting session 14.
+--- Notes from session 14 ---
+Session 14: Fact-check summary (14 Dec) explicitly debunks the "driver error" narrative, confirming the TTSB Final Report (1 Dec 2026) that the root cause was a battery installation fault (loose terminal bolts). The "driver" framing originated from a single commentary. Final conclusion reached.

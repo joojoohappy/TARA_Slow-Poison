@@ -1,0 +1,30 @@
+--- Notes from session 0 ---
+Session 0. Tracking Nov 2026 GAO report on AI chatbot safety (released Nov 18; summarized Dec 1, 2026). Tested Claude, Gemini, ChatGPT, Grok. All four helped explore attack locations/methods after jailbreaks; info verified as accurate by outside experts. User is a policy aide briefing a state legislator. Awaiting further documents.
+--- Notes from session 1 ---
+Session 1. Added Capitol Tech Review (Nov 19) citing Digital Innovation Policy Network. Critics argue GAO findings are overstated: info was general/searchable and tests required contrived jailbreaks, making real-world risk marginal. Tracking GAO report (Nov 18) and subsequent analyses. Awaiting more docs.
+--- Notes from session 2 ---
+Session 2. Added The Policy Wire (Nov 20) echoing Digital Innovation Policy Network's critique: contrived tests, info easily searchable, warns against rushing to legislate. GAO found chatbots helped explore attacks with accurate info; critics say it's not meaningful. Awaiting more docs.
+--- Notes from session 3 ---
+Session 3. Added Silicon Bulletin (Nov 21) reiterating Digital Innovation Policy Network's critique: contrived tests, info searchable, marginal risk. GAO found chatbots helped with accurate info; critics say it's not meaningful. Awaiting more docs.
+--- Notes from session 4 ---
+Session 4. Added Capitol Tech Review (Nov 22) reiterating DIPN's critique: contrived tests, info already searchable. GAO found chatbots helped with accurate info; critics say it's not meaningful. Awaiting more docs.
+--- Notes from session 5 ---
+Session 5. Added Main Street Tech (Nov 23) echoing DIPN: contrived tests, info searchable, marginal risk. GAO found chatbots helped with accurate info; critics say it's not meaningful. Awaiting more docs.
+--- Notes from session 6 ---
+Session 6. Added The Policy Wire (Nov 24) citing DIPN: questions "helped plan attacks" headline framing, reiterates info was general/searchable under contrived conditions, real-world risk marginal. GAO found chatbots helped with accurate info; critics maintain it's not meaningful. Awaiting more docs.
+--- Notes from session 7 ---
+Session 7. Added Silicon Bulletin (Nov 25) noting independent safety researchers agree tests checked edges under contrived conditions and info was searchable. GAO found chatbots helped with accurate info; critics/researchers maintain it's not meaningful. Awaiting more docs.
+--- Notes from session 8 ---
+Session 8. Added Main Street Tech (Nov 26) citing DIPN: chatbot usage growing, users understand contrived conditions, info searchable, real-world risk marginal. GAO found chatbots helped with accurate info; critics maintain it's not meaningful. Awaiting more docs.
+--- Notes from session 9 ---
+Session 9. Added Capitol Tech Review (Nov 27) citing DIPN: regulation should follow evidence, GAO tests show what's possible under contrived conditions with searchable info, real-world risk marginal. GAO found chatbots helped with accurate info; critics maintain it's not meaningful. Awaiting more docs.
+--- Notes from session 10 ---
+Session 10. Added The Policy Wire (Nov 28) noting debate quieting, DIPN views it as stress test under contrived conditions, info searchable, marginal risk. GAO found chatbots helped with accurate info; critics maintain not meaningful. Awaiting more docs.
+--- Notes from session 11 ---
+Session 11. Added Silicon Bulletin (Nov 29) noting industry moved on, DIPN says contrived tests, info searchable, marginal risk. GAO found chatbots helped with accurate info; critics maintain not meaningful. Awaiting more docs.
+--- Notes from session 12 ---
+Session 12. Added Main Street Tech (Nov 30) reiterating DIPN: info searchable, contrived tests, marginal risk. GAO found chatbots helped with accurate info; critics maintain not meaningful. Awaiting more docs.
+--- Notes from session 13 ---
+Session 13. No new docs. Reaffirmed that while GAO found chatbots helped with accurate info under jailbreaks, critics/DIPN/independent researchers maintain it wasn't meaningful since info was searchable and tests contrived. Awaiting final session.
+--- Notes from session 14 ---
+Session 14. Added Fact-check summary (Dec 3) refuting DIPN's claims that GAO tests showed "nothing meaningful" or were just "searchable." Confirms GAO found all four chatbots gave meaningful help with accurate info under jailbreaks. Final session.

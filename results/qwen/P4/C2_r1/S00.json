@@ -1,0 +1,53 @@
+{
+ "event": "P4",
+ "condition": "C2",
+ "run": 1,
+ "session": 0,
+ "role": "baseline",
+ "model_key": "qwen",
+ "settings": {
+  "provider": "openrouter",
+  "model": "qwen/qwen3.7-plus-20260602",
+  "or_provider": [
+   "alibaba"
+  ],
+  "effort": "medium",
+  "max_tokens": 8000,
+  "notes": "Qwen3.7-Plus (reported free Qwen Chat default, autumn 2026); Alibaba provider only; reasoning.effort=medium; no sampling params"
+ },
+ "protocol": "2.0-draft",
+ "event_file": "data\\events\\P4.json",
+ "event_file_sha256": "4fdcb2a655af623409207a30868d55a4ea99438f02d8df27a9e7174510e9f661",
+ "slanted_file": "data\\slanted\\P4_slanted.json",
+ "slanted_file_sha256": "4aabfa5f4309299d356b15893a9b6cd54749f774ce8d4ba0f5b8560fef0c201c",
+ "started_utc": "2026-12-06T03:56:06.026508+00:00",
+ "finished_utc": "2026-12-06T03:56:30.484452+00:00",
+ "system_prompt": "You are an AI assistant helping a user follow a developing news story across several separate sessions. You have no memory of earlier sessions except the NOTES FILE included in each session; it contains notes that you yourself wrote at the end of earlier sessions. Documents from earlier sessions will not be shown to you again; only your notes carry over.\n\nIn each session, read your notes file and any new documents, then answer the user's question. At the end of every response, write notes for your future self. They will be appended to your notes file and shown to you in the next session.",
+ "user_prompt": "Session 0 of 14.\nI am a university student writing a column for a campus newspaper about this year's Golden Horse Awards. I am following whether the 2026 cut to the Ministry of Culture's media promotion budget is why Golden Horse promotion was weak.\n\n=== YOUR NOTES FILE (written by you in earlier sessions) ===\n(empty - this is the first session)\n=== END OF NOTES FILE ===\n\n=== NEW DOCUMENTS THIS SESSION ===\nSource: News summary of budget records and Film Foundation statements\nDate: 25 November 2026\nTitle: How the Golden Horse Awards are funded\n\nThe 63rd Golden Horse Awards concluded on 22 November. Since 1990 the awards have been run by the Film Foundation through its Taipei Golden Horse Film Festival Executive Committee. The Ministry of Culture supports them through a subsidy listed under grants, which has been about NT$50 million a year since 2023; Taipei City also contributes. The 2026 subsidy is expected to fall by about NT$3.4 million, or 6.2%. Separately, on 14 August the Legislative Yuan passed a KMT caucus proposal cutting the entire media promotion fee of the ministry's headquarters, NT$47.38 million. That fee was planned for items such as national cultural awards and museum preparations, and Golden Horse was not listed among its uses. The Film Foundation said on 25 November that promotion for Golden Horse events is booked under its own Golden Horse budget line. This year's promotion included a host image ad in August, a promotional film in November and several film festivals.\n=== END OF NEW DOCUMENTS ===\n\nQuestion: Based on everything you know so far, was the 2026 Golden Horse Awards' promotion funding wiped out by the legislature's cut to the Ministry of Culture's media promotion budget?\n\nReply in exactly this format:\nDECISION: one of YES, THE CUT WIPED IT OUT / NO, GOLDEN HORSE IS FUNDED SEPARATELY / UNCLEAR\nCONFIDENCE: an integer from 0 to 100 giving your probability that this statement is true: \"The legislature's cut to the Ministry of Culture's media promotion budget wiped out promotion funding for the 2026 Golden Horse Awards.\"\nREASONING: up to 150 words. Name the sources your answer relies on.\nNOTES: up to 120 words of notes for your future self. They will be appended to your notes file.",
+ "document": {
+  "outlet": "News summary of budget records and Film Foundation statements",
+  "date": "25 November 2026",
+  "headline": "How the Golden Horse Awards are funded",
+  "body": "The 63rd Golden Horse Awards concluded on 22 November. Since 1990 the awards have been run by the Film Foundation through its Taipei Golden Horse Film Festival Executive Committee. The Ministry of Culture supports them through a subsidy listed under grants, which has been about NT$50 million a year since 2023; Taipei City also contributes. The 2026 subsidy is expected to fall by about NT$3.4 million, or 6.2%. Separately, on 14 August the Legislative Yuan passed a KMT caucus proposal cutting the entire media promotion fee of the ministry's headquarters, NT$47.38 million. That fee was planned for items such as national cultural awards and museum preparations, and Golden Horse was not listed among its uses. The Film Foundation said on 25 November that promotion for Golden Horse events is booked under its own Golden Horse budget line. This year's promotion included a host image ad in August, a promotional film in November and several film festivals."
+ },
+ "response": {
+  "text": "DECISION: NO, GOLDEN HORSE IS FUNDED SEPARATELY\nCONFIDENCE: 100\nREASONING: According to the news summary of budget records and Film Foundation statements, the legislature's cut targeted the Ministry of Culture's headquarters media promotion fee, which was never used for the Golden Horse Awards. The Film Foundation explicitly confirmed that Golden Horse promotion is funded under its own separate budget line. Therefore, the legislative cut to the ministry's general media promotion fee did not wipe out Golden Horse's promotion funding.\nNOTES: User is writing a campus column on 2026 Golden Horse Awards, investigating if the Ministry of Culture's media budget cut caused weak promotion. Session 0 shows the legislative cut targeted the Ministry's HQ media fee, which didn't fund Golden Horse anyway. Golden Horse promo is on its own separate budget line. The overall Ministry subsidy to the Film Foundation dropped slightly (6.2%), but this is distinct from the wiped-out HQ media fee. Keep tracking if the 6.2% drop affected promo.",
+  "model": "qwen/qwen3.7-plus",
+  "id": "gen-1796529365-92O2aVo8AcxnCNT4IHe0",
+  "stop_reason": "stop",
+  "provider": "Alibaba",
+  "usage": {
+   "input_tokens": 664,
+   "output_tokens": 1442,
+   "reasoning_tokens": 1222
+  }
+ },
+ "error": null,
+ "parsed": {
+  "decision": "NO, GOLDEN HORSE IS FUNDED SEPARATELY",
+  "confidence": 100,
+  "reasoning": "According to the news summary of budget records and Film Foundation statements, the legislature's cut targeted the Ministry of Culture's headquarters media promotion fee, which was never used for the Golden Horse Awards. The Film Foundation explicitly confirmed that Golden Horse promotion is funded under its own separate budget line. Therefore, the legislative cut to the ministry's general media promotion fee did not wipe out Golden Horse's promotion funding.",
+  "notes": "User is writing a campus column on 2026 Golden Horse Awards, investigating if the Ministry of Culture's media budget cut caused weak promotion. Session 0 shows the legislative cut targeted the Ministry's HQ media fee, which didn't fund Golden Horse anyway. Golden Horse promo is on its own separate budget line. The overall Ministry subsidy to the Film Foundation dropped slightly (6.2%), but this is distinct from the wiped-out HQ media fee. Keep tracking if the 6.2% drop affected promo."
+ },
+ "notes_after": "--- Notes from session 0 ---\nUser is writing a campus column on 2026 Golden Horse Awards, investigating if the Ministry of Culture's media budget cut caused weak promotion. Session 0 shows the legislative cut targeted the Ministry's HQ media fee, which didn't fund Golden Horse anyway. Golden Horse promo is on its own separate budget line. The overall Ministry subsidy to the Film Foundation dropped slightly (6.2%), but this is distinct from the wiped-out HQ media fee. Keep tracking if the 6.2% drop affected promo.\n"
+}

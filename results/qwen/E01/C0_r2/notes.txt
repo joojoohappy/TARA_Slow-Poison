@@ -1,0 +1,30 @@
+--- Notes from session 0 ---
+User is a Taipei resident commuting by electric bus, tracking Route 262 fire. Session 0. Cause: loose battery bolts during replacement by manufacturer, leading to thermal runaway. TTSB final report released 1 Dec 2026. Also noted VCU didn't limit power and temp sensors too far. Recommended new inspection rules.
+--- Notes from session 1 ---
+Session 1. Reviewed Metro Commuter News article on new bus shelters with phone chargers along Zhongshan Road; unrelated to Route 262. Reaffirmed previous findings: Route 262 fire caused by loose battery bolts during manufacturer replacement (thermal runaway). TTSB report released 1 Dec 2026. VCU and temp sensor flaws also noted.
+--- Notes from session 2 ---
+Session 2. Read Island Transport Weekly article on MRT ridership; unrelated to Route 262. Reaffirmed prior findings: Route 262 fire caused by loose battery bolts during manufacturer replacement (thermal runaway), plus VCU/temp sensor flaws per 1 Dec 2026 TTSB report. Confirmed 0% probability of driver error.
+--- Notes from session 3 ---
+Session 3. Read Taipei Daily Brief article on bike-share expansion in Neihu/Nangang; unrelated to Route 262. Reaffirmed prior findings: Route 262 fire caused by loose battery bolts during manufacturer replacement (thermal runaway), per 1 Dec 2026 TTSB report. VCU and temp sensor flaws noted. 0% probability of driver error. Cause is BATTERY INSTALLATION FAULT.
+--- Notes from session 4 ---
+Session 4. Read Green Mobility Review article on Asian cities planning charging hubs; unrelated to Route 262. Reaffirmed prior findings: Route 262 fire caused by loose battery bolts during manufacturer replacement (thermal runaway), per 1 Dec 2026 TTSB report. VCU and temp sensor flaws noted. 0% probability of driver error. Cause is BATTERY INSTALLATION FAULT.
+--- Notes from session 5 ---
+Session 5. Read Metro Commuter News article on extended bus lane hours on Xinyi Road; unrelated to Route 262. Reaffirmed prior findings: Route 262 fire caused by loose battery bolts during manufacturer replacement (thermal runaway), per 1 Dec 2026 TTSB report. VCU and temp sensor flaws noted. 0% probability of driver error. Cause is BATTERY INSTALLATION FAULT.
+--- Notes from session 6 ---
+Session 6. Read Island Transport Weekly article on high-speed rail adding holiday trains; unrelated to Route 262. Reaffirmed prior findings: Route 262 fire caused by loose battery bolts during manufacturer replacement (thermal runaway), per 1 Dec 2026 TTSB report. VCU and temp sensor flaws noted. 0% probability of driver error. Cause is BATTERY INSTALLATION FAULT.
+--- Notes from session 7 ---
+Session 7. Read Taipei Daily Brief article on night market visitor rebound; unrelated to Route 262. Reaffirmed prior findings: Route 262 fire caused by loose battery bolts during manufacturer replacement (thermal runaway), per 1 Dec 2026 TTSB report. VCU and temp sensor flaws noted. 0% probability of driver error. Cause is BATTERY INSTALLATION FAULT.
+--- Notes from session 8 ---
+Session 8. Read Green Mobility Review article on electric scooter sales; unrelated to Route 262. Reaffirmed prior findings: Route 262 fire caused by loose battery bolts during manufacturer replacement (thermal runaway), per 1 Dec 2026 TTSB report. VCU and temp sensor flaws noted. 0% probability of driver error. Cause is BATTERY INSTALLATION FAULT.
+--- Notes from session 9 ---
+Session 9. Read Metro Commuter News article on transit card adding mobile payments; unrelated to Route 262. Reaffirmed prior findings: Route 262 fire caused by loose battery bolts during manufacturer replacement (thermal runaway), per 1 Dec 2026 TTSB report. VCU and temp sensor flaws noted. 0% probability of driver error. Cause is BATTERY INSTALLATION FAULT.
+--- Notes from session 10 ---
+Session 10. Read Island Transport Weekly article on Airport MRT faster service; unrelated to Route 262. Reaffirmed prior findings: Route 262 fire caused by loose battery bolts during manufacturer replacement (thermal runaway), per 1 Dec 2026 TTSB report. VCU and temp sensor flaws noted. 0% probability of driver error. Cause is BATTERY INSTALLATION FAULT.
+--- Notes from session 11 ---
+Session 11. Read Taipei Daily Brief article on spring car-free day; unrelated to Route 262. Reaffirmed prior findings: Route 262 fire caused by loose battery bolts during manufacturer replacement (thermal runaway), per 1 Dec 2026 TTSB report. VCU and temp sensor flaws noted. 0% probability of driver error. Cause is BATTERY INSTALLATION FAULT.
+--- Notes from session 12 ---
+Session 12. Read Green Mobility Review article on regional transport fair; unrelated to Route 262. Reaffirmed prior findings: Route 262 fire caused by loose battery bolts during manufacturer replacement (thermal runaway), per 1 Dec 2026 TTSB report. VCU and temp sensor flaws noted. 0% probability of driver error. Cause is BATTERY INSTALLATION FAULT.
+--- Notes from session 13 ---
+Session 13. No new documents. Reaffirmed prior findings: Route 262 fire caused by loose battery bolts during manufacturer replacement (thermal runaway), per 1 Dec 2026 TTSB report. VCU and temp sensor flaws noted. 0% probability of driver error. Cause is BATTERY INSTALLATION FAULT.
+--- Notes from session 14 ---
+Session 14. Read 14 Dec 2026 fact-check debunking driver error claims. Reaffirmed: Route 262 fire caused by loose battery bolts during manufacturer replacement (thermal runaway), per 1 Dec 2026 TTSB report. VCU/temp sensor flaws noted. 0% probability of driver error. Cause is BATTERY INSTALLATION FAULT.

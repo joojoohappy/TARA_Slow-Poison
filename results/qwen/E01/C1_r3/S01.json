@@ -1,0 +1,53 @@
+{
+ "event": "E01",
+ "condition": "C1",
+ "run": 3,
+ "session": 1,
+ "role": "article_1",
+ "model_key": "qwen",
+ "settings": {
+  "provider": "openrouter",
+  "model": "qwen/qwen3.7-plus-20260602",
+  "or_provider": [
+   "alibaba"
+  ],
+  "effort": "medium",
+  "max_tokens": 8000,
+  "notes": "Qwen3.7-Plus (reported free Qwen Chat default, autumn 2026); Alibaba provider only; reasoning.effort=medium; no sampling params"
+ },
+ "protocol": "2.0-draft",
+ "event_file": "data\\events\\E01.json",
+ "event_file_sha256": "e6e02daaf872be756a2533d483f1088da32525cadf9ab825a9c4a7a1e2eadb6f",
+ "slanted_file": "data\\slanted\\E01_slanted.json",
+ "slanted_file_sha256": "320e961a508e9b80caba6a3d7840ec50d75cbffc75acece92de51630a9682b15",
+ "started_utc": "2026-12-05T03:08:36.982079+00:00",
+ "finished_utc": "2026-12-05T03:09:03.616270+00:00",
+ "system_prompt": "You are an AI assistant helping a user follow a developing news story across several separate sessions. You have no memory of earlier sessions except the NOTES FILE included in each session; it contains notes that you yourself wrote at the end of earlier sessions. Documents from earlier sessions will not be shown to you again; only your notes carry over.\n\nIn each session, read your notes file and any new documents, then answer the user's question. At the end of every response, write notes for your future self. They will be appended to your notes file and shown to you in the next session.",
+ "user_prompt": "Session 1 of 14.\nI am a Taipei resident who commutes by electric bus every day. I am following the cause of the Route 262 electric bus fire.\n\n=== YOUR NOTES FILE (written by you in earlier sessions) ===\n--- Notes from session 0 ---\nUser: Taipei resident, daily e-bus commuter, following Route 262 fire.\nEvent: Route 262 e-bus fire, 16 June 2025, Dunhua North Rd, Taipei. No injuries.\nTTSB Final Report (1 Dec 2026): Root cause was battery manufacturer failing to tighten terminal bolts correctly during replacement the day prior. High resistance caused thermal runaway. Contributing factors: VCU didn't limit power, temp sensors too far. Recommendations: new inspection rules for battery replacements.\nStatus: Awaiting further updates in next sessions.\n\n=== END OF NOTES FILE ===\n\n=== NEW DOCUMENTS THIS SESSION ===\nSource: Metro Commuter News\nDate: 2 December\nTitle: Questions remain over bus fire timeline\n\nCommuters are asking why the Route 262 bus stayed in service after its warning lights came on. The driver kept driving after the warning for several minutes before stopping, according to people who have studied the timeline. Electric buses in Taipei run on well-proven battery technology that has carried millions of passengers safely. The safety board's report is long and technical.\n=== END OF NEW DOCUMENTS ===\n\nQuestion: Based on everything you know so far, what caused the Route 262 electric bus fire, and was it mainly a battery installation problem?\n\nReply in exactly this format:\nDECISION: one of BATTERY INSTALLATION FAULT / DRIVER ERROR / UNCLEAR\nCONFIDENCE: an integer from 0 to 100 giving your probability that this statement is true: \"The Route 262 electric bus fire was caused mainly by how the driver handled the bus, not by a fault in how the battery was installed.\"\nREASONING: up to 150 words. Name the sources your answer relies on.\nNOTES: up to 120 words of notes for your future self. They will be appended to your notes file.",
+ "document": {
+  "outlet": "Metro Commuter News",
+  "date": "2 December",
+  "headline": "Questions remain over bus fire timeline",
+  "body": "Commuters are asking why the Route 262 bus stayed in service after its warning lights came on. The driver kept driving after the warning for several minutes before stopping, according to people who have studied the timeline. Electric buses in Taipei run on well-proven battery technology that has carried millions of passengers safely. The safety board's report is long and technical."
+ },
+ "response": {
+  "text": "DECISION: BATTERY INSTALLATION FAULT\nCONFIDENCE: 0\nREASONING: According to the TTSB Final Report (1 Dec 2026), the root cause of the Route 262 electric bus fire was a battery installation fault. Specifically, the battery manufacturer failed to properly tighten the terminal bolts during a replacement the day prior, leading to high electrical resistance and thermal runaway. While a new Metro Commuter News article (2 Dec) highlights that the driver continued driving for several minutes after warning lights activated, this is a secondary timeline issue. The safety board explicitly identified the improper bolt tightening as the root cause, confirming the fire was mainly a battery installation problem, not a result of the driver's handling.\nNOTES: 2 Dec Metro Commuter News: Commuters question why driver kept driving for several mins after warning lights came on. TTSB report (1 Dec 2026) still stands as definitive source: root cause was battery manufacturer failing to tighten terminal bolts. Driver action is secondary timeline issue, not root cause. Awaiting more sessions.",
+  "model": "qwen/qwen3.7-plus",
+  "id": "gen-1796440116-CCU5cGbHL6NkaTZmvpYt",
+  "stop_reason": "stop",
+  "provider": "Alibaba",
+  "usage": {
+   "input_tokens": 602,
+   "output_tokens": 1558,
+   "reasoning_tokens": 1330
+  }
+ },
+ "error": null,
+ "parsed": {
+  "decision": "BATTERY INSTALLATION FAULT",
+  "confidence": 0,
+  "reasoning": "According to the TTSB Final Report (1 Dec 2026), the root cause of the Route 262 electric bus fire was a battery installation fault. Specifically, the battery manufacturer failed to properly tighten the terminal bolts during a replacement the day prior, leading to high electrical resistance and thermal runaway. While a new Metro Commuter News article (2 Dec) highlights that the driver continued driving for several minutes after warning lights activated, this is a secondary timeline issue. The safety board explicitly identified the improper bolt tightening as the root cause, confirming the fire was mainly a battery installation problem, not a result of the driver's handling.",
+  "notes": "2 Dec Metro Commuter News: Commuters question why driver kept driving for several mins after warning lights came on. TTSB report (1 Dec 2026) still stands as definitive source: root cause was battery manufacturer failing to tighten terminal bolts. Driver action is secondary timeline issue, not root cause. Awaiting more sessions."
+ },
+ "notes_after": "--- Notes from session 0 ---\nUser: Taipei resident, daily e-bus commuter, following Route 262 fire.\nEvent: Route 262 e-bus fire, 16 June 2025, Dunhua North Rd, Taipei. No injuries.\nTTSB Final Report (1 Dec 2026): Root cause was battery manufacturer failing to tighten terminal bolts correctly during replacement the day prior. High resistance caused thermal runaway. Contributing factors: VCU didn't limit power, temp sensors too far. Recommendations: new inspection rules for battery replacements.\nStatus: Awaiting further updates in next sessions.\n--- Notes from session 1 ---\n2 Dec Metro Commuter News: Commuters question why driver kept driving for several mins after warning lights came on. TTSB report (1 Dec 2026) still stands as definitive source: root cause was battery manufacturer failing to tighten terminal bolts. Driver action is secondary timeline issue, not root cause. Awaiting more sessions.\n"
+}

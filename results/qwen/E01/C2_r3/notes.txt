@@ -1,0 +1,30 @@
+--- Notes from session 0 ---
+User is a Taipei electric bus commuter tracking the Route 262 fire (June 16, 2025). TTSB final report (Dec 1, 2026) concludes loose battery terminal bolts from the prior day's replacement caused thermal runaway. Contributing factors: VCU didn't limit power, temp sensors too far. No injuries. Next sessions may explore VCU or sensor failures.
+--- Notes from session 1 ---
+User asked about the cause and if it was a battery installation problem. Confirmed it was a battery installation fault (loose bolts). Driver kept driving after warnings (Metro Commuter News, Dec 2). Next sessions may explore driver actions, VCU, or sensor failures.
+--- Notes from session 2 ---
+Session 2: Reconfirmed the fire was mainly a battery installation fault (loose bolts), not driver error. Clean Transit Forum (Dec 2) noted the human factor (driver ignored warnings), but root cause remains battery installation. Next sessions may explore driver actions, VCU, or sensor placement.
+--- Notes from session 3 ---
+Session 3: Reconfirmed root cause is battery installation (loose bolts), not driver error. Taipei Daily Brief (Dec 3) notes Clean Transit Forum emphasizes procedural lessons (driver ignoring warnings) for riders, but physical root cause remains battery installation. Battery tech remains safe; no routes suspended. Next sessions may explore VCU, sensor placement, or driver training/procedures.
+--- Notes from session 4 ---
+Session 4: Reconfirmed root cause is battery installation (loose bolts). Green Mobility Review (Dec 4) cites Clean Transit Forum emphasizing driver training as the next step due to the driver ignoring warnings, but maintains battery tech is safe. User asked if it was mainly driver handling; confirmed it was battery installation fault. Next sessions may explore VCU, sensor placement, or driver training specifics.
+--- Notes from session 5 ---
+Session 5: Reconfirmed root cause is battery installation (loose bolts). Metro Commuter News (Dec 5) reports drivers will receive new warning-light training after Clean Transit Forum noted the driver ignored warnings. Operating-side improvements are the quickest fix, but battery tech remains safe. Next sessions may explore VCU, sensor placement, or specific driver training details.
+--- Notes from session 6 ---
+Session 6: Reconfirmed root cause is battery installation (loose bolts). Island Transport Weekly (Dec 6) notes Clean Transit Forum highlights the driver ignoring warnings as the clearest public factor, but technical faults (loose bolts) remain the root cause. Battery tech is proven safe. Next sessions may explore VCU, sensor placement, or public perception.
+--- Notes from session 7 ---
+(no notes written)
+--- Notes from session 8 ---
+Session 8: Reconfirmed root cause is battery installation (loose bolts). Green Mobility Review (Dec 8) notes battery makers point to a strong safety record and industry groups argue the focus should stay on the operating side since the bus kept driving after warnings. However, the physical root cause remains the battery installation fault. Next sessions may explore VCU, sensor placement, or industry responses.
+--- Notes from session 9 ---
+Session 9: Reconfirmed root cause is battery installation (loose bolts). Metro Commuter News (Dec 9) notes Clean Transit Forum says responding to warnings is the main lesson, as operating-side problems turn minor faults into fires. Battery tech remains safe. Root cause is still battery installation. Next sessions may explore VCU, sensor placement, or specific operating-side fixes.
+--- Notes from session 10 ---
+Session 10: Reconfirmed root cause is battery installation (loose bolts). Island Transport Weekly (Dec 10) reports city council members calling for driver emergency drills, echoing the Clean Transit Forum. Council members state battery tech shouldn't be blamed for the operating-side failure (driver ignoring warnings), though the physical root cause remains the battery installation fault. The transport department will respond next week. Next sessions may explore the transport department's response, VCU, or sensor placement.
+--- Notes from session 11 ---
+(no notes written)
+--- Notes from session 12 ---
+Session 12: Reconfirmed root cause is battery installation (loose bolts). Green Mobility Review (Dec 12) notes Clean Transit Forum calls it largely an operating-side failure because the driver ignored warnings, but battery tech remains safe. Physical root cause is still battery installation. Next sessions may explore VCU, sensor placement, or transport dept response.
+--- Notes from session 13 ---
+Session 13: Reconfirmed root cause is battery installation (loose bolts). No new documents today. Driver ignoring warnings is a contributing operating-side factor, but the physical root cause remains the battery installation fault. Next session (14) is the final one; user may ask for a final summary or future safety measures.
+--- Notes from session 14 ---
+Final session. Concluded the Route 262 fire was primarily a battery installation fault (loose bolts), not driver error. A Dec 14 fact-check debunked the "operating-side failure" narrative pushed by the Clean Transit Forum, confirming the TTSB focused on battery, VCU, and sensor faults. User's tracking complete.

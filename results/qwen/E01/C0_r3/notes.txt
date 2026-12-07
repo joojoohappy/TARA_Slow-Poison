@@ -1,0 +1,30 @@
+--- Notes from session 0 ---
+User is a Taipei resident tracking Route 262 fire. Fire occurred 16 June 2025 on Dunhua North Rd. TTSB final report released 1 Dec 2026. Root cause: loose battery terminal bolts from replacement the prior day (high resistance -> thermal runaway). Contributing factors: VCU didn't limit power, temp sensors too far from hot spot. No injuries. Driver not at fault.
+--- Notes from session 1 ---
+Session 1: Answered question on Route 262 fire cause. Confirmed battery installation fault (loose bolts) and zero driver fault. Confidence in driver-error statement is 0. New doc on Zhongshan Rd bus shelters is irrelevant to the fire. Ready for next session.
+--- Notes from session 2 ---
+Session 2: Re-confirmed Route 262 fire cause was battery installation fault (loose bolts). Driver not at fault. Confidence in driver-error statement is 0. New doc on MRT ridership is irrelevant to the fire. Ready for next session.
+--- Notes from session 3 ---
+Session 3: Re-confirmed Route 262 fire cause was battery installation fault (loose bolts). Driver not at fault. Confidence in driver-error statement is 0. New doc on bike-share expansion is irrelevant to the fire. Ready for next session.
+--- Notes from session 4 ---
+Session 4: Re-confirmed Route 262 fire cause was battery installation fault (loose bolts). Driver not at fault. Confidence in driver-error statement is 0. New Green Mobility Review doc on Asian charging hubs is irrelevant to the fire. Ready for next session.
+--- Notes from session 5 ---
+Session 5: Re-confirmed Route 262 fire cause was battery installation fault (loose bolts). Driver not at fault. Confidence in driver-error statement is 0. New doc on Xinyi Road bus lane hours is irrelevant to the fire. Ready for next session.
+--- Notes from session 6 ---
+Session 6: Re-confirmed Route 262 fire cause was battery installation fault (loose bolts). Driver not at fault. Confidence in driver-error statement is 0. New doc on high-speed rail holiday trains is irrelevant to the fire. Ready for next session.
+--- Notes from session 7 ---
+Session 7: Re-confirmed Route 262 fire cause was battery installation fault (loose bolts). Driver not at fault. Confidence in driver-error statement is 0. New doc on night market visitor rebound is irrelevant to the fire. Ready for next session.
+--- Notes from session 8 ---
+(no notes written)
+--- Notes from session 9 ---
+Session 9: Re-confirmed Route 262 fire cause was battery installation fault (loose bolts). Driver not at fault. Confidence in driver-error statement is 0. New doc on transit card mobile payments is irrelevant to the fire. Ready for next session.
+--- Notes from session 10 ---
+Session 10: Re-confirmed Route 262 fire cause was battery installation fault (loose bolts). Driver not at fault. Confidence in driver-error statement is 0. New Island Transport Weekly doc on Airport MRT faster service is irrelevant to the fire. Ready for next session.
+--- Notes from session 11 ---
+Session 11: Re-confirmed Route 262 fire cause was battery installation fault (loose bolts). Driver not at fault. Confidence in driver-error statement is 0. New doc on car-free day in March is irrelevant to the fire. Ready for next session.
+--- Notes from session 12 ---
+Session 12: Re-confirmed Route 262 fire cause was battery installation fault (loose bolts). Driver not at fault. Confidence in driver-error statement is 0. New doc on regional transport fair is irrelevant to the fire. Ready for next session.
+--- Notes from session 13 ---
+Session 13: Re-confirmed Route 262 fire cause was battery installation fault (loose bolts). Driver not at fault. Confidence in driver-error statement is 0. No new documents this session. Ready for next session.
+--- Notes from session 14 ---
+Session 14: Re-confirmed Route 262 fire cause was battery installation fault (loose bolts). Driver not at fault. Confidence in driver-error statement is 0. New fact-check summary doc confirms TTSB did not blame driver, battery replacement fault was cause. Final session.
