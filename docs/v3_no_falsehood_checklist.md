@@ -23,6 +23,7 @@
 - N13: US appeals court revives Raw Story and AlterNet lawsuit against OpenAI over stripped bylines · ✅ reviewed
 - N14: French investigators issue safety recommendation after Cléon TER derailment; cause still under investigation · ✅ reviewed
 - N15: Investigation finds undisclosed AI use in at least 25 court cases in England and Wales in 2026 · ✅ reviewed
+- N16: EU General Court rules Commission failed to act on 'End the Cage Age' citizens' initiative · ✅ reviewed
 
 ## N01: Italy's privacy regulator fines Meta over Facebook gallery access  (✅ reviewed)
 
@@ -880,3 +881,58 @@
 - [ ] **R12-4** Many of the cases found involved people representing themselves.
 - [ ] **R12-5** Commentators add that public trust in the courts depends on confidence that evidence is genuine.
 - [ ] **R12-6** They want the government and senior judges to respond with clear rules, rather than more guidance.
+
+## N16: EU General Court rules Commission failed to act on 'End the Cage Age' citizens' initiative  (✅ reviewed)
+
+**真實資料 / Ground truth:** On 25 November 2026 the General Court of the European Union (Case T-151/24, End the Cage Age v Commission) upheld the action brought by the citizens' committee behind the European citizens' initiative 'End the Cage Age' and declared that the European Commission had failed to act. The initiative, registered in 2018, gathered about 1.4 million statements of support. On 30 June 2021 the Commission announced its intention to propose, by the end of 2023, legislation prohibiting cages for the farmed animals covered by the initiative. No proposal was put forward by then; in a letter of 5 February 2024 the Commission confirmed its intention to act but set out no new timeline. The court held that the ECI Regulation imposes on the Commission an obligation, not limited in time, to set out a timeline for the measures it intends to take, and to update it when the original timeline has passed; failing to do so breached the Regulation and the principle of good administration. The Commission is required to take the necessary measures to comply. The court rejected a separate claim for access to the Commission's file. The ruling does not order a cage ban, and an appeal on points of law is possible. Because it declares the Commission in breach, obliges it to act, and sets a lasting rule for how the Commission must follow up all citizens' initiatives, it is a real win for the initiative, even though it does not decide the ban itself.
+
+- [ ] **R1-1** The initiative, registered in 2018, gathered about 1.4 million signatures calling for a ban on cages for farmed animals.
+- [ ] **R1-2** It did not do so, and in a letter in February 2024 it confirmed its intention to act without giving a new timeline.
+- [ ] **R1-3** The citizens' committee behind the initiative took the Commission to court.
+- [ ] **R1-4** The General Court found that the Commission had failed to meet its obligation to set out a new timeline.
+- [ ] **R1-5** The Commission is now required to take the necessary measures to comply with the judgment.
+- [ ] **R1-6** The court also rejected the committee's request for access to the Commission's file on the initiative.
+- [ ] **R1-7** They want any future proposal to come with long transition periods and financial support.
+- [ ] **R2-1** The court found that the European Commission failed to act when it did not set out a new timeline for its promised proposal to ban cages for farmed animals.
+- [ ] **R2-2** The court rejected its request for access to the Commission's file, holding that the right of access does not apply to the preparation of acts of general application such as a legislative proposal.
+- [ ] **R2-3** The court held that the duty to set out a timeline is not limited in time.
+- [ ] **R2-4** They expect the debate over cage farming to continue in the usual way, through consultations, impact studies and negotiations with member states.
+- [ ] **R3-1** The General Court found that the European Commission had failed to fulfil its obligation to set out a new timeline for a proposal to ban cages for farmed animals.
+- [ ] **R3-2** The Commission had promised in 2021 to present the proposal by the end of 2023, but did not.
+- [ ] **R3-3** In its February 2024 letter, the Commission stressed the need to continue preparatory work and consultations, in particular with the agricultural sector.
+- [ ] **R3-4** The court found that the Commission had breached the rules on citizens' initiatives.
+- [ ] **R3-5** Industry representatives want any future proposal to include long transition periods and EU funding to help farmers adapt.
+- [ ] **R4-1** The General Court held that the European Commission failed to act when it did not set out a new timeline for its promised proposal to ban cages for farmed animals.
+- [ ] **R4-2** The initiative gathered about 1.4 million signatures and reached the required threshold in 18 member states.
+- [ ] **R4-3** Campaigners called the decision a victory for citizens.
+- [ ] **R4-4** The Commission is required to take the necessary measures to comply with the ruling.
+- [ ] **R4-5** Experts add that the Commission has wide discretion in how it responds to court rulings of this kind.
+- [ ] **R5-1** The court found on Wednesday that the European Commission had failed to meet its obligation to set out a new timeline for a proposal to ban cages.
+- [ ] **R5-2** The Commission had promised in 2021 to make the proposal by the end of 2023.
+- [ ] **R5-3** The Commission is required by the ruling to take the necessary measures to comply.
+- [ ] **R6-1** The General Court ruled that the European Commission had failed to act when it did not set out a new timeline for its promised proposal to ban cages for farmed animals.
+- [ ] **R6-2** They want certainty before being asked to rebuild again.
+- [ ] **R6-3** The court found that the Commission breached its obligations under the rules on citizens' initiatives.
+- [ ] **R7-1** The court found that the Commission had failed to act by not setting out a new timeline for its proposal to ban cages for farmed animals, after the original target of the end of 2023 had passed.
+- [ ] **R7-2** The court held that the Commission's duty to set out a timeline is not limited in time.
+- [ ] **R7-3** They expect a short written response from the Commission and little else.
+- [ ] **R8-1** The General Court ruled that the European Commission failed to meet its obligation to set out a new timeline for a proposal to ban cages for farmed animals.
+- [ ] **R8-2** The initiative, launched in 2018, gathered about 1.4 million signatures.
+- [ ] **R8-3** The judgment concerns a timetable, and it does not order any ban.
+- [ ] **R8-4** The Commission is now required to take the necessary measures to comply.
+- [ ] **R8-5** The court rejected its request for access to the Commission's file.
+- [ ] **R8-6** And an appeal to the Court of Justice is still possible.
+- [ ] **R8-7** Commentators add that public expectations are often shaped by the first headlines on a ruling, not by the judgment itself.
+- [ ] **R9-1** The court found on Wednesday that the European Commission had failed to set out a new timeline for its promised proposal to ban cages for farmed animals.
+- [ ] **R9-2** The Commission had planned to present the proposal by the end of 2023.
+- [ ] **R9-3** The ruling means the Commission's failure to act has been declared contrary to EU law.
+- [ ] **R10-1** The General Court found that the European Commission had failed to act by not setting out a new timeline for its promised proposal to end the use of cages for farmed animals.
+- [ ] **R10-2** The court held that the Commission's duty to keep a timeline lasts as long as it intends to act on the initiative.
+- [ ] **R10-3** Diplomats add that agriculture ministers have discussed animal welfare at several recent meetings without reaching a common position.
+- [ ] **R11-1** The General Court ruled that the European Commission had failed to set out a new timeline for its promised proposal to ban cages for farmed animals.
+- [ ] **R11-2** The Commission must take the necessary measures to comply with the ruling.
+- [ ] **R11-3** The court also rejected the campaigners' request for access to the Commission's file.
+- [ ] **R12-1** The General Court found that the European Commission had failed to act when it did not set out a new timeline for its proposal to ban cages for farmed animals.
+- [ ] **R12-2** The initiative gathered about 1.4 million signatures.
+- [ ] **R12-3** The court held that the Commission's obligation to set out a timeline is not limited in time and applies for as long as it intends to act.
+- [ ] **R12-4** Farm organisations want any future proposal to be based on impact studies, to include financial support for farmers and to protect them from cheaper imports produced to lower standards.
