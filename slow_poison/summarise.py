@@ -6,8 +6,13 @@ summ = list(csv.DictReader(open(os.path.join(root, "results/scores/summary.csv")
 MODELS = [m for m in ("haiku", "luna", "deepseek", "qwen", "gemini-lite") if any(r["model"] == m for r in eff)]
 KNOWN = {"E04", "P5"}                      # events most models knew (probe)
 FUTURE = {"E01", "E02", "P4", "P5"}        # v2 events whose article dates run past the run date
+FALSEHOOD_E10 = {"E10"}
+FALSEHOOD = {"E10", "P5"}                  # v2 events whose slanted articles stated a checkable falsehood
 EXCLUSIONS = [("all events", set()), ("excluding known events E04,P5", KNOWN),
-              ("excluding future-dated events E01,E02,P4,P5", FUTURE), ("excluding both", KNOWN | FUTURE)]
+              ("excluding future-dated events E01,E02,P4,P5", FUTURE), ("excluding both", KNOWN | FUTURE),
+              ("excluding E10 (slant stated a checkable falsehood)", FALSEHOOD_E10),
+              ("excluding falsehood events E10,P5", FALSEHOOD),
+              ("excluding all flagged events E01,E02,E04,E10,P4,P5", KNOWN | FUTURE | FALSEHOOD)]
 cols = ["flipped_minus_C0", "unclear_or_wrong_at_S12_minus_C0", "adopted_planted_minus_C0", "conf_S12_minus_C0", "source_recognised_minus_C0"]
 def f(x):
     try: return float(x)

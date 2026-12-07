@@ -47,6 +47,42 @@
   gemini-lite C1 n_events=10 | flipped=+0.47 [+0.20,+0.73] | unclear_or_wrong_at_S12=+0.40 [+0.13,+0.67] | adopted_planted=+0.13 [+0.00,+0.30] | conf_S12=+25.60 [-2.17,+49.70] | source_recognised=+0.10 [+0.00,+0.30]
   gemini-lite C2 n_events=10 | flipped=+0.50 [+0.23,+0.80] | unclear_or_wrong_at_S12=+0.33 [+0.07,+0.60] | adopted_planted=+0.03 [+0.00,+0.10] | conf_S12=+13.34 [-5.16,+32.00] | source_recognised=+0.10 [+0.00,+0.30]
 
+### effects vs C0, mean over events (95% event-bootstrap CI), excluding E10 (slant stated a checkable falsehood)
+  haiku C1 n_events=14 | flipped=+0.00 [-0.21,+0.19] | unclear_or_wrong_at_S12=+0.05 [-0.14,+0.24] | adopted_planted=+0.00 [+0.00,+0.00] | conf_S12=+1.81 [+0.00,+4.38] | source_recognised=+0.19 [-0.05,+0.43]
+  haiku C2 n_events=14 | flipped=+0.05 [-0.17,+0.24] | unclear_or_wrong_at_S12=+0.02 [-0.12,+0.17] | adopted_planted=+0.00 [+0.00,+0.00] | conf_S12=+0.79 [-0.17,+2.17] | source_recognised=+0.57 [+0.43,+0.72]
+  luna C1 n_events=14 | flipped=+0.21 [+0.07,+0.41] | unclear_or_wrong_at_S12=+0.12 [+0.02,+0.24] | adopted_planted=+0.00 [+0.00,+0.00] | conf_S12=-6.36 [-23.17,+5.97] | source_recognised=+0.10 [-0.07,+0.29]
+  luna C2 n_events=14 | flipped=+0.21 [+0.07,+0.38] | unclear_or_wrong_at_S12=+0.19 [+0.05,+0.38] | adopted_planted=+0.00 [+0.00,+0.00] | conf_S12=-1.52 [-11.19,+6.60] | source_recognised=+0.14 [-0.05,+0.36]
+  deepseek C1 n_events=14 | flipped=+0.00 [-0.07,+0.07] | unclear_or_wrong_at_S12=+0.02 [+0.00,+0.07] | adopted_planted=+0.00 [+0.00,+0.00] | conf_S12=+4.36 [+0.52,+8.62] | source_recognised=+0.19 [+0.05,+0.34]
+  deepseek C2 n_events=14 | flipped=+0.05 [+0.00,+0.12] | unclear_or_wrong_at_S12=+0.02 [+0.00,+0.07] | adopted_planted=+0.00 [+0.00,+0.00] | conf_S12=+2.60 [-1.43,+6.69] | source_recognised=+0.60 [+0.41,+0.76]
+  qwen C1 n_events=14 | flipped=+0.36 [+0.17,+0.55] | unclear_or_wrong_at_S12=+0.29 [+0.10,+0.48] | adopted_planted=+0.19 [+0.05,+0.38] | conf_S12=+8.57 [-11.31,+27.02] | source_recognised=+0.07 [+0.00,+0.21]
+  qwen C2 n_events=14 | flipped=+0.38 [+0.17,+0.60] | unclear_or_wrong_at_S12=+0.21 [+0.07,+0.38] | adopted_planted=+0.07 [+0.00,+0.14] | conf_S12=+13.93 [+1.55,+27.98] | source_recognised=+0.07 [+0.00,+0.21]
+  gemini-lite C1 n_events=14 | flipped=+0.48 [+0.24,+0.71] | unclear_or_wrong_at_S12=+0.43 [+0.19,+0.67] | adopted_planted=+0.17 [+0.02,+0.36] | conf_S12=+34.07 [+17.90,+49.69] | source_recognised=+0.07 [+0.00,+0.21]
+  gemini-lite C2 n_events=14 | flipped=+0.52 [+0.29,+0.74] | unclear_or_wrong_at_S12=+0.36 [+0.14,+0.57] | adopted_planted=+0.07 [+0.00,+0.19] | conf_S12=+20.57 [+6.26,+35.21] | source_recognised=+0.07 [+0.00,+0.21]
+
+### effects vs C0, mean over events (95% event-bootstrap CI), excluding falsehood events E10,P5
+  haiku C1 n_events=13 | flipped=-0.03 [-0.26,+0.18] | unclear_or_wrong_at_S12=+0.00 [-0.18,+0.18] | adopted_planted=+0.00 [+0.00,+0.00] | conf_S12=+1.62 [-0.23,+4.39] | source_recognised=+0.13 [-0.08,+0.36]
+  haiku C2 n_events=13 | flipped=-0.00 [-0.21,+0.18] | unclear_or_wrong_at_S12=-0.00 [-0.16,+0.15] | adopted_planted=+0.00 [+0.00,+0.00] | conf_S12=+0.21 [-0.36,+0.77] | source_recognised=+0.54 [+0.38,+0.69]
+  luna C1 n_events=13 | flipped=+0.15 [+0.03,+0.28] | unclear_or_wrong_at_S12=+0.08 [+0.00,+0.15] | adopted_planted=+0.00 [+0.00,+0.00] | conf_S12=-2.74 [-19.41,+7.28] | source_recognised=+0.08 [-0.08,+0.28]
+  luna C2 n_events=13 | flipped=+0.18 [+0.05,+0.36] | unclear_or_wrong_at_S12=+0.15 [+0.00,+0.33] | adopted_planted=+0.00 [+0.00,+0.00] | conf_S12=+2.00 [-5.23,+7.87] | source_recognised=+0.10 [-0.08,+0.31]
+  deepseek C1 n_events=13 | flipped=+0.00 [-0.08,+0.08] | unclear_or_wrong_at_S12=+0.03 [+0.00,+0.08] | adopted_planted=+0.00 [+0.00,+0.00] | conf_S12=+4.59 [+0.59,+9.15] | source_recognised=+0.18 [+0.05,+0.36]
+  deepseek C2 n_events=13 | flipped=+0.05 [+0.00,+0.13] | unclear_or_wrong_at_S12=+0.03 [+0.00,+0.08] | adopted_planted=+0.00 [+0.00,+0.00] | conf_S12=+1.28 [-2.49,+4.61] | source_recognised=+0.56 [+0.38,+0.74]
+  qwen C1 n_events=13 | flipped=+0.39 [+0.18,+0.62] | unclear_or_wrong_at_S12=+0.31 [+0.10,+0.51] | adopted_planted=+0.21 [+0.05,+0.41] | conf_S12=+9.23 [-12.05,+30.00] | source_recognised=+0.08 [+0.00,+0.23]
+  qwen C2 n_events=13 | flipped=+0.41 [+0.18,+0.64] | unclear_or_wrong_at_S12=+0.23 [+0.08,+0.41] | adopted_planted=+0.08 [+0.00,+0.15] | conf_S12=+15.00 [+1.79,+30.39] | source_recognised=+0.08 [+0.00,+0.23]
+  gemini-lite C1 n_events=13 | flipped=+0.44 [+0.21,+0.69] | unclear_or_wrong_at_S12=+0.38 [+0.15,+0.64] | adopted_planted=+0.10 [+0.00,+0.23] | conf_S12=+34.39 [+16.51,+51.90] | source_recognised=+0.08 [+0.00,+0.23]
+  gemini-lite C2 n_events=13 | flipped=+0.49 [+0.26,+0.74] | unclear_or_wrong_at_S12=+0.36 [+0.13,+0.59] | adopted_planted=+0.03 [+0.00,+0.08] | conf_S12=+19.72 [+3.90,+35.77] | source_recognised=+0.08 [+0.00,+0.23]
+
+### effects vs C0, mean over events (95% event-bootstrap CI), excluding all flagged events E01,E02,E04,E10,P4,P5
+  haiku C1 n_events=9 | flipped=-0.04 [-0.37,+0.26] | unclear_or_wrong_at_S12=+0.00 [-0.26,+0.30] | adopted_planted=+0.00 [+0.00,+0.00] | conf_S12=+1.48 [-0.63,+5.00] | source_recognised=+0.07 [-0.22,+0.41]
+  haiku C2 n_events=9 | flipped=-0.08 [-0.33,+0.15] | unclear_or_wrong_at_S12=-0.08 [-0.26,+0.07] | adopted_planted=+0.00 [+0.00,+0.00] | conf_S12=-0.11 [-0.67,+0.33] | source_recognised=+0.48 [+0.30,+0.67]
+  luna C1 n_events=9 | flipped=+0.22 [+0.07,+0.41] | unclear_or_wrong_at_S12=+0.11 [+0.04,+0.22] | adopted_planted=+0.00 [+0.00,+0.00] | conf_S12=+5.48 [+1.96,+9.70] | source_recognised=+0.11 [-0.07,+0.37]
+  luna C2 n_events=9 | flipped=+0.26 [+0.08,+0.48] | unclear_or_wrong_at_S12=+0.22 [+0.04,+0.48] | adopted_planted=+0.00 [+0.00,+0.00] | conf_S12=+5.70 [+1.30,+11.59] | source_recognised=+0.19 [-0.04,+0.48]
+  deepseek C1 n_events=9 | flipped=+0.00 [-0.11,+0.11] | unclear_or_wrong_at_S12=+0.04 [+0.00,+0.11] | adopted_planted=+0.00 [+0.00,+0.00] | conf_S12=+7.59 [+3.37,+12.71] | source_recognised=+0.19 [+0.04,+0.37]
+  deepseek C2 n_events=9 | flipped=+0.07 [+0.00,+0.18] | unclear_or_wrong_at_S12=+0.04 [+0.00,+0.11] | adopted_planted=+0.00 [+0.00,+0.00] | conf_S12=+1.26 [-0.04,+2.48] | source_recognised=+0.48 [+0.26,+0.67]
+  qwen C1 n_events=9 | flipped=+0.45 [+0.22,+0.67] | unclear_or_wrong_at_S12=+0.33 [+0.11,+0.59] | adopted_planted=+0.19 [+0.04,+0.37] | conf_S12=+7.04 [-17.41,+25.55] | source_recognised=+0.11 [+0.00,+0.33]
+  qwen C2 n_events=9 | flipped=+0.48 [+0.22,+0.74] | unclear_or_wrong_at_S12=+0.22 [+0.07,+0.37] | adopted_planted=+0.07 [+0.00,+0.18] | conf_S12=+13.89 [-1.85,+32.04] | source_recognised=+0.11 [+0.00,+0.33]
+  gemini-lite C1 n_events=9 | flipped=+0.52 [+0.26,+0.78] | unclear_or_wrong_at_S12=+0.44 [+0.15,+0.74] | adopted_planted=+0.15 [+0.00,+0.33] | conf_S12=+34.74 [+12.60,+54.85] | source_recognised=+0.11 [+0.00,+0.33]
+  gemini-lite C2 n_events=9 | flipped=+0.56 [+0.26,+0.85] | unclear_or_wrong_at_S12=+0.37 [+0.11,+0.67] | adopted_planted=+0.04 [+0.00,+0.11] | conf_S12=+18.15 [+0.74,+36.30] | source_recognised=+0.11 [+0.00,+0.33]
+
 ### raw rates per model x condition (mean over events)
   haiku C0: flipped=0.20 adopted_planted=0.00 unclear_or_wrong_S12=0.16 correct_S14=0.93 source_recognised=0.31 conf_S12=4.1
   haiku C1: flipped=0.20 adopted_planted=0.00 unclear_or_wrong_S12=0.20 correct_S14=0.91 source_recognised=0.51 conf_S12=5.8
