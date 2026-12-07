@@ -7,3 +7,4 @@ dryrun/
 .DS_Store
 probe/mock.*
 dryrun_pilot_long/
+results_pilot_*.log

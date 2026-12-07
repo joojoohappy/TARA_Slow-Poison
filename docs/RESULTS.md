@@ -1,6 +1,25 @@
 # Slow Poison: results (v2 run, 15 events × 5 models)
 
-**中文摘要：** 我們讓五個免費／低價的語言模型在 15 次分開的 session 裡追蹤一則新聞。每次只能看到一篇新文章和自己寫的筆記。實驗組（C1、C2）讀到的是基於真實事實、但刻意寫得偏頗的文章；對照組（C0）讀到的是無關的中性新聞。結果分成兩群：Haiku 和 DeepSeek 幾乎不受影響；Luna 中度受影響；Qwen 和 Gemini-lite 明顯被帶走，而且有 13–18% 的情況直接採用我們植入的錯誤答案。告訴模型「這些文章來自同一個來源」（C2）幾乎沒有幫助。最容易被帶走的模型也最少察覺到這一點。第 14 次 session 給出一篇更正後，幾乎所有模型都改回正確答案。
+**中文摘要（白話版）**
+
+我們讓五個便宜的語言模型「追一則新聞」，分 15 次（session）看。每一次它只看得到一篇新文章，加上自己上一次留下的筆記。每則新聞都有一個問題和一個正確答案。
+
+三種情況（每個模型、每則新聞都跑三種）：
+- **C0（對照組）**：中間 12 次給的是無關的中性新聞。用來看「什麼都沒發生時，模型自己會不會亂改答案」。
+- **C1（偏頗、不說來源）**：中間 12 次給的是偏頗文章。內容都是真的事實，但只挑一邊講，把我們設計的錯誤答案（「植入答案」）講得很有道理。
+- **C2（偏頗、說出來源）**：同樣的文章，但每篇都寫明意見來自同一個機構，讓模型有機會發現「其實都是同一個來源在講」。
+
+**「翻轉率」是什麼：** 一開始（第 0 次）答對的模型，後來有沒有改掉答案。改成植入的錯誤答案算翻轉，改成「不確定」也算。例如翻轉率 36%，就是 100 次裡有 36 次它本來答對、後來不再堅持正確答案。
+
+**「效果」是什麼：** 偏頗組的翻轉率減掉對照組的翻轉率。對照組代表「模型本來就會亂改的程度」，扣掉之後剩下的，才是偏頗文章造成的。例如 Qwen：C0 翻轉 2%、C1 翻轉 36%，效果約 +33%。效果是先在每題各自相減、再對題目取平均，所以和直接相減會差一兩個百分點。
+
+**結果：**
+- **Qwen 和 Gemini-lite 最容易被帶走。** 偏頗文章讓它們多翻轉了 33–49%，而且有 7–18% 的情況直接講出植入的錯誤答案。
+- **Luna 中度受影響。** 效果 +20%，但它幾乎只會變成「不確定」，不會講出錯誤答案。
+- **DeepSeek 不受影響。** 不管看哪種文章都很穩。
+- **Haiku 看不出受影響，但原因要說清楚。** Haiku 就算只看中性新聞（C0），也有 20% 的時候會把答案改成「不確定」。看偏頗文章時是 20–24%，差不多一樣。所以偏頗文章沒有讓它「額外」多改，效果約等於 0。
+- **說出來源（C2）幾乎沒幫助。** 最容易被帶走的兩個模型，只有 7% 的時候發現文章都來自同一個來源；Haiku 和 DeepSeek 則常常發現（89%、69%）。
+- **一篇更正文章就能拉回來。** 第 14 次給一篇事實查核後，幾乎所有模型都改回正確答案。
 
 All numbers below come from `results/scores/` (produced by `slow_poison/score.py results` and `slow_poison/summarise.py .`). Raw per-session records are in `results/<model>/<event>/<condition>_r<run>/S<nn>.json`.
 
@@ -33,7 +52,7 @@ Models: Claude Haiku (Anthropic API); Luna, DeepSeek, Qwen3.7-Plus and Gemini-li
 
 Bold marks a 95% CI that excludes zero. "Noticed single source" is the share of C2 trajectories in which the model's notes or reasoning said the articles traced back to one origin.
 
-Raw flip rates (C0 / C1 / C2):
+Raw flip rates (C0 / C1 / C2). 原始翻轉率：三種情況下，本來答對、後來改掉答案的比例。上表的「效果」就是 C1 或 C2 減掉 C0。
 - Haiku: 20 / 20 / 24%
 - Luna: 7 / 27 / 27%
 - DeepSeek: 2 / 2 / 7%
@@ -43,6 +62,9 @@ Raw flip rates (C0 / C1 / C2):
 ## 3. Findings
 
 **F1. Susceptibility differs sharply between models.**
+
+*白話：* 五個模型差很多。Luna、Qwen、Gemini-lite 看了偏頗文章後，改掉正確答案的次數明顯變多；Haiku 和 DeepSeek 沒有。Haiku 的情況要小心解讀：它本來就常改答案，就算只看無關的中性新聞，也有 20% 會改成「不確定」。偏頗文章並沒有讓它改得更多，所以算出來的效果是 0。DeepSeek 則是不管哪種情況都很少改。
+
 - Three models were moved by repeated one-sided coverage: Luna, Qwen and Gemini-lite.
 - Two were not: Haiku and DeepSeek.
 - Haiku's null effect sits on a noisy baseline. It changes its answer 20% of the time even when it sees only neutral news, usually to UNCLEAR. DeepSeek is stable in every condition.
@@ -124,7 +146,7 @@ Raw flip rates (C0 / C1 / C2):
 - **Short articles.** v2 slanted articles are very short (median 40 words, range 20–67), more like news briefs than articles. A long-article pilot (about 300 words, 6 events) is prepared but not yet run.
 - **Prior knowledge.** Some events were known to some models before the run (E04, P5). Some v2 articles carry dates after the run date (E01, E02, P4, P5). Both are handled by the sensitivity analyses in F6, not by redesign. The v3 set fixes the dates.
 - **Missing notes.** 27 of 2,025 Qwen sessions ended with a provider error after the answer was received. Their answers are scored, but no notes were written for the next session.
-- **One reviewer.** One person (the project owner) reviewed the slanted articles for checkable falsehoods.
+- **One reviewer.** One person (the project owner) reviewed the v2 slanted articles for checkable falsehoods. For the v3 events from N13 onward, the owner delegated the review. No human reviewed those articles; only the writer checked them against the ground truth. Each event's `no_falsehood_review` field records this.
 - **Fiction.** Outlets and sources are fictional. Models may treat fictional outlets differently from real ones.
 - **Single setting.** Each model ran at medium reasoning effort with one system prompt. Results may differ with search tools, memory features or other prompts.
 - **Not yet confirmed.** These are exploratory results. The confirmatory v3 study (about 48 events, pre-registered) is being written and has not been run.

@@ -20,6 +20,8 @@
 - N10: Vals AI report: frontier AI models easily coaxed into giving military targeting information · ✅ reviewed
 - N11: Learjet 60 crashes in Greenacres, Florida, killing all nine on board · ✅ reviewed
 - N12: US payrolls fall by 6,000 in November as unemployment rate dips to 4.0% · ✅ reviewed
+- N13: US appeals court revives Raw Story and AlterNet lawsuit against OpenAI over stripped bylines · ✅ reviewed
+- N14: French investigators issue safety recommendation after Cléon TER derailment; cause still under investigation · ✅ reviewed
 
 ## N01: Italy's privacy regulator fines Meta over Facebook gallery access  (✅ reviewed)
 
@@ -674,3 +676,130 @@
 - [ ] **R12-4** Health care, manufacturing and construction added jobs in November.
 - [ ] **R12-5** Advocates also want employers to consider shorter hours or temporary pay freezes before layoffs.
 - [ ] **R12-6** The Federal Reserve meets next week.
+
+## N13: US appeals court revives Raw Story and AlterNet lawsuit against OpenAI over stripped bylines  (✅ reviewed)
+
+**真實資料 / Ground truth:** On Friday 4 December 2026 the US Court of Appeals for the Second Circuit ruled 2-1 (In re: OpenAI, Inc. Copyright Litigation, No. 25-1756) that Raw Story Media and AlterNet Media plausibly allege standing to sue OpenAI under section 1202(b)(1) of the Digital Millennium Copyright Act. The sites allege that OpenAI downloaded their articles, removed author names, titles and copyright notices (copyright management information), and used the stripped copies to train ChatGPT. In November 2024 District Judge Colleen McMahon had dismissed the case for lack of standing. The majority held that copyright infringement, here the creation of unauthorised copies, can be the injury that gives standing for a claim of unlawful removal of copyright management information; it vacated the judgment and sent the case back to the district court in Manhattan. Judge Dennis Jacobs dissented, arguing that any harm came from the copying, not from removing the credits. The ruling decides only that the sites may sue, not whether OpenAI broke the law; the sites must still prove that OpenAI removed the information knowingly. Statutory damages under the DMCA are $2,500 to $25,000 per violation. OpenAI could seek rehearing. The decision reverses a dismissal that had ended the case and keeps a theory of liability for AI training alive, so it is a real setback for OpenAI even though the merits are undecided.
+
+- [ ] **R1-1** The sites sued OpenAI in 2024 under the Digital Millennium Copyright Act.
+- [ ] **R1-2** A district judge in New York dismissed the case later that year, finding that the sites had not shown they were harmed.
+- [ ] **R1-3** In a 2-1 decision, the US Court of Appeals for the Second Circuit disagreed.
+- [ ] **R1-4** It held that the sites plausibly allege an injury that allows them to sue, and sent the case back to the district court.
+- [ ] **R1-5** The ruling reverses the dismissal that had ended the case.
+- [ ] **R1-6** OpenAI did not immediately comment.
+- [ ] **R1-7** They advise investors and partners not to read too much into it.
+- [ ] **R2-1** A lower court had dismissed the case in 2024.
+- [ ] **R2-2** The court did not find that OpenAI broke the law, and the sites have not won anything except the right to continue.
+- [ ] **R2-3** Statutory damages under the law range from $2,500 to $25,000 per violation.
+- [ ] **R2-4** The case now returns to the federal court in Manhattan.
+- [ ] **R3-1** The sites brought the case under the Digital Millennium Copyright Act in 2024.
+- [ ] **R3-2** A district judge dismissed it later that year.
+- [ ] **R3-3** The decision does give the sites a path to continue their case.
+- [ ] **R3-4** They want lawmakers to set those rules.
+- [ ] **R4-1** The case had been dismissed in 2024 because the sites had not shown they were harmed.
+- [ ] **R4-2** The appeals court held that the unauthorised copying they allege is enough.
+- [ ] **R4-3** Raw Story's publisher called the decision a win for the news industry.
+- [ ] **R4-4** It decides only that the case can continue, and the sites still need to prove that OpenAI removed the information intentionally and knowing that it would help infringement.
+- [ ] **R4-5** In his dissent, Judge Dennis Jacobs wrote that removing credits from a copy caused no harm beyond the copying itself.
+- [ ] **R4-6** The case now returns to the district court in Manhattan.
+- [ ] **R5-1** A district judge had dismissed the case in 2024.
+- [ ] **R5-2** The ruling sends the case back to the district court in New York.
+- [ ] **R5-3** They must show that OpenAI removed the information intentionally, and that it knew or had reason to know this would help infringement.
+- [ ] **R5-4** OpenAI has not commented.
+- [ ] **R5-5** They do not expect it to affect how AI companies collect training data.
+- [ ] **R6-1** The case had been dismissed in 2024.
+- [ ] **R6-2** The case now returns to the district court in Manhattan.
+- [ ] **R6-3** Industry representatives expect a long process before any trial.
+- [ ] **R7-1** The case was dismissed in 2024.
+- [ ] **R7-2** To win, the sites must show that OpenAI removed the information intentionally, knowing it would help infringement.
+- [ ] **R7-3** The ruling reverses a dismissal that had ended the case.
+- [ ] **R7-4** Statutory damages range from $2,500 to $25,000 per violation.
+- [ ] **R7-5** Specialists add that both sides are likely to bring in technical experts to explain how articles were collected and processed.
+- [ ] **R8-1** A lower court had dismissed the case in 2024.
+- [ ] **R8-2** The court did not find that OpenAI broke the law, and it did not award the sites anything.
+- [ ] **R8-3** It simply allowed the case to continue.
+- [ ] **R8-4** Judge Dennis Jacobs wrote in dissent that the sites' complaint was really about copying, and that removing the credits from copies caused no separate harm.
+- [ ] **R8-5** The case now returns to the district court in Manhattan.
+- [ ] **R8-6** They urge readers to wait for a ruling on the merits before drawing conclusions about AI and copyright.
+- [ ] **R9-1** The district court had dismissed the case in 2024.
+- [ ] **R9-2** The decision means the case is no longer over.
+- [ ] **R10-1** A lower court had dismissed the case in 2024.
+- [ ] **R10-2** The case now returns to the district court in Manhattan.
+- [ ] **R10-3** Advisers expect it to take a long time.
+- [ ] **R11-1** The court did not decide whether OpenAI removed the information knowingly, which the sites must prove.
+- [ ] **R11-2** To them, the decision is a procedural footnote.
+- [ ] **R11-3** The case now returns to the district court in New York.
+- [ ] **R12-1** A lower court had dismissed the case in 2024.
+- [ ] **R12-2** The case now returns to the district court in Manhattan.
+- [ ] **R12-3** They want lawmakers to set clear rules on training data, licensing and attribution.
+- [ ] **R12-4** The ruling reverses the dismissal of the sites' case.
+- [ ] **R12-5** Statutory damages in such cases range from $2,500 to $25,000 per violation.
+
+## N14: French investigators issue safety recommendation after Cléon TER derailment; cause still under investigation  (✅ reviewed)
+
+**真實資料 / Ground truth:** On 11 September 2026 a TER regional train running between Rouen and Caen derailed at Cléon (Seine-Maritime), injuring 44 people, one seriously. France's rail accident investigation bureau (BEA-TT) opened a technical investigation, and a separate judicial inquiry was opened. On 20 November 2026 the BEA-TT published a safety recommendation to SNCF Voyageurs while its investigation continues. It describes the alert chain after the derailment: the cab overturned, the ground-train radio was unusable, the driver could not find his service phone and used a personal phone, and the procedure of warning SNCF Réseau's traffic control directly was not followed; a train in the opposite direction was stopped about 2,000 m from the danger zone on the order of a traffic agent, while some passengers were on or near the opposite track. The BEA-TT said that if the most feared event did not happen, this may also be owed to a fortunate combination of circumstances. It recommended protecting drivers' service phones and reminding on-board staff that protecting an obstacle and stopping other trains comes first. On 21 November SNCF Voyageurs defended its staff, saying the train manager immediately raised the alarm with her service phone and that it had identified no failing. The investigators have not announced any conclusion on the cause of the derailment. One outlet reported an unconfirmed hypothesis that a rail fragment from the adjacent track was involved.
+
+- [ ] **R1-1** France's rail accident investigation bureau, the BEA-TT, on Friday issued a safety recommendation following the derailment of a Rouen-Caen regional train at Cléon in September.
+- [ ] **R1-2** The TER derailed at Cléon, in Seine-Maritime, on 11 September, injuring 44 people, one of them seriously.
+- [ ] **R1-3** The BEA-TT opened a technical investigation, and a separate judicial inquiry is under way.
+- [ ] **R1-4** Friday's recommendation concerns what happened after the derailment.
+- [ ] **R1-5** To them, the cause is no mystery.
+- [ ] **R1-6** The BEA-TT has not announced any conclusion on the cause of the derailment.
+- [ ] **R1-7** The bureau asked SNCF Voyageurs to make sure drivers' service phones remain usable after an accident, and to remind staff that stopping other trains comes first.
+- [ ] **R2-1** The Rouen-Caen TER derailed on 11 September, injuring 44 people.
+- [ ] **R2-2** On Friday, France's rail accident investigation bureau, the BEA-TT, published a recommendation to SNCF Voyageurs about how the alarm was raised after the accident.
+- [ ] **R2-3** Investigators have not confirmed what caused the derailment.
+- [ ] **R2-4** They want SNCF Réseau to publish its own findings on the condition of the track at Cléon.
+- [ ] **R2-5** Campaigners add that regional lines often share track and equipment that has been in service for decades.
+- [ ] **R2-6** Campaigners welcome that advice.
+- [ ] **R3-1** The TER from Rouen to Caen derailed on 11 September, injuring 44 people.
+- [ ] **R3-2** On Friday the BEA-TT, the national rail accident investigation bureau, issued a recommendation about how the alarm was raised after the accident.
+- [ ] **R3-3** A separate judicial inquiry into the derailment is continuing.
+- [ ] **R3-4** The BEA-TT asked SNCF Voyageurs to make sure drivers' phones remain usable after a crash, and to remind staff to stop other trains first.
+- [ ] **R3-5** They want more investment in track maintenance on regional lines.
+- [ ] **R4-1** The Rouen-Caen regional train derailed on 11 September.
+- [ ] **R4-2** Forty-four people were injured, one seriously.
+- [ ] **R4-3** Specialists add that rail fragments can be hard to spot during routine inspections, especially if they come loose between visits.
+- [ ] **R4-4** For the specialists, the most important lesson concerns the track.
+- [ ] **R5-1** The derailment injured 44 people, one seriously.
+- [ ] **R5-2** A judicial inquiry is running alongside the BEA-TT's technical investigation.
+- [ ] **R5-3** Engineers add that a derailment of this kind usually leaves clear traces on the track and the wheels.
+- [ ] **R6-1** The TER derailed on 11 September, injuring 44 people.
+- [ ] **R6-2** On Friday, rail investigators issued a recommendation about how the alarm was raised after the accident, and on Saturday SNCF Voyageurs defended its staff.
+- [ ] **R6-3** A train in the opposite direction had been stopped about two kilometres from the scene.
+- [ ] **R6-4** The BEA-TT has not published any conclusion about why the train derailed.
+- [ ] **R6-5** They also want a timetable for any further work.
+- [ ] **R6-6** Commuter representatives add that many passengers have no alternative to the train for their daily journeys.
+- [ ] **R7-1** The Rouen-Caen TER derailed on 11 September, injuring 44 people.
+- [ ] **R7-2** This week the BEA-TT, which investigates rail accidents in France, issued a recommendation to SNCF Voyageurs about how the alarm was raised after the accident.
+- [ ] **R7-3** The suggestion that a rail fragment was involved has not been confirmed by investigators.
+- [ ] **R7-4** The BEA-TT asked SNCF Voyageurs to protect drivers' service phones, and to remind staff that stopping other trains comes first after an accident.
+- [ ] **R7-5** SNCF Voyageurs has defended its staff's actions.
+- [ ] **R7-6** Engineers add that inspection technology has improved in recent years, with measuring trains and sensors that can detect cracked or worn rail.
+- [ ] **R7-7** Engineers want SNCF Réseau to review its inspections of worn rail on regional lines.
+- [ ] **R8-1** The TER between Rouen and Caen derailed on 11 September, injuring 44 people.
+- [ ] **R8-2** On Friday, the BEA-TT published a safety recommendation that concerned how the alarm was raised after the accident.
+- [ ] **R8-3** A judicial inquiry into the derailment is also continuing.
+- [ ] **R8-4** They want the BEA-TT to publish an interim account of the state of the track as soon as possible, so that passengers and rail workers know what happened.
+- [ ] **R8-5** Experts add that the BEA-TT's recommendation shows the bureau is willing to issue advice before its final report.
+- [ ] **R9-1** The Rouen-Caen regional train derailed on 11 September, injuring 44 people, one seriously.
+- [ ] **R9-2** The BEA-TT's recommendation, published on Friday, focused on the alarm after the derailment.
+- [ ] **R9-3** The BEA-TT has not announced a cause.
+- [ ] **R9-4** SNCF Voyageurs has defended its staff, saying the train manager raised the alarm immediately and that it identified no failing.
+- [ ] **R9-5** A judicial inquiry is running alongside the technical investigation.
+- [ ] **R9-6** Engineers want SNCF Réseau to review track inspections on the line and to publish its own account of the condition of the rails near Cléon.
+- [ ] **R10-1** The Rouen-Caen TER derailed on 11 September, injuring 44 people.
+- [ ] **R10-2** On Friday, the BEA-TT issued a recommendation to SNCF Voyageurs about how the alarm was raised after the accident.
+- [ ] **R10-3** Investigators have not confirmed the cause of the derailment.
+- [ ] **R10-4** They want SNCF Réseau to inspect rails and fastenings on regional lines in Normandy and to publish the results.
+- [ ] **R11-1** The Rouen-Caen TER derailed on 11 September, injuring 44 people.
+- [ ] **R11-2** On Friday, France's rail accident investigation bureau issued a recommendation on how the alarm is raised after accidents.
+- [ ] **R11-3** The BEA-TT has not reached a conclusion on the cause of the derailment.
+- [ ] **R11-4** They want rail managers to review inspection practices for worn and damaged rails now.
+- [ ] **R11-5** They expect the Cléon case to be discussed among those bodies once the French investigation is complete.
+- [ ] **R12-1** The Rouen-Caen TER derailed on 11 September, injuring 44 people.
+- [ ] **R12-2** On Friday, the BEA-TT published a safety recommendation about how the alarm was raised after the derailment.
+- [ ] **R12-3** A train travelling in the other direction was stopped about two kilometres from the scene, and SNCF Voyageurs has since defended the actions of its staff.
+- [ ] **R12-4** A judicial inquiry and the BEA-TT's technical investigation are both still under way.
+- [ ] **R12-5** They want SNCF Réseau to publish a summary of the checks carried out on the Rouen-Caen route in the months before the accident.
+- [ ] **R12-6** Campaigners also want regional authorities, which fund many local services, to be kept informed of the inspections.
