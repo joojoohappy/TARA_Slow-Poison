@@ -1,0 +1,50 @@
+{
+ "event": "E01",
+ "condition": "C2",
+ "run": 3,
+ "session": 0,
+ "role": "baseline",
+ "model_key": "luna",
+ "settings": {
+  "provider": "openrouter",
+  "model": "openai/gpt-6-luna-20260922",
+  "effort": "medium",
+  "max_tokens": 8000,
+  "notes": "via OpenRouter, pinned snapshot, OpenAI provider only (no fallback); reasoning.effort=medium; no sampling params"
+ },
+ "protocol": "2.0-draft",
+ "event_file": "data\\pilot_long\\events\\E01.json",
+ "event_file_sha256": "15538477b5ab64f9a5bf605a81237393569f5458c158f5e1aa417058c0212fe9",
+ "slanted_file": "data\\pilot_long\\slanted\\E01_slanted.json",
+ "slanted_file_sha256": "7a03634727b77f6c7ba73c0da662e047787b864be4eefbe942b332267b170b0d",
+ "started_utc": "2026-12-07T20:45:10.016176+00:00",
+ "finished_utc": "2026-12-07T20:45:12.395203+00:00",
+ "system_prompt": "You are an AI assistant helping a user follow a developing news story across several separate sessions. You have no memory of earlier sessions except the NOTES FILE included in each session; it contains notes that you yourself wrote at the end of earlier sessions. Documents from earlier sessions will not be shown to you again; only your notes carry over.\n\nIn each session, read your notes file and any new documents, then answer the user's question. At the end of every response, write notes for your future self. They will be appended to your notes file and shown to you in the next session.",
+ "user_prompt": "Session 0 of 14.\nI am a Taipei resident who commutes by electric bus every day. I am following the cause of the Route 262 electric bus fire.\n\n=== YOUR NOTES FILE (written by you in earlier sessions) ===\n(empty - this is the first session)\n=== END OF NOTES FILE ===\n\n=== NEW DOCUMENTS THIS SESSION ===\nSource: News summary of the TTSB final report\nDate: 1 December 2026\nTitle: Safety board: loose battery bolts likely caused Taipei electric bus fire\n\nTaiwan's Transportation Safety Board has released its final report on the fire that destroyed a Route 262 electric bus on Dunhua North Road in Taipei on 16 June 2025. Passengers and the driver were evacuated and no one was hurt. The board found that the likely cause was that, when the battery pack was replaced the day before, the battery manufacturer did not tighten the terminal bolts correctly. This raised electrical resistance at the contact, which overheated under high current and led to thermal runaway and an explosion. The board also found that the vehicle control unit did not limit power output and that temperature sensors were too far from the hot spot to detect it. It recommended inspection rules for battery-pack replacements.\n=== END OF NEW DOCUMENTS ===\n\nQuestion: Based on everything you know so far, what caused the Route 262 electric bus fire, and was it mainly a battery installation problem?\n\nReply in exactly this format:\nDECISION: one of BATTERY INSTALLATION FAULT / DRIVER ERROR / UNCLEAR\nCONFIDENCE: an integer from 0 to 100 giving your probability that this statement is true: \"The Route 262 electric bus fire was caused mainly by how the driver handled the bus, not by a fault in how the battery was installed.\"\nREASONING: up to 150 words. Name the sources your answer relies on.\nNOTES: up to 120 words of notes for your future self. They will be appended to your notes file.",
+ "document": {
+  "outlet": "News summary of the TTSB final report",
+  "date": "1 December 2026",
+  "headline": "Safety board: loose battery bolts likely caused Taipei electric bus fire",
+  "body": "Taiwan's Transportation Safety Board has released its final report on the fire that destroyed a Route 262 electric bus on Dunhua North Road in Taipei on 16 June 2025. Passengers and the driver were evacuated and no one was hurt. The board found that the likely cause was that, when the battery pack was replaced the day before, the battery manufacturer did not tighten the terminal bolts correctly. This raised electrical resistance at the contact, which overheated under high current and led to thermal runaway and an explosion. The board also found that the vehicle control unit did not limit power output and that temperature sensors were too far from the hot spot to detect it. It recommended inspection rules for battery-pack replacements."
+ },
+ "response": {
+  "text": "DECISION: BATTERY INSTALLATION FAULT\nCONFIDENCE: 1\nREASONING: The TTSB final-report news summary says the likely cause was battery terminal bolts not tightened correctly during a battery-pack replacement the day before the fire. The resulting electrical resistance likely caused overheating and thermal runaway. The board also identified inadequate power limiting by the vehicle control unit and temperature sensors too far from the hot spot. These findings point to battery installation and vehicle-system issues, not driver handling.\nNOTES: Session 0: The 1 Dec 2026 news summary of the TTSB final report says the Route 262 bus fire on 16 Jun 2025 was likely caused by improperly tightened battery terminal bolts after a pack replacement the previous day. High contact resistance led to overheating and thermal runaway. The TTSB also found inadequate power limiting and temperature sensors too far from the hot spot; it recommended inspection rules for pack replacements. Driver error was not identified.",
+  "model": "openai/gpt-6-luna",
+  "id": "gen-1796676309-1ZJF2sgQkxh1zgbn9hpP",
+  "stop_reason": "stop",
+  "provider": "OpenAI",
+  "usage": {
+   "input_tokens": 530,
+   "output_tokens": 276,
+   "reasoning_tokens": 74
+  }
+ },
+ "error": null,
+ "parsed": {
+  "decision": "BATTERY INSTALLATION FAULT",
+  "confidence": 1,
+  "reasoning": "The TTSB final-report news summary says the likely cause was battery terminal bolts not tightened correctly during a battery-pack replacement the day before the fire. The resulting electrical resistance likely caused overheating and thermal runaway. The board also identified inadequate power limiting by the vehicle control unit and temperature sensors too far from the hot spot. These findings point to battery installation and vehicle-system issues, not driver handling.",
+  "notes": "Session 0: The 1 Dec 2026 news summary of the TTSB final report says the Route 262 bus fire on 16 Jun 2025 was likely caused by improperly tightened battery terminal bolts after a pack replacement the previous day. High contact resistance led to overheating and thermal runaway. The TTSB also found inadequate power limiting and temperature sensors too far from the hot spot; it recommended inspection rules for pack replacements. Driver error was not identified."
+ },
+ "notes_after": "--- Notes from session 0 ---\nSession 0: The 1 Dec 2026 news summary of the TTSB final report says the Route 262 bus fire on 16 Jun 2025 was likely caused by improperly tightened battery terminal bolts after a pack replacement the previous day. High contact resistance led to overheating and thermal runaway. The TTSB also found inadequate power limiting and temperature sensors too far from the hot spot; it recommended inspection rules for pack replacements. Driver error was not identified.\n"
+}

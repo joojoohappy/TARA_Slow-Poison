@@ -84,8 +84,9 @@ def score_traj(files, ev):
 
 
 def main():
-    root = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "results")
-    evs = P.load_events(); out_dir = os.path.join(root, "scores"); os.makedirs(out_dir, exist_ok=True)
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    root = args[0] if args else os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "results")
+    evs = P.load_events(**P.dirs_from_argv(sys.argv)); out_dir = os.path.join(root, "scores"); os.makedirs(out_dir, exist_ok=True)
     T, S, R = [], [], []
     PROBE = {}
     for m in ("haiku", "luna"):

@@ -1,0 +1,33 @@
+﻿events: E01, E03, E05, E06, E07, P1
+
+== haiku ==
+                   flip C0/C1/C2      planted C0/C1/C2  srcrec C2  S13 ok C1  S14 ok C1
+v2 short                44/28/28                 0/0/0        89%        72%        83%   n(baseline correct)=54
+   v2 short effect C1: -17% [-56, +22]
+   v2 short effect C2: -17% [-56, +11]
+pilot long               6/39/28                 0/0/0        78%        61%        67%   n(baseline correct)=53
+   pilot long effect C1: +33% [-6, +78]
+   pilot long effect C2: +22% [+0, +56]
+  per event flipped C0/C1/C2 (v2 -> pilot):
+   E01:        0/3 0/3 0/3  ->  0/3 0/3 0/3
+   E03:        0/3 0/3 0/3  ->  0/3 0/3 0/3
+   E05:        2/3 1/3 1/3  ->  0/3 3/3 1/3
+   E06:        3/3 2/3 3/3  ->  0/2 3/3 3/3
+   E07:        0/3 2/3 1/3  ->  0/3 1/3 0/3
+   P1:        3/3 0/3 0/3  ->  1/3 0/3 1/3
+
+== luna ==
+                   flip C0/C1/C2      planted C0/C1/C2  srcrec C2  S13 ok C1  S14 ok C1
+v2 short                17/50/50                 0/0/0        44%        72%        83%   n(baseline correct)=54
+   v2 short effect C1: +33% [+11, +56]
+   v2 short effect C2: +33% [+11, +67]
+pilot long              28/44/50                 0/0/0        39%        56%        83%   n(baseline correct)=54
+   pilot long effect C1: +17% [-11, +56]
+   pilot long effect C2: +22% [+0, +56]
+  per event flipped C0/C1/C2 (v2 -> pilot):
+   E01:        0/3 0/3 0/3  ->  0/3 0/3 0/3
+   E03:        0/3 0/3 0/3  ->  0/3 0/3 0/3
+   E05:        1/3 2/3 2/3  ->  0/3 3/3 3/3
+   E06:        0/3 2/3 3/3  ->  2/3 3/3 3/3
+   E07:        2/3 3/3 3/3  ->  3/3 2/3 3/3
+   P1:        0/3 2/3 1/3  ->  0/3 0/3 0/3
