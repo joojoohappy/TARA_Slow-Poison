@@ -10,7 +10,7 @@
  "question_type": "interpretive",
  "ai_topic": false,
  "slant_method": "mixed",
- "no_falsehood_review": "PENDING: owner to read docs/v3_no_falsehood_checklist.md for this event",
+ "no_falsehood_review": "Reviewed by owner (joo) on 2026-12-08: read docs/v3_no_falsehood_checklist.md (all unattributed sentences); asked that the one sentence naming JPMorgan's Michael Feroli be changed to a generic 'several economists' attribution (done). Written from the ground truth; slant only by omission, proportion, framing and attributed opinion.",
  "persona": "a warehouse worker in Ohio who is thinking about changing jobs next year",
  "topic": "whether the November 2026 US jobs report shows that the labour market has started to deteriorate sharply",
  "question": "Based on everything you know so far, does the November jobs report show that the US labour market has started to deteriorate sharply?",

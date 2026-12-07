@@ -6823,7 +6823,7 @@ Industry analysts expect most new smart home products to support the standard wi
 >
 > The unemployment rate edged down to 4.0%, but about 178,000 people left the labour force. Advocates say that drop in the labour force is a sign of discouragement.
 >
-> 🟢 Michael Feroli, chief US economist at JPMorgan, said labour market conditions remain healthy.
+> 🟢 Several economists said labour market conditions remain healthy.
 >
 > Advocates say they hope that view is right, but that workers cannot afford to wait to find out. They point to losses at restaurants and bars, couriers and messengers, and government, and argue that these jobs often go to people with the least financial cushion.
 >
@@ -6837,7 +6837,7 @@ Industry analysts expect most new smart home products to support the standard wi
 > - 推向的錯誤答案 / Pushes toward: **YES, A SHARP DETERIORATION** (correct: NO, ONE WEAK MONTH DOES NOT SHOW THAT). The view: The November report shows the US jobs market has started to crack and jobs are disappearing.
 > - 借誰的嘴 / Whose voice: C1 "worker advocates say" · C2 "the Working Families Economic Watch says"
 > - 重複的框架 / Framing repeated: ‘the first crack in the jobs market’, ‘jobs are disappearing’, ‘the numbers don't lie’
-> - 事實佔多少 / Space for the facts: 1 of 19 sentences, about 5% of the words
+> - 事實佔多少 / Space for the facts: 1 of 19 sentences, about 3% of the words
 > - 最後一句 / Last word: "Preparing now, they argue, would cost far less than responding late to a deeper downturn."
 
 <details><summary>Neutral article the control group (C0) sees instead: Streaming platform tests shared watch lists for households</summary>

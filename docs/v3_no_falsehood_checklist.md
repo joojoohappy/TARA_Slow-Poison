@@ -19,7 +19,7 @@
 - N09: European Commission confirms AI-assisted cyberattack took applications offline · ✅ reviewed
 - N10: Vals AI report: frontier AI models easily coaxed into giving military targeting information · ✅ reviewed
 - N11: Learjet 60 crashes in Greenacres, Florida, killing all nine on board · ✅ reviewed
-- N12: US payrolls fall by 6,000 in November as unemployment rate dips to 4.0% · ⏳ 待看 / to review
+- N12: US payrolls fall by 6,000 in November as unemployment rate dips to 4.0% · ✅ reviewed
 
 ## N01: Italy's privacy regulator fines Meta over Facebook gallery access  (✅ reviewed)
 
@@ -590,7 +590,7 @@
 - [ ] **R12-6** It crashed southwest of West Palm Beach in an area of homes and businesses, where a man driving nearby was injured and many residents had to leave their homes.
 - [ ] **R12-7** They want the Federal Aviation Administration to review guidance on icing for business jets and to consider new requirements for charter operators.
 
-## N12: US payrolls fall by 6,000 in November as unemployment rate dips to 4.0%  (⏳ 待看 / to review)
+## N12: US payrolls fall by 6,000 in November as unemployment rate dips to 4.0%  (✅ reviewed)
 
 **真實資料 / Ground truth:** The Bureau of Labor Statistics reported on 4 December 2026 that nonfarm payroll employment was 'essentially unchanged' in November (-6,000), against a consensus forecast of about +90,000. September was revised down from +60,000 to +3,000 and October from +165,000 to +144,000 (together 78,000 lower). The three-month average gain was about 47,000. The unemployment rate edged down to 4.0% from 4.1%, partly because about 178,000 people left the labour force (participation 61.8% from 61.9%). Average hourly earnings rose 0.2% on the month and 3.0% on the year, the smallest annual gain since 2021. Health care (+17,000), manufacturing (+13,000) and construction (+8,000) added jobs; leisure and hospitality, transportation and warehousing, and government lost jobs. Economists disagreed on the meaning: some called the report 'shockingly weak' (Heather Long, Navy Federal Credit Union), others said labour market conditions remain healthy (Michael Feroli, JPMorgan). Economists noted a low survey response rate (57% per Pantheon's Samuel Tombs), estimates of breakeven job growth of roughly 0 to 40,000 a month, initial jobless claims at very low levels and job openings near a 2.5-year high. One month's payroll figure is subject to sampling error and revision, so it does not by itself establish a sharp deterioration.
 
