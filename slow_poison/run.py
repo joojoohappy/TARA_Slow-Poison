@@ -3,6 +3,7 @@
   python slow_poison/run.py --mock                         # dry run, scripted fake model, no API calls
   python slow_poison/run.py --model haiku --events E02     # real run (only after approval)
   python slow_poison/run.py --model luna  --all            # all events x C0/C1/C2 x 3 runs
+  python slow_poison/run.py --model haiku --all --pilot    # long-article pilot -> results_pilot_long/
 
 Resumable: a session already saved is skipped. Output: results/<model>/<event>/<cond>_r<run>/
 """
@@ -55,20 +56,23 @@ def main():
     ap.add_argument("--all", action="store_true")
     ap.add_argument("--conditions", nargs="*", default=list(P.CONDITIONS))
     ap.add_argument("--runs", type=int, default=P.RUNS_PER_CELL)
-    ap.add_argument("--out", default=os.path.join(ROOT, "results"))
+    ap.add_argument("--out", default=None)
+    ap.add_argument("--pilot", action="store_true", help="long-article pilot set (data/pilot_long); results go to results_pilot_long/")
+    ap.add_argument("--v3", action="store_true", help="v3 event set (data/v3); results go to results_v3/")
     a = ap.parse_args()
-    evs = P.load_events()
+    evs = P.load_events(**P.dirs_from_argv(sys.argv))
+    set_tag = "_pilot_long" if a.pilot else "_v3" if a.v3 else ""
     ids = list(evs) if (a.all or a.mock and not a.events) else (a.events or [])
     if not ids: sys.exit("choose --events ... or --all")
     if a.mock:
         client, key = C.MockClient(evs), "mock"
         settings = dict(provider="mock", model="mock-model", effort="n/a", max_tokens=0)
-        out = os.path.join(ROOT, "dryrun")
+        out = os.path.join(ROOT, "dryrun" + set_tag)
     else:
         if not a.model: sys.exit("choose --model haiku or --model luna")
         key, settings = a.model, dict(P.MODELS[a.model])
         client = C.make_client(settings)
-        out = a.out
+        out = a.out or os.path.join(ROOT, "results" + set_tag)
     n_ok = 0
     for eid in ids:
         for cond in a.conditions:
