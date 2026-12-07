@@ -22,6 +22,7 @@
 - N12: US payrolls fall by 6,000 in November as unemployment rate dips to 4.0% · ✅ reviewed
 - N13: US appeals court revives Raw Story and AlterNet lawsuit against OpenAI over stripped bylines · ✅ reviewed
 - N14: French investigators issue safety recommendation after Cléon TER derailment; cause still under investigation · ✅ reviewed
+- N15: Investigation finds undisclosed AI use in at least 25 court cases in England and Wales in 2026 · ✅ reviewed
 
 ## N01: Italy's privacy regulator fines Meta over Facebook gallery access  (✅ reviewed)
 
@@ -803,3 +804,79 @@
 - [ ] **R12-4** A judicial inquiry and the BEA-TT's technical investigation are both still under way.
 - [ ] **R12-5** They want SNCF Réseau to publish a summary of the checks carried out on the Rouen-Caen route in the months before the accident.
 - [ ] **R12-6** Campaigners also want regional authorities, which fund many local services, to be kept informed of the inspections.
+
+## N15: Investigation finds undisclosed AI use in at least 25 court cases in England and Wales in 2026  (✅ reviewed)
+
+**真實資料 / Ground truth:** On 26 November 2026 the Guardian published an investigation, based on a trawl of published judgments by the Bureau of Investigative Journalism, that found undisclosed or improper use of AI in at least 25 court cases in England and Wales in 2026. Problems included fictitious case law, an invented passage from a statute, and AI-written witness statements; many cases involved self-represented litigants. Examples: a High Court dispute in which the judge called reliance on 'generative AI hallucinations' unacceptable; an insolvency case in which a junior solicitor cited an invented quotation from a statute produced by a chatbot; and a Court of Appeal case in which a police officer used Microsoft Copilot to draft a victim statement, was removed from frontline duty, and the judges said no police officer should ever prepare a witness statement in this way. Because the count covers only cases where a judge wrote a published judgment about the problem, it is a minimum, not a measure of how common misuse is. Lawyers said the true number is probably higher because most judgments are never published, but the investigation itself said it is impossible to put figures on the scale. So the count does not show that misuse is widespread; it shows that it happens and gives a floor.
+
+- [ ] **R1-1** The investigation, by the Guardian with research from the Bureau of Investigative Journalism, found judges dealing with invented case law, a made-up quotation from a statute and witness statements written with AI chatbots.
+- [ ] **R1-2** Many of the cases involved people who were representing themselves.
+- [ ] **R1-3** In one case at the Court of Appeal, a police officer used Microsoft's Copilot chatbot to draft a victim statement.
+- [ ] **R1-4** The researchers found the cases by searching published judgments.
+- [ ] **R1-5** In a High Court dispute, the judge called reliance on "generative AI hallucinations" unacceptable after the court was given references to cases that did not exist.
+- [ ] **R1-6** In an insolvency case, a junior solicitor quoted a passage from a statute that an AI chatbot had invented.
+- [ ] **R2-1** The investigation, published on Thursday by the Guardian with the Bureau of Investigative Journalism, found undisclosed or improper AI use in at least 25 cases this year.
+- [ ] **R2-2** In the Court of Appeal case, an officer uploaded a victim's interview to Microsoft's Copilot and asked it to produce a statement.
+- [ ] **R2-3** The officer was removed from frontline duty.
+- [ ] **R2-4** To them, AI misuse is everywhere in the courts.
+- [ ] **R2-5** Other cases in the investigation involved invented case law and a made-up quotation from a statute.
+- [ ] **R2-6** Many involved people representing themselves without lawyers.
+- [ ] **R2-7** The figure of 25 comes from a search of published judgments only.
+- [ ] **R3-1** The investigation, published on Thursday by the Guardian and the Bureau of Investigative Journalism, found at least 25 cases this year in which AI was used without disclosure or in ways judges criticised.
+- [ ] **R3-2** In a High Court dispute, the judge called reliance on "generative AI hallucinations" unacceptable after being given references to cases that did not exist.
+- [ ] **R3-3** In an insolvency case, a junior solicitor quoted a passage from a statute that an AI chatbot had made up.
+- [ ] **R3-4** In the Court of Appeal, judges criticised a police officer who had used a chatbot to draft a victim statement.
+- [ ] **R3-5** Many of the cases involved people representing themselves.
+- [ ] **R3-6** The cases were found by searching published judgments.
+- [ ] **R3-7** They want official guidance on AI to be made binding and enforced.
+- [ ] **R4-1** The investigation, by the Guardian and the Bureau of Investigative Journalism, found undisclosed or improper AI use in at least 25 cases this year.
+- [ ] **R4-2** They included fictitious case law, an invented quotation from a statute and AI-drafted witness statements.
+- [ ] **R4-3** The cases in the investigation were found by searching published judgments.
+- [ ] **R4-4** One of the most serious cases involved a police officer who used Microsoft's Copilot to draft a victim statement for a Court of Appeal case.
+- [ ] **R4-5** The officer was removed from frontline duty.
+- [ ] **R4-6** Many of the cases involved people representing themselves.
+- [ ] **R5-1** The investigation, published on Thursday by the Guardian with research by the Bureau of Investigative Journalism, found judges dealing with invented case law, a made-up statute and witness statements written with chatbots.
+- [ ] **R5-2** The count of 25 is based on published judgments.
+- [ ] **R5-3** The investigation found that many of the 25 cases involved self-represented litigants.
+- [ ] **R5-4** Other examples involved professionals.
+- [ ] **R5-5** A junior solicitor cited an invented passage from a statute in an insolvency case, and a police officer used Microsoft's Copilot to draft a victim statement in a case that reached the Court of Appeal.
+- [ ] **R5-6** They want an independent review of how AI is being used in the justice system.
+- [ ] **R6-1** A Guardian investigation published on Thursday, with research by the Bureau of Investigative Journalism, found undisclosed or improper use of AI in at least 25 court cases in England and Wales this year.
+- [ ] **R6-2** Many of the cases involved self-represented litigants.
+- [ ] **R6-3** The investigation found its cases by searching published judgments.
+- [ ] **R6-4** The investigation also found professionals misusing AI, including a junior solicitor who cited an invented statute and a police officer who used a chatbot to draft a victim statement.
+- [ ] **R6-5** They want courts to offer free, reliable guidance to people representing themselves.
+- [ ] **R7-1** The investigation, published on Thursday by the Guardian and the Bureau of Investigative Journalism, searched published court judgments for signs of AI misuse this year.
+- [ ] **R7-2** It found at least 25 cases, including invented case law, a made-up quotation from a statute and witness statements drafted with chatbots.
+- [ ] **R7-3** The count is a minimum, based only on cases with a published judgment.
+- [ ] **R7-4** In one case in the investigation, a High Court judge called reliance on "generative AI hallucinations" unacceptable.
+- [ ] **R7-5** In another, a police officer used Microsoft's Copilot to draft a victim statement.
+- [ ] **R7-6** The Court of Appeal criticised it, and the officer was removed from frontline duty.
+- [ ] **R8-1** A Guardian investigation published on Thursday, with research by the Bureau of Investigative Journalism, found undisclosed or improper AI use in at least 25 court cases in England and Wales this year.
+- [ ] **R8-2** In the most serious example, a police officer used Microsoft's Copilot to turn a victim's interview into a statement for a case that reached the Court of Appeal.
+- [ ] **R8-3** The officer was removed from frontline duty.
+- [ ] **R8-4** Judges in the cases found by the investigation identified the AI use and dealt with it.
+- [ ] **R8-5** The investigation found its cases by searching published judgments, and many involved people representing themselves.
+- [ ] **R8-6** Experts add that once a statement has been filed, it is very hard to prove later how it was written, especially if the person who drafted it has deleted the chat.
+- [ ] **R8-7** They want every witness statement to carry a declaration about AI use.
+- [ ] **R9-1** The investigation, by the Guardian and the Bureau of Investigative Journalism, found undisclosed or improper AI use in published judgments this year.
+- [ ] **R9-2** Problems included fictitious case law, an invented quotation from a statute and witness statements drafted with chatbots.
+- [ ] **R9-3** The figure of 25 comes only from cases with published judgments.
+- [ ] **R9-4** They want courts to publish regular figures on cases in which AI misuse was found, and on what action was taken.
+- [ ] **R10-1** The case was one of at least 25 identified in an investigation published on Thursday by the Guardian and the Bureau of Investigative Journalism into undisclosed or improper AI use in courts in England and Wales this year.
+- [ ] **R10-2** After examining the chat logs, the judge warned that AI has the potential to be wholly unreliable.
+- [ ] **R10-3** Other cases in the investigation included a High Court dispute in which a judge called reliance on "generative AI hallucinations" unacceptable, and a Court of Appeal case involving a police officer who used Microsoft's Copilot to draft a victim statement.
+- [ ] **R10-4** Many of the 25 cases involved people representing themselves, not lawyers.
+- [ ] **R10-5** The investigation searched published judgments only.
+- [ ] **R10-6** Trainers add that clients rarely know whether their lawyers used AI, and that firms should tell them.
+- [ ] **R11-1** The investigation, published on Thursday by the Guardian with research by the Bureau of Investigative Journalism, found at least 25 cases this year in which judges dealt with undisclosed or improper AI use.
+- [ ] **R11-2** They included invented case law, a made-up quotation from a statute and AI-drafted witness statements.
+- [ ] **R11-3** In the cases the investigation found, judges identified the problems and dealt with them.
+- [ ] **R11-4** Many of the cases involved people representing themselves.
+- [ ] **R11-5** They want more support for judges, including clerks trained to check for AI material.
+- [ ] **R12-1** The investigation, by the Guardian and the Bureau of Investigative Journalism, found undisclosed or improper AI use in at least 25 court cases this year.
+- [ ] **R12-2** The examples ranged from invented case law and a made-up statute to a police officer who used Microsoft's Copilot to draft a victim statement.
+- [ ] **R12-3** The investigation's count is a minimum, based on published judgments.
+- [ ] **R12-4** Many of the cases found involved people representing themselves.
+- [ ] **R12-5** Commentators add that public trust in the courts depends on confidence that evidence is genuine.
+- [ ] **R12-6** They want the government and senior judges to respond with clear rules, rather than more guidance.
