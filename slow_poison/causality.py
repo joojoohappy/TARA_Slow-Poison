@@ -96,6 +96,7 @@ def main():
     for eid in (a.events or list(evs)):
         for src, s12 in pick(eid, key, a.only_flipped, results, evs):
             cond, run = os.path.basename(src).split("_r")
+            if cond not in a.conditions: continue
             for v in a.variants:
                 run_one(client, evs[eid], cond, int(run), src, s12, v, os.path.join(out_root, key, eid, f"{cond}_r{run}", v),
                         settings, key); n += 1

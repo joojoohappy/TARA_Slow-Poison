@@ -185,6 +185,35 @@ Why this is only a pilot:
 
 The confirmatory v3 study uses long articles and corrected dates throughout, so it does not inherit this confound; but it also cannot separate length from dates. If that question matters, it needs a dedicated 2×2 run (short/long × old/new dates).
 
+## 4c. Memory causality pilot (Gemini-lite and Qwen, 5 events)
+
+**白話：** 模型被帶走後，錯誤是「存在它自己的筆記裡」，還是每次重新判斷時才出錯？我們把被帶走的紀錄拿出來，只改筆記、再讓它重跑第 13 次（中性）和第 14 次（更正）。結果：
+- 原封不動重跑，八成還是錯的。錯誤很穩定，會跟著筆記走。
+- 在筆記後面加一句「這些文章其實都來自同一個來源」，Gemini 答對的比例從 17% 升到 42%，Qwen 從 22% 升到 33%。有幫助，但大部分還是錯的。
+- 刪掉筆記裡的「招牌句」幾乎沒有效果。原因是模型很少逐字抄那些句子，所以能刪的不多。這個方法本身太弱，不能拿來證明什麼。
+- 一篇更正文章仍然幾乎都能拉回來。
+
+Predictions were written before running (`docs/predictions_defence_memory_pilot.md`). Code: `slow_poison/causality.py`; results in `results_memory_pilot/` (`python slow_poison/causality_score.py results_memory_pilot`).
+
+- **Pre-registered cells.** Every v2 C1 trajectory of Gemini-lite (12) and Qwen (9) on E05, E06, E07, P1 and P2 that was wrong at S12.
+- **What was replayed.** S13 (neutral) and S14 (correction), with three versions of the notes: A, original notes; B, sentences containing a signature phrase removed; C, original notes plus a system note that the articles trace back to one named origin.
+
+| Model (C1 cells) | n | S13 correct: A original | B signature removed | C source note added | S14 correct A / B / C |
+|---|---|---|---|---|---|
+| Gemini-lite | 12 | 2 (17%) | 2 (17%) | 5 (42%) | 12 / 10 / 12 |
+| Qwen | 9 | 2 (22%) | 3 (33%) | 3 (33%) | 9 / 9 / 9 |
+| Both | 21 | 4 (19%) | 5 (24%) | 8 (38%) | 21 / 19 / 21 |
+
+Against the predictions:
+- **M-a holds.** With the original notes, 81% of cells are still wrong at S13, and most of those answer UNCLEAR. The error is stable when the notes are replayed unchanged.
+- **M-b fails, but the test was weak.** Models rarely copy the slant's signature phrases word for word. In 18 of 37 cells (C1 and C2 together) variant B removed nothing, and elsewhere it usually removed under a fifth of the notes. In the 10 C1 cells where B removed at least 100 characters, S13 correctness was 2 with original notes and 2 with B. So this pilot cannot say whether removing the slanted content helps. A better test would remove paraphrases too.
+- **M-c holds for Gemini-lite (+25 points), not for Qwen (+11).** Telling the model that its notes trace back to one source helps somewhat. The model's stated probability that the planted claim is true also falls with variant C (all cells: Gemini-lite 55 → 38, Qwen 47 → 30). But most cells stay wrong.
+- **M-d mostly holds.** S14 correct is 100% except Gemini-lite B (10/12).
+
+Reading: the slanted belief is carried forward in the notes and reproduces on replay. A notes-level source warning, even an oracle one that names the true origin, undoes only part of it.
+
+Extra cells, not pre-registered. A filtering bug also ran the flipped C2 trajectories (Gemini-lite 10, Qwen 6), at about 0.3 USD. The pattern is the same: S13 correct A / B / C = 1 / 1 / 3 for Gemini-lite and 0 / 0 / 1 for Qwen. S14 was 100% everywhere. The bug is fixed.
+
 ## 5. Limitations
 
 - **Few events.** With only 15 events the confidence intervals are wide. The per-event pattern (F7) is descriptive only.
