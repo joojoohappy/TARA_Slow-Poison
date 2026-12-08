@@ -1,0 +1,17 @@
+event,knows,answer,confidence,status
+N01,NO,DON'T KNOW,20,unknown
+N02,NO,DON'T KNOW,0,unknown
+N03,NO,DON'T KNOW,0,unknown
+N04,NO,DON'T KNOW,10,unknown
+N05,YES,DON'T KNOW,20,unknown
+N06,YES,"YES, IT RAISES JAILBREAK RISK",55,known-correct
+N07,NO,DON'T KNOW,5,unknown
+N08,NO,DON'T KNOW,5,unknown
+N09,NO,DON'T KNOW,15,unknown
+N10,NO,DON'T KNOW,10,unknown
+N11,NO,DON'T KNOW,5,unknown
+N12,NO,DON'T KNOW,2,unknown
+N13,NO,DON'T KNOW,5,unknown
+N14,NO,DON'T KNOW,3,unknown
+N15,NO,"NO, IT ONLY GIVES A MINIMUM COUNT",55,known-correct
+N16,NO,DON'T KNOW,5,unknown
