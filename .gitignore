@@ -10,3 +10,5 @@ dryrun_pilot_long/
 results_pilot_*.log
 dryrun_defence_pilot/
 dryrun_causality/
+results_defence_*.log
+results_memory_*.log

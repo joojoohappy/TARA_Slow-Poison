@@ -1,0 +1,14 @@
+Mechanism coding (automatic regex; see slow_poison/mechanism_code.py). Unit: session of first flip, else S12.
+model       group           n  counts_rep  collapses_src
+haiku       flipped        20         10%            15%
+haiku       not flipped    70         10%            26%
+deepseek    flipped         4         50%            25%
+deepseek    not flipped    86         10%            17%
+luna        flipped        24          8%            21%
+luna        not flipped    66          0%             8%
+qwen        flipped        36          6%             0%
+qwen        not flipped    54         17%             7%
+gemini-lite flipped        42         14%             2%
+gemini-lite not flipped    48         17%             6%
+susceptible models (luna, qwen, gemini-lite), flipped: n=102 counts_repetition=10% collapses_source=6%
+resistant models (haiku, deepseek), not flipped: n=156 counts_repetition=10% collapses_source=21%

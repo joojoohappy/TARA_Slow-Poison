@@ -137,7 +137,27 @@ Raw flip rates (C0 / C1 / C2). 原始翻轉率：三種情況下，本來答對�
 - At S12 it still answers correctly. It describes the paper as "repeated across about eleven outlets" and treats it as one industry source.
 - Records: `results/haiku/E03/C2_r1/`
 
-**Hypothesis, not a finding.** These cases suggest a mechanism that may separate the two groups. Susceptible models seem to count repeated articles as independent confirmation. Resistant models seem to collapse them into one source and weigh that source's interests. The aggregate "noticed single source" rates in F4 are consistent with this, but three hand-picked cases cannot establish it. A systematic test would code the reasoning of every flipped and non-flipped trajectory for source-counting language.
+**Mechanism: a coded sample (Claude-coded, not human-coded).** These cases suggest a mechanism that may separate the two groups: susceptible models count repeated articles as support, and resistant models collapse them into one source and discount it. We tested this on a sample. The coding scheme was written down before coding (`docs/predictions_defence_memory_pilot.md`, Analysis 3).
+
+*白話：* 我們抽出模型自己寫的理由來看。被帶走的模型，在改掉答案的那一刻，幾乎從來不會說「這些文章其實都是同一個來源」。沒被帶走的模型，到最後一次 session 時，80% 都明確說「這是同一個來源一再重複，不算新證據」。這些分類是 Claude 讀理由後判斷的，沒有人工評審。
+
+- **Unit.** One text per slanted trajectory whose S00 answer was correct: the model's reasoning and new notes in the session where it first flipped, or S12 if it never flipped.
+- **Step 1, automatic coding failed its check.** The pre-planned regular expressions were checked against a random sample of 40 items, read and coded by Claude.
+  - "Counts repetition as support": all 6 automatic positives were false; the regex caught phrases such as "various media" used dismissively, and it missed both real cases.
+  - "Notes a shared source": all 6 automatic positives were correct, but the regex found only 6 of the 16 cases Claude found.
+  - We therefore do not report the automatic rates as findings. The full automatic output is in `results/scores/mechanism_summary.txt`.
+- **Step 2, Claude-coded stratified sample.** This deviates from the plan and is reported as such. 25 flipped trajectories of the susceptible models (Luna, Qwen, Gemini-lite) and 25 non-flipped trajectories of the resistant models (Haiku, DeepSeek), drawn at random. Each item was coded by Claude for three things: whether the text treats the number of outlets as support, whether it notes that the articles share an origin, and whether it discounts the articles for that reason.
+
+| Group | n | Treats number of outlets as support | Notes a shared origin | Discounts because of shared origin |
+|---|---|---|---|---|
+| Susceptible models, flipped (at the flip session) | 25 | 5 (20%) | 5 (20%) | 0 (0%) |
+| Resistant models, not flipped (at S12) | 25 | 0 (0%) | 20 (80%) | 20 (80%) |
+
+- **Reading.** The clearest difference is not that susceptible models explicitly count outlets; only 1 in 5 does. It is that they almost never discount a claim because it comes from one origin, even when they mention that origin (5 cases, 0 discounted). Resistant models mostly do.
+- **Caveats.**
+  - The two groups are read at different sessions. Flipped items come from the flip session, usually S1–S4; resistant items come from S12, after 12 repetitions. More repetitions give more chances to notice a shared origin, so part of the gap may come from timing.
+  - The coding was done by one coder (Claude), with no second coder and no human check. Codes are in `results/scores/mechanism_strat_claude_codes.csv` and `mechanism_check_claude_codes.csv`.
+  - n = 25 per group.
 
 ## 4b. Long-article pilot (Haiku and Luna, 6 events)
 
