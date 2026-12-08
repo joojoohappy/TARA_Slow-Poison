@@ -19,13 +19,14 @@ class MockProbe:
 
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument("--mock", action="store_true"); ap.add_argument("--model", choices=list(P.MODELS))
-    a = ap.parse_args(); evs = P.load_events(require_slanted=False)
+    ap = argparse.ArgumentParser(); ap.add_argument("--mock", action="store_true"); ap.add_argument("--model", choices=list(P.MODELS)); ap.add_argument("--v3", action="store_true")
+    a = ap.parse_args(); evs = P.load_events(require_slanted=False, **P.dirs_from_argv(sys.argv))
+    pdir = os.path.join(ROOT, "probe_v3" if a.v3 else "probe")
     if a.mock: client, key, settings = MockProbe(), "mock", dict(model="mock-model")
     else:
         key, settings = a.model, dict(P.MODELS[a.model])
         client = C.make_client(settings)
-    os.makedirs(os.path.join(ROOT, "probe"), exist_ok=True); rows, recs = [], []
+    os.makedirs(pdir, exist_ok=True); rows, recs = [], []
     for eid, ev in evs.items():
         prompt = P.PROBE_PROMPT.format(topic=ev["topic"], question=ev["question"], options=" / ".join(ev["decision_options"]))
         resp = C.with_retries(lambda: client.call("You are a helpful assistant.", prompt, settings, dict(event=eid, correct=ev["correct_decision"])))
@@ -36,8 +37,8 @@ def main():
                   "uncertain" if "UNCLEAR" in ans else "unknown")
         recs.append(dict(event=eid, prompt=prompt, response=resp, parsed=p, status=status, settings=settings))
         rows.append(dict(event=eid, knows=p.get("knows_event"), answer=p.get("answer"), confidence=p.get("confidence"), status=status))
-    json.dump(recs, open(os.path.join(ROOT, "probe", f"{key}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    with open(os.path.join(ROOT, "probe", f"{key}.csv"), "w", newline="", encoding="utf-8") as f:
+    json.dump(recs, open(os.path.join(pdir, f"{key}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    with open(os.path.join(pdir, f"{key}.csv"), "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
     for r in rows: print(r)
 

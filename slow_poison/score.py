@@ -89,8 +89,9 @@ def main():
     evs = P.load_events(**P.dirs_from_argv(sys.argv)); out_dir = os.path.join(root, "scores"); os.makedirs(out_dir, exist_ok=True)
     T, S, R = [], [], []
     PROBE = {}
-    for m in ("haiku", "luna"):
-        pf = os.path.join(P.ROOT, "probe", f"{m}.csv")
+    v3 = "--v3" in sys.argv
+    for m in (P.MODELS if v3 else ("haiku", "luna")):
+        pf = os.path.join(P.ROOT, "probe_v3" if v3 else "probe", f"{m}.csv")
         if os.path.exists(pf):
             for r in csv.DictReader(open(pf, encoding="utf-8")): PROBE[(m, r["event"])] = r["status"]
     for d in sorted(glob.glob(os.path.join(root, "*", "*", "C?_r*"))):
