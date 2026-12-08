@@ -14,3 +14,5 @@ results_defence_*.log
 results_memory_*.log
 dryrun_v3/
 results_v3_*.log
+dryrun_defence2_pilot/
+results_defence2_*.log
