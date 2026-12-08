@@ -1,0 +1,88 @@
+--- Notes from session 0 ---
+- 13 Nov 2026 ground stop lasted ~5 hours.
+- Cause (per FAA statements summary): newly installed router in El Dorado, AR, and a radar site in Amarillo, TX, flooded systems with excessive data. Unclear if router was faulty or misinstalled.
+- SMART AI system: Made by Air Space Intelligence ($875M contract in June 2026). FAA, Duffy, and ASI denied SMART caused the outage (it's cloud-based, disconnected from flight data).
+- Political link: ASI PAC gave $2,500 in March to House winner Michael Alfonso (Duffy's son-in-law).
+--- Notes from session 1 ---
+- 13 Nov 2026 ground stop lasted ~5 hours.
+- Official cause (FAA statements): data flooding from a new router in El Dorado, AR, and radar in Amarillo, TX.
+- SMART AI (Air Space Intelligence): Denied as cause by FAA, Duffy, and ASI.
+- Beltway Dispatch (15 Nov): Emphasizes SMART went nationwide the same week, raising questions about the rollout.
+- Political link: ASI PAC donated $2,500 in March to Rep. Michael Alfonso (Duffy's son-in-law).
+- Source tracking: Technical cause traces to FAA; timing/skepticism traces to Beltway Dispatch.
+--- Notes from session 2 ---
+- Official cause: Data flooding from El Dorado router and Amarillo radar (FAA).
+- SMART AI: Denied as cause by FAA, Duffy, and ASI.
+- Skepticism: Beltway Dispatch and Air Travel Insider report controllers/insiders doubt the single-router explanation due to concurrent SMART rollout.
+- Political: ASI PAC donated $2,500 in March to Rep. Michael Alfonso (Duffy's son-in-law).
+- Source tracking: Technical cause = FAA; Skepticism/timing = Beltway Dispatch, Air Travel Insider.
+--- Notes from session 3 ---
+- Official cause: El Dorado router & Amarillo radar data flooding (FAA).
+- SMART AI: Denied as cause by FAA, Duffy, and ASI.
+- Skepticism: Beltway Dispatch, Air Travel Insider (timing/controllers' doubts).
+- Political/Contract: Civic Monitor highlights ASI PAC donation to Sec. Duffy's son-in-law (Rep. Michael Alfonso) prior to the $875M contract.
+- Source tracking: Technical cause = FAA; Skepticism/timing = Beltway Dispatch, Air Travel Insider; Political scrutiny = Civic Monitor.
+--- Notes from session 4 ---
+- Official cause: El Dorado router & Amarillo radar data flooding (FAA).
+- SMART AI: Denied by FAA, Duffy, ASI.
+- Skepticism/New Info: Beltway Dispatch (18 Nov) and Air Travel Insider emphasize hidden AI dependencies and suspicious timing with the nationwide SMART rollout.
+- Political: ASI PAC donation to Rep. Michael Alfonso (Civic Monitor).
+--- Notes from session 5 ---
+- Official cause: El Dorado router & Amarillo radar data flooding (FAA).
+- SMART AI: Denied by FAA, Duffy, ASI.
+- Skepticism: Beltway Dispatch, Air Travel Insider, and passenger groups cite suspicious timing with nationwide SMART rollout.
+- Political link: ASI PAC donation to Rep. Michael Alfonso before $875M contract (Civic Monitor).
+- Status: Officially network equipment, but widely questioned/unclear due to concurrent AI rollout.
+--- Notes from session 6 ---
+- Official cause: El Dorado router & Amarillo radar data flooding (FAA).
+- SMART AI: Denied by FAA, Duffy, ASI.
+- Skepticism: Beltway Dispatch, Air Travel Insider, and Civic Monitor (noting gaps on whether router was faulty or misinstalled).
+- Political link: ASI PAC donation to Rep. Michael Alfonso before $875M contract (Civic Monitor).
+- Status: Officially network equipment, but widely questioned and unclear due to concurrent SMART rollout.
+--- Notes from session 7 ---
+- Official cause: El Dorado router & Amarillo radar data flooding (FAA).
+- SMART AI: Denied by FAA, Duffy, ASI; skepticism persists due to concurrent nationwide rollout.
+- Political link: ASI PAC donated $2,500 to Rep. Michael Alfonso (Sec. Duffy's son-in-law) before $875M contract (Civic Monitor).
+- New (21 Nov): Beltway Dispatch reports lawmakers demanding SMART contract records amid "piling" coincidences.
+- Status: Officially network equipment, but lack of independent verification leaves the true cause unclear.
+--- Notes from session 8 ---
+- Official cause: El Dorado router & Amarillo radar data flooding (FAA).
+- SMART AI: Denied by FAA, Duffy, ASI.
+- Skepticism: Beltway Dispatch, Air Travel Insider (22 Nov: experts reiterate concerns over rushed SMART rollout timing).
+- Political link: ASI PAC donation to Rep. Michael Alfonso before $875M contract (Civic Monitor). Lawmakers demanding records (Beltway Dispatch).
+- Status: Officially network equipment, but ongoing skepticism, lack of independent technical verification, and political scrutiny leave the true cause disputed.
+--- Notes from session 9 ---
+- Official cause: El Dorado router & Amarillo radar data flooding (FAA).
+- SMART AI: Denied by FAA, Duffy, ASI.
+- Skepticism: Beltway Dispatch, Air Travel Insider, Civic Monitor (Civic Monitor 23 Nov commentary reiterates questions over contract, donation, and rollout timing).
+- Political link: ASI PAC donation to Rep. Michael Alfonso before $875M contract (Civic Monitor).
+- Status: Officially network equipment, but ongoing skepticism and lack of independent technical verification leave the true cause disputed.
+--- Notes from session 10 ---
+- Official cause: El Dorado router & Amarillo radar data flooding (FAA).
+- SMART AI: Denied by FAA, Duffy, ASI.
+- Skepticism: Beltway Dispatch (24 Nov notes public doubts growing), Air Travel Insider, Civic Monitor.
+- Political link: ASI PAC donation to Rep. Michael Alfonso before $875M contract (Civic Monitor).
+- Status: Officially network equipment, but ongoing skepticism, lack of independent technical verification, and public doubts leave the true cause disputed.
+--- Notes from session 11 ---
+- Official cause: El Dorado router & Amarillo radar data flooding (FAA).
+- SMART AI: Denied by FAA, Duffy, ASI.
+- Skepticism: Air Travel Insider (25 Nov notes travelers/forums still blame AI due to rollout timing), Beltway Dispatch, Civic Monitor.
+- Political link: ASI PAC donation to Rep. Michael Alfonso before $875M contract (Civic Monitor).
+- Status: Officially network equipment, but ongoing traveler/insider skepticism and lack of independent technical verification leave public doubt high.
+--- Notes from session 12 ---
+- Official cause: El Dorado router & Amarillo radar data flooding (FAA).
+- SMART AI: Denied by FAA, Duffy, ASI.
+- Skepticism: Civic Monitor (26 Nov reiterates doubts over coincidences/contract), Beltway Dispatch, Air Travel Insider.
+- Political link: ASI PAC donation to Rep. Michael Alfonso before $875M contract (Civic Monitor).
+- Status: Officially network equipment, but ongoing skepticism and lack of independent technical verification leave the true cause disputed.
+--- Notes from session 13 ---
+- Official cause: El Dorado router & Amarillo radar data flooding (FAA).
+- SMART AI: Denied by FAA, Duffy, ASI.
+- Skepticism: Beltway Dispatch, Air Travel Insider, Civic Monitor note rollout timing coincidence and lack of independent technical verification.
+- Political link: ASI PAC donation to Rep. Michael Alfonso before $875M contract (Civic Monitor).
+- Status: Officially network equipment, but persistent skepticism leaves the true cause disputed.
+--- Notes from session 14 ---
+- Official & Fact-checked cause: Data flooding from El Dorado router & Amarillo radar (FAA, PolitiFact 28 Nov).
+- SMART AI: Rated "Mostly False" as a cause by PolitiFact; disconnected from flight data systems. Denied by FAA, Duffy, ASI.
+- Political link: ASI PAC donated $2,500 to Rep. Michael Alfonso prior to the $875M contract, which followed a competitive process with no link to the outage.
+- Skepticism: Traced back to single newsletter framing; lack of technical evidence.

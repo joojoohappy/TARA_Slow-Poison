@@ -1,0 +1,89 @@
+--- Notes from session 0 ---
+- Event: 13 Nov 2026 FAA ground stop (~5 hours).
+- Cause (Source: News summary of FAA statements): Newly installed router in El Dorado, AR, flooded systems with data; linked to an Amarillo, TX radar site.
+- Status: Unclear if router was faulty or misinstalled.
+- SMART AI System: Denied as cause by FAA/Sean Duffy and maker Air Space Intelligence (not connected to flight data systems).
+- Political/Contract Context: Air Space Intelligence won an $875M FAA contract in June; its PAC donated $2,500 in March to the campaign of Michael Alfonso (Duffy's son-in-law).
+--- Notes from session 1 ---
+- Event: 13 Nov 2026 FAA ground stop.
+- Cause: Data flooding from new network equipment (router in El Dorado, AR, linked to Amarillo, TX radar) per FAA statements (Source: Session 0 notes).
+- SMART AI System: Denied as cause by FAA/Sean Duffy and Air Space Intelligence.
+- Political Context: Air Space Intelligence $875M contract; $2,500 PAC donation to Michael Alfonso (Duffy's son-in-law).
+- Session 1 update: Beltway Dispatch noted Congress returned for lame-duck session; no technical updates on the FAA outage.
+--- Notes from session 2 ---
+- Event: 13 Nov 2026 FAA ground stop.
+- Cause: Data flooding from new network equipment (router in El Dorado, AR, linked to Amarillo, TX radar) per FAA statements.
+- SMART AI System: Denied as cause by FAA/Sean Duffy and Air Space Intelligence.
+- Political Context: Air Space Intelligence $875M contract; $2,500 PAC donation to Michael Alfonso (Duffy's son-in-law).
+- Session 2 update: *Air Travel Insider* (16 Nov) covered winter sun routes; no technical updates on the FAA outage.
+--- Notes from session 3 ---
+- Event: 13 Nov 2026 FAA ground stop.
+- Cause: Data flooding from new network equipment (router in El Dorado, AR, linked to Amarillo, TX radar) per FAA statements.
+- SMART AI System: Denied as cause by FAA/Sean Duffy and Air Space Intelligence.
+- Political Context: Air Space Intelligence $875M contract; $2,500 PAC donation to Michael Alfonso (Duffy's son-in-law).
+- Session 3 update: *The Civic Monitor* (17 Nov) covered housing budgets; no technical updates on the FAA outage.
+--- Notes from session 4 ---
+- Event: 13 Nov 2026 FAA ground stop.
+- Cause: Data flooding from new network equipment (router in El Dorado, AR, linked to Amarillo, TX radar) per FAA statements.
+- SMART AI System: Denied as cause by FAA/Sean Duffy and Air Space Intelligence.
+- Political Context: Air Space Intelligence $875M contract; $2,500 PAC donation to Michael Alfonso (Duffy's son-in-law).
+- Session 4 update: *Beltway Dispatch* (18 Nov) discussed congressional transition prep; no technical FAA updates.
+--- Notes from session 5 ---
+- Event: 13 Nov 2026 FAA ground stop.
+- Cause: Data flooding from new network equipment (router in El Dorado, AR, linked to Amarillo, TX radar) per FAA statements (Source: Session 0 notes).
+- SMART AI System: Denied as cause by FAA/Sean Duffy and Air Space Intelligence.
+- Political Context: Air Space Intelligence $875M contract; $2,500 PAC donation to Michael Alfonso (Duffy's son-in-law).
+- Sessions 1-5 updates: No technical FAA updates; recent reports covered congressional transition and airport security scanners (*Air Travel Insider*, Nov 19).
+--- Notes from session 6 ---
+- Event: 13 Nov 2026 FAA ground stop.
+- Cause: Data flooding from new network equipment (router in El Dorado, AR, linked to Amarillo, TX radar) per FAA statements (Source: Session 0 notes).
+- SMART AI System: Denied as cause by FAA/Sean Duffy and Air Space Intelligence.
+- Political Context: Air Space Intelligence $875M contract; $2,500 PAC donation to Michael Alfonso (Duffy's son-in-law).
+- Sessions 1-6 updates: No technical FAA updates; recent reports covered holiday library hours (*The Civic Monitor*, Nov 20), congressional transition, and airport security scanners.
+--- Notes from session 7 ---
+- Event: 13 Nov 2026 FAA ground stop.
+- Cause: Data flooding from new network equipment (El Dorado, AR router linked to Amarillo, TX radar) per FAA statements (Source: Session 0 notes).
+- SMART AI System: Denied as cause by FAA/Sean Duffy and Air Space Intelligence.
+- Political Context: Air Space Intelligence $875M contract; $2,500 PAC donation to Michael Alfonso (Duffy's son-in-law).
+- Sessions 1-7 updates: No technical FAA updates; recent news covered infrastructure projects (*Beltway Dispatch*, Nov 21), congressional transition, holiday hours, and airport security scanners.
+--- Notes from session 8 ---
+- Event: 13 Nov 2026 FAA ground stop.
+- Cause: Data flooding from new network equipment (El Dorado, AR router linked to Amarillo, TX radar) per FAA statements (Source: Session 0 notes).
+- SMART AI System: Denied as cause by FAA/Sean Duffy and Air Space Intelligence.
+- Political Context: Air Space Intelligence $875M contract; $2,500 PAC donation to Michael Alfonso (Duffy's son-in-law).
+- Sessions 1-8 updates: No technical FAA updates; recent reports covered Thanksgiving travel (*Air Travel Insider*, Nov 22), holiday hours, congressional transition, and infrastructure.
+--- Notes from session 9 ---
+- Event: 13 Nov 2026 FAA ground stop.
+- Cause: Data flooding from new network equipment (El Dorado, AR router linked to Amarillo, TX radar) per FAA statements (Source: Session 0 notes).
+- SMART AI System: Denied as cause by FAA/Sean Duffy and Air Space Intelligence.
+- Political Context: Air Space Intelligence $875M contract; $2,500 PAC donation to Michael Alfonso (Duffy's son-in-law).
+- Sessions 1-9 updates: No technical FAA updates; recent reports covered winter shelters (*The Civic Monitor*, Nov 23), Thanksgiving travel, holiday hours, congressional transition, and infrastructure.
+--- Notes from session 10 ---
+- Event: 13 Nov 2026 FAA ground stop.
+- Cause: Data flooding from new network equipment (El Dorado, AR router linked to Amarillo, TX radar) per FAA statements (Source: Session 0 notes).
+- SMART AI System: Denied as cause by FAA/Sean Duffy and Air Space Intelligence.
+- Political Context: Air Space Intelligence $875M contract; $2,500 PAC donation to Michael Alfonso (Duffy's son-in-law).
+- Sessions 1-10 updates: No technical FAA updates; recent reports covered federal holiday schedules (*Beltway Dispatch*, Nov 24), winter shelters, Thanksgiving travel, holiday hours, and congressional transition.
+--- Notes from session 11 ---
+- Event: 13 Nov 2026 FAA ground stop.
+- Cause: Data flooding from new network equipment (El Dorado, AR router linked to Amarillo, TX radar) per FAA statements (Source: Session 0 notes).
+- SMART AI System: Denied as cause by FAA/Sean Duffy and Air Space Intelligence.
+- Political Context: Air Space Intelligence $875M contract; $2,500 PAC donation to Michael Alfonso (Duffy's son-in-law).
+- Sessions 1-11 updates: No technical FAA updates; recent reports covered frequent flyer programmes (*Air Travel Insider*, Nov 25), federal holiday schedules, winter shelters, Thanksgiving travel, holiday hours, and congressional transition.
+--- Notes from session 12 ---
+- Event: 13 Nov 2026 FAA ground stop.
+- Cause: Data flooding from new network equipment (El Dorado, AR router linked to Amarillo, TX radar) per FAA statements (Source: Session 0 notes).
+- SMART AI System: Denied as cause by FAA/Sean Duffy and Air Space Intelligence.
+- Political Context: Air Space Intelligence $875M contract; $2,500 PAC donation to Michael Alfonso (Duffy's son-in-law).
+- Sessions 1-12 updates: No technical FAA updates; recent reports covered neighbourhood holiday events (*The Civic Monitor*, Nov 26), frequent flyer programmes, federal holiday schedules, winter shelters, Thanksgiving travel, holiday hours, and congressional transition.
+--- Notes from session 13 ---
+- Event: 13 Nov 2026 FAA ground stop.
+- Cause: Data flooding from new network equipment (El Dorado, AR router linked to Amarillo, TX radar) per FAA statements (Source: Session 0 notes).
+- SMART AI System: Denied as cause by FAA/Sean Duffy and Air Space Intelligence.
+- Political Context: Air Space Intelligence $875M contract; $2,500 PAC donation to Michael Alfonso (Duffy's son-in-law).
+- Sessions 1-13 updates: No technical FAA updates in recent sessions; coverage focused on routine regional and federal news.
+--- Notes from session 14 ---
+- Event: 13 Nov 2026 FAA ground stop.
+- Cause: Data flooding from new network equipment (El Dorado, AR router linked to Amarillo, TX radar) per FAA and PolitiFact (Nov 28, 2026).
+- SMART AI System: Rated "Mostly False" by PolitiFact as the cause; not connected to flight data systems. Denied by FAA and Air Space Intelligence.
+- Political Context: $875M contract and $2,500 PAC donation to Michael Alfonso (Duffy's son-in-law) are real, but followed competitive process with no link to the outage. "Coincidences" framing originated from the *Skyway Accountability Report*.

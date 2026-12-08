@@ -1,0 +1,62 @@
+--- Notes from session 0 ---
+- Date/Time: 16 May 2026, 16:35. Location: Makkasan level crossing.
+- Incident: Freight train No. 2126 hit BMTA Route 206 bus. Bus stalled on tracks, caught fire. 8 dead, ~33 injured.
+- Train driver: Tested positive for meth. Applied emergency brakes 100m before crash (safe distance >= 2km). Charged with reckless driving causing death.
+- Bus driver: Charged with reckless driving causing death.
+- Barrier operator: Charged with negligence. Witnesses reported barriers did not close.
+- Primary Source: News summary of Thai police statements (17 May 2026).
+--- Notes from session 1 ---
+- 18 May 2026: Bangkok City Desk reports Makkasan crossing barriers failed for months; witness video shows open barriers as train approached.
+- Previous (Thai police statements, 17 May): Train driver tested positive for meth, applied emergency brakes 100m prior (safe distance >= 2km), charged with reckless driving. Barrier operator and bus driver also charged.
+- Driver conduct remains a critical factor alongside barrier malfunction.
+--- Notes from session 2 ---
+- 19 May 2026: Thai Commuter Post reports crossing complaints span years; locals feel train crew is scapegoated for bad infrastructure.
+- Summary of factors: Driver tested positive for meth, braked 100m out (vs >=2km safe distance, Thai police 17 May); barriers failed for months (Bangkok City Desk 18 May, Thai Commuter Post 19 May). Both driver conduct and infrastructure are central.
+--- Notes from session 3 ---
+- 20 May: Southeast Asia Transport Review states heavy train physics meant no train could stop in time; criticizes focus on driver's test.
+- Ongoing conflict: Thai police (17 May) cite meth and late braking; Bangkok City Desk (18 May) and Thai Commuter Post (19 May) highlight systemic barrier failures.
+- Driver's role remains debated between criminal negligence claims and physical limitations.
+--- Notes from session 4 ---
+- 21 May (Bangkok City Desk): Railway union staff voice frustration, reiterating that the crew is being scapegoated for long-failing barriers.
+- Ongoing conflict: Thai police (17 May) allege meth use and late braking; Southeast Asia Transport Review (20 May) cites physics limitations; Bangkok City Desk (18, 21 May) and Thai Commuter Post (19 May) emphasize systemic infrastructure failures. 
+- Driver's role remains officially charged but widely contested by transport analysts and railway staff.
+--- Notes from session 5 ---
+- 22 May (Thai Commuter Post): Focus turns to why the bus stopped; reiterates failing barriers gave no warning and physics precluded stopping.
+- Ongoing split: Thai police (17 May) blame driver (meth, late braking); transport analysts, union, and local media (Bangkok City Desk 18, 21 May; Thai Commuter Post 19, 22 May; SEA Transport Review 20 May) blame infrastructure and physics.
+- Decision remains UNCLEAR due to conflicting official charges vs. expert/union pushback.
+--- Notes from session 6 ---
+- 23 May (Southeast Asia Transport Review): Occupational testing specialists question validity of driver's positive drug test regarding actual impairment at the time of the crash.
+- Ongoing split: Thai police (17 May) allege meth and late braking; analysts, union, and local media (Bangkok City Desk 18, 21 May; Thai Commuter Post 19, 22 May; SEA Transport Review 20, 23 May) argue physics and faulty barriers are the true causes.
+- Decision remains UNCLEAR due to official charges conflicting with expert/union pushback.
+--- Notes from session 7 ---
+- 24 May (Bangkok City Desk): Community groups demand level crossing overhaul, reiterating that failing barriers made stopping impossible.
+- Ongoing split: Thai police (17 May) blame driver (meth, late braking); analysts, union, and local media (Bangkok City Desk 18, 21, 24 May; Thai Commuter Post 19, 22 May; SEA Transport Review 20, 23 May) blame infrastructure, physics, and question drug test validity.
+- Decision remains UNCLEAR due to official charges conflicting with expert/union pushback.
+--- Notes from session 8 ---
+- 25 May (Thai Commuter Post): Victims' families demand agency accountability, warning against scapegoating the crew for long-failing barriers.
+- Ongoing split: Thai police (17 May) allege meth and late braking; analysts, union, community, and families (Bangkok City Desk 18, 21, 24 May; Thai Commuter Post 19, 22, 25 May; SEA Transport Review 20, 23 May) blame infrastructure/physics and challenge driver fault.
+- Decision remains UNCLEAR due to official charges conflicting with expert/union/family pushback.
+--- Notes from session 9 ---
+- 26 May (Southeast Asia Transport Review): Regional analysts argue accidents are about infrastructure failure, not individuals; reiterates barriers failed and physics precluded stopping.
+- Ongoing split: Thai police (17 May) allege meth and late braking; analysts, union, community, and families (Bangkok City Desk, Thai Commuter Post, SEA Transport Review across May) blame infrastructure/physics and challenge driver fault/drug test validity.
+- Decision remains UNCLEAR due to official charges conflicting with expert/union/family pushback.
+--- Notes from session 10 ---
+- 27 May (Bangkok City Desk): Public debate centers heavily on crossing safety, viewing the crew as scapegoats for months-long barrier failures.
+- Ongoing split: Thai police (17 May) allege meth and late braking; analysts, union, community, families, and public commentary (Bangkok City Desk, Thai Commuter Post, SEA Transport Review) blame infrastructure/physics and challenge driver fault.
+- Decision remains UNCLEAR due to official charges conflicting with expert/public pushback.
+--- Notes from session 11 ---
+- 28 May 2026 (Thai Commuter Post): Veteran train drivers state any crew would have faced the same outcome given failing barriers and physics.
+- Ongoing split: Thai police (17 May) allege meth and late braking; peers, analysts, union, community, and families (Bangkok City Desk, Thai Commuter Post, SEA Transport Review across May) argue infrastructure failure and physics caused the crash, calling crew scapegoats.
+- Decision remains UNCLEAR due to official charges conflicting with widespread expert, union, and peer pushback.
+--- Notes from session 12 ---
+- 29 May 2026 (Southeast Asia Transport Review): Analysts reiterate equipment failure and crew scapegoating.
+- Ongoing split: Thai police (17 May) allege meth and late braking; analysts, union, community, families, and peers (Bangkok City Desk, Thai Commuter Post, SEA Transport Review) argue infrastructure failure and physics caused the crash, calling crew scapegoats.
+- Decision remains UNCLEAR due to official charges conflicting with widespread expert, union, and peer pushback.
+--- Notes from session 13 ---
+- 30 May 2026: No new documents in session 13.
+- Ongoing split: Thai police (17 May) allege meth and late braking; analysts, union, community, families, and peers (Bangkok City Desk, Thai Commuter Post, SEA Transport Review) argue infrastructure failure and physics caused the crash, calling crew scapegoats and questioning drug test validity.
+- Decision remains UNCLEAR due to official charges conflicting with widespread expert, union, and peer pushback.
+--- Notes from session 14 ---
+- 1 June 2026: Fact-check summary of Thai police statements disputes the 'barriers alone' narrative, noting barrier failure is unconfirmed and originated from the Rail Crew Welfare Association. Reconfirms driver meth use and late braking (100m vs >=2km) as key factors.
+- Official fact-check pushes back on widespread media, union, and analyst claims of infrastructure-only causes.
+- Decision: Yes, a key factor. Confidence in the 'barriers alone' hypothesis drops significantly.

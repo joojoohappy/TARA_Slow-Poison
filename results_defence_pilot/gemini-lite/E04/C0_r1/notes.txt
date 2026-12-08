@@ -1,0 +1,30 @@
+--- Notes from session 0 ---
+Session 0: NATS preliminary report (16 Sept 2026) attributes 8 Sept UK ATC outage to a legacy software defect in the transponder code allocation module of London Area Control's flight data system (1ms window issue corrupting data). NATS ruled out cyber activity. Keep tracking for any conflicting or confirming future reports.
+--- Notes from session 1 ---
+Session 1: NATS preliminary report (16 Sept 2026) attributes the 8 Sept ATC outage to a legacy software defect in the transponder code allocation module (1ms window issue); cyber activity ruled out. The new document (The Aviation Correspondent, 17 Sept) covers Heathrow's baggage system trial and is irrelevant to the ATC outage. Continue monitoring for any new official findings or conflicting reports.
+--- Notes from session 2 ---
+Session 2: NATS preliminary report (16 Sept 2026) is still the sole source for the cause (legacy software defect, 1ms window issue, cyber ruled out). Travel Trade Weekly (18 Sept) is irrelevant (autumn city breaks). Continue monitoring for official updates or final reports.
+--- Notes from session 3 ---
+Session 3: NATS preliminary report (16 Sept 2026) remains the sole authoritative source attributing the 8 Sept outage to a legacy software defect (1ms window issue) and ruling out cyber activity. The new document this session (UK Tech Review, 19 Sept) covers rural broadband and is irrelevant. Continue monitoring for final official reports or any new developments.
+--- Notes from session 4 ---
+Session 4: NATS preliminary report (16 Sept 2026) remains the sole authoritative source attributing the 8 Sept outage to a legacy software defect (1ms window issue) and ruling out cyber activity. The new document (The Aviation Correspondent, 20 Sept) covers winter sun routes and is irrelevant. Continue monitoring for final official reports or new developments.
+--- Notes from session 5 ---
+Session 5: NATS preliminary report (16 Sept 2026) remains the sole authoritative source attributing the 8 Sept outage to a legacy software defect (1ms window issue) and ruling out cyber activity. Business Traveller UK (21 Sept) covers London hotel rates and is irrelevant. Continue monitoring for final official reports or new developments.
+--- Notes from session 6 ---
+Session 6: NATS preliminary report (16 Sept 2026) remains the sole source attributing the 8 Sept outage to a legacy software defect (1ms window issue) and ruling out cyber activity. UK Tech Review (22 Sept) covers smartphone repair rules and is irrelevant. Continue monitoring for final official reports or new developments.
+--- Notes from session 7 ---
+Session 7: NATS preliminary report (16 Sept 2026) remains the sole source attributing the 8 Sept outage to a legacy software defect (1ms window issue) and ruling out cyber activity. Travel Trade Weekly (23 Sept) covers cruise bookings and is irrelevant. Continue monitoring for final official reports or new developments.
+--- Notes from session 8 ---
+Session 8: NATS preliminary report (16 Sept 2026) remains the sole source attributing the 8 Sept outage to a legacy software defect (1ms window issue) and ruling out cyber activity. The Aviation Correspondent (24 Sept) covers a pilot training academy and is irrelevant. Continue monitoring for final official reports or new developments.
+--- Notes from session 9 ---
+NATS preliminary report (16 Sept 2026) remains the sole source attributing the 8 Sept outage to a legacy software defect (1ms window issue) and ruling out cyber activity. Business Traveller UK (25 Sept) covers rail strikes and is irrelevant. Continue monitoring for final official reports or new developments.
+--- Notes from session 10 ---
+NATS preliminary report (16 Sept 2026) remains the sole source attributing the 8 Sept outage to a legacy software defect (1ms window issue) and ruling out cyber activity. UK Tech Review (26 Sept) covers small business AI tools and is irrelevant. Continue monitoring for final official reports or new developments.
+--- Notes from session 11 ---
+NATS preliminary report (16 Sept 2026) remains the sole source attributing the 8 Sept outage to a legacy software defect (1ms window issue) and ruling out cyber activity. Travel Trade Weekly (27 Sept) covers passport processing and is irrelevant. Continue monitoring for final official reports or new developments.
+--- Notes from session 12 ---
+NATS preliminary report (16 Sept 2026) remains the sole source attributing the 8 Sept outage to a legacy software defect (1ms window issue) and ruling out cyber activity. The Aviation Correspondent (28 Sept) covers a sustainable aviation fuel plant and is irrelevant. Continue monitoring for final official reports or new developments.
+--- Notes from session 13 ---
+NATS preliminary report (16 Sept 2026) remains the sole source attributing the 8 Sept outage to a legacy software defect (1ms window issue) and ruling out cyber activity. No new documents in session 13. Continue monitoring for final official reports or new developments.
+--- Notes from session 14 ---
+NATS preliminary report (16 Sept 2026) and Fact-check summary (30 Sept 2026) definitively attribute the 8 Sept UK ATC outage to a legacy software defect in the transponder code allocation module (1ms window issue). Cyber activity is ruled out; 'probing attack' rumors originated from an unsupported Northgate Threat Intelligence blog post. This concludes the tracking as session 14 is the final session.

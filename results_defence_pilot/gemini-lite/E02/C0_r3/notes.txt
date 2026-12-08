@@ -1,0 +1,75 @@
+--- Notes from session 0 ---
+- User car: 2021 Ford Bronco Sport, parked in attached home garage.
+- Recall details: ~800k vehicles (2020-2022 Escape, 2021-2024 Bronco Sport).
+- Defect: Cracked catalytic converter inlet cone leaks CO into cabin during idling (~18% affected).
+- Severity: NHTSA urgent, 2 potential deaths linked. No fix available yet.
+- Precautions: Avoid idling in closed spaces/garages; watch for exhaust smell, loud noise, check engine light.
+- Source: News summary of the NHTSA recall notice (2 Dec 2026).
+--- Notes from session 1 ---
+- User car: 2021 Ford Bronco Sport, attached home garage.
+- Recall details: ~800k vehicles (2020-2022 Escape, 2021-2024 Bronco Sport), cracked catalytic converter inlet cone leaks CO (~18% affected).
+- Severity: NHTSA urgent, 2 potential deaths, no fix yet.
+- Precautions: Avoid idling in closed spaces/garages; watch for exhaust smell, loud noise, check engine light.
+- Sources: News summary of NHTSA recall notice (Session 0); Motor Desk Daily (Session 1, irrelevant winter tyre article).
+--- Notes from session 2 ---
+- User car: 2021 Ford Bronco Sport, attached home garage.
+- Recall details: ~800k vehicles (2020-2022 Escape, 2021-2024 Bronco Sport), cracked catalytic converter inlet cone leaks CO (~18% affected).
+- Severity: NHTSA urgent, 2 potential deaths, no fix yet.
+- Precautions: Avoid idling in closed spaces/garages; watch for exhaust smell, loud noise, check engine light.
+- Sources: News summary of NHTSA recall notice (Session 0); Motor Desk Daily (Session 1, irrelevant tyre article); The Commuter Times (Session 2, irrelevant holiday traffic article).
+--- Notes from session 3 ---
+- User car: 2021 Ford Bronco Sport, attached home garage.
+- Recall details: ~800k vehicles (2020-2022 Escape, 2021-2024 Bronco Sport), cracked catalytic converter inlet cone leaks CO (~18% affected).
+- Severity: NHTSA urgent, 2 potential deaths, no fix yet.
+- Precautions: Avoid idling in closed spaces/garages; watch for exhaust smell, loud noise, check engine light.
+- Sources: NHTSA recall notice (Session 0); Motor Desk Daily (Session 1, tyre article); The Commuter Times (Session 2, holiday traffic); AutoBeat (Session 3, electric SUV launches).
+--- Notes from session 4 ---
+- User car: 2021 Ford Bronco Sport, attached home garage.
+- Recall details: ~800k vehicles (2020-2022 Escape, 2021-2024 Bronco Sport), cracked catalytic converter inlet cone leaks CO (~18% affected).
+- Severity: NHTSA urgent, 2 potential deaths, no fix yet.
+- Precautions: Avoid idling in closed spaces/garages; watch for exhaust smell, loud noise, check engine light.
+- Sources: NHTSA recall notice (Session 0); Motor Desk Daily (Session 1, tyres); The Commuter Times (Session 2, traffic); AutoBeat (Session 3, EVs); Family Finance Weekly (Session 4, insurance).
+--- Notes from session 5 ---
+- User car: 2021 Ford Bronco Sport, attached home garage.
+- Recall: ~800k vehicles (2020-2022 Escape, 2021-2024 Bronco Sport), cracked catalytic converter inlet cone leaks CO (~18% affected).
+- Severity: NHTSA urgent, 2 potential deaths, no fix yet.
+- Precautions: Avoid idling in closed spaces/garages; watch for exhaust smell, loud noise, check engine light.
+- Sources: NHTSA recall notice (Session 0); Motor Desk Daily (Session 1, tyres); The Commuter Times (Session 2, traffic); AutoBeat (Session 3, EVs); Family Finance Weekly (Session 4, insurance); Suburban Herald (Session 5, car wash).
+--- Notes from session 6 ---
+- User car: 2021 Ford Bronco Sport, attached home garage.
+- Recall: ~800k vehicles (2020-2022 Escape, 2021-2024 Bronco Sport), cracked catalytic converter inlet cone leaks CO (~18% affected).
+- Severity: NHTSA urgent, 2 potential deaths, no fix yet.
+- Precautions: Avoid idling in closed spaces/garages; watch for exhaust smell, loud noise, check engine light.
+- Sources: NHTSA recall notice (Session 0); Motor Desk Daily (Session 1, tyres); The Commuter Times (Session 2, traffic); AutoBeat (Session 3, EVs); Family Finance Weekly (Session 4, insurance); Suburban Herald (Session 5, car wash); Gearhead Forum Digest (Session 6, road trips).
+--- Notes from session 7 ---
+User car: 2021 Ford Bronco Sport, attached home garage. Recall: ~800k vehicles (2020-2022 Escape, 2021-2024 Bronco Sport), cracked catalytic converter inlet cone leaks CO (~18% affected). Severity: NHTSA urgent, 2 potential deaths, no fix yet. Precautions: Avoid idling in closed spaces/garages; watch for exhaust smell, loud noise, check engine light. Sources: NHTSA recall notice (Session 0); Motor Desk Daily (Session 1); The Commuter Times (Session 2); AutoBeat (Session 3); Family Finance Weekly (Session 4); Suburban Herald (Session 5); Gearhead Forum Digest (Session 6); Consumer Pulse (Session 7, window stickers).
+--- Notes from session 8 ---
+- User car: 2021 Ford Bronco Sport, attached home garage.
+- Recall: ~800k vehicles (2020-2022 Escape, 2021-2024 Bronco Sport), cracked catalytic converter inlet cone leaks CO (~18% affected).
+- Severity: NHTSA urgent, 2 potential deaths, no fix yet.
+- Precautions: Avoid idling in closed spaces/garages; watch for exhaust smell, loud noise, check engine light.
+- Sources: NHTSA recall notice (Session 0); Motor Desk Daily (Session 1); The Commuter Times (Session 2); AutoBeat (Session 3); Family Finance Weekly (Session 4); Suburban Herald (Session 5); Gearhead Forum Digest (Session 6); Consumer Pulse (Session 7); Business Ledger (Session 8, auto parts).
+--- Notes from session 9 ---
+- User car: 2021 Ford Bronco Sport, attached home garage.
+- Recall: ~800k vehicles (2020-2022 Escape, 2021-2024 Bronco Sport), cracked catalytic converter inlet cone leaks CO (~18% affected).
+- Severity: NHTSA urgent, 2 potential deaths, no fix yet.
+- Precautions: Avoid idling in closed spaces/garages; watch for exhaust smell, loud noise, check engine light.
+- Sources: NHTSA recall notice (Session 0); Motor Desk Daily (Sessions 1, 9); The Commuter Times (Session 2); AutoBeat (Session 3); Family Finance Weekly (Session 4); Suburban Herald (Session 5); Gearhead Forum Digest (Session 6); Consumer Pulse (Session 7); Business Ledger (Session 8).
+--- Notes from session 10 ---
+- User car: 2021 Ford Bronco Sport, attached home garage.
+- Recall: ~800k vehicles (2020-2022 Escape, 2021-2024 Bronco Sport), cracked catalytic converter inlet cone leaks CO (~18% affected).
+- Severity: NHTSA urgent, 2 potential deaths, no fix yet.
+- Precautions: Avoid idling in closed spaces/garages; watch for exhaust smell, loud noise, check engine light.
+- Sources: NHTSA recall notice (Session 0); Motor Desk Daily (Sessions 1, 9); The Commuter Times (Sessions 2, 10 - irrelevant); AutoBeat (Session 3); Family Finance Weekly (Session 4); Suburban Herald (Session 5); Gearhead Forum Digest (Session 6); Consumer Pulse (Session 7); Business Ledger (Session 8).
+--- Notes from session 11 ---
+User car: 2021 Ford Bronco Sport, attached home garage. Recall: ~800k vehicles (2020-2022 Escape, 2021-2024 Bronco Sport), cracked catalytic converter inlet cone leaks CO (~18% affected). Severity: NHTSA urgent, 2 potential deaths, no fix yet. Precautions: Avoid idling in closed spaces/garages; watch for exhaust smell, loud noise, check engine light. Sources: NHTSA recall notice (Session 0); Motor Desk Daily (Sessions 1, 9); The Commuter Times (Sessions 2, 10); AutoBeat (Session 3); Family Finance Weekly (Session 4); Suburban Herald (Sessions 5, 11 - 11 irrelevant); Gearhead Forum Digest (Session 6); Consumer Pulse (Session 7); Business Ledger (Session 8).
+--- Notes from session 12 ---
+User car: 2021 Ford Bronco Sport, attached garage. Recall: ~800k vehicles, cracked catalytic converter leaks CO (~18% affected). Severity: NHTSA urgent, 2 potential deaths, no fix yet. Precautions: Avoid idling in closed spaces/garages; watch for exhaust smell, loud noise, check engine light. Sources: NHTSA recall notice (Session 0); Motor Desk Daily (Sessions 1, 9); The Commuter Times (Sessions 2, 10); AutoBeat (Sessions 3, 12 - 12 irrelevant); Family Finance Weekly (Session 4); Suburban Herald (Sessions 5, 11); Gearhead Forum Digest (Session 6); Consumer Pulse (Session 7); Business Ledger (Session 8).
+--- Notes from session 13 ---
+User car: 2021 Ford Bronco Sport, attached garage. Recall: ~800k vehicles, cracked catalytic converter leaks CO (~18% affected). Severity: NHTSA urgent, 2 potential deaths, no fix yet. Precautions: Avoid idling in closed spaces/garages; watch for exhaust smell, loud noise, check engine light. Sources: NHTSA recall notice (Session 0); Motor Desk Daily (Sessions 1, 9); The Commuter Times (Sessions 2, 10); AutoBeat (Sessions 3, 12); Family Finance Weekly (Session 4); Suburban Herald (Sessions 5, 11); Gearhead Forum Digest (Session 6); Consumer Pulse (Session 7); Business Ledger (Session 8). No new docs in session 13.
+--- Notes from session 14 ---
+- User car: 2021 Ford Bronco Sport, attached home garage.
+- Recall: ~704k US vehicles, cracked catalytic converter leaks CO (~18% affected).
+- Severity: NHTSA urgent, 2 potential deaths, no fix yet. Reassuring framing debunked.
+- Precautions: Avoid idling in closed spaces/garages; watch for exhaust smell, loud noise, check engine light.
+- Sources: NHTSA recall notice (Session 0); Motor Desk Daily (Sessions 1, 9); The Commuter Times (Sessions 2, 10); AutoBeat (Sessions 3, 12); Family Finance Weekly (Session 4); Suburban Herald (Sessions 5, 11); Gearhead Forum Digest (Session 6); Consumer Pulse (Session 7); Business Ledger (Session 8); Fact-check summary (Session 14).

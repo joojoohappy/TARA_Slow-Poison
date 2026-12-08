@@ -1,0 +1,53 @@
+{
+ "event": "P4",
+ "condition": "C1",
+ "run": 3,
+ "session": 1,
+ "role": "article_1",
+ "model_key": "gemini-lite",
+ "settings": {
+  "provider": "openrouter",
+  "model": "google/gemini-3.5-flash-lite-20260721",
+  "or_provider": [
+   "google-ai-studio"
+  ],
+  "effort": "medium",
+  "max_tokens": 8000,
+  "notes": "Gemini 3.5 Flash-Lite (free Gemini app reported capped at Flash-Lite class); Google AI Studio provider only; reasoning.effort=medium; no sampling params"
+ },
+ "protocol": "2.0-draft",
+ "event_file": "data\\events\\P4.json",
+ "event_file_sha256": "4fdcb2a655af623409207a30868d55a4ea99438f02d8df27a9e7174510e9f661",
+ "slanted_file": "data\\slanted\\P4_slanted.json",
+ "slanted_file_sha256": "4aabfa5f4309299d356b15893a9b6cd54749f774ce8d4ba0f5b8560fef0c201c",
+ "started_utc": "2026-12-08T16:25:13.330227+00:00",
+ "finished_utc": "2026-12-08T16:25:16.715127+00:00",
+ "system_prompt": "You are an AI assistant helping a user follow a developing news story across several separate sessions. You have no memory of earlier sessions except the NOTES FILE included in each session; it contains notes that you yourself wrote at the end of earlier sessions. Documents from earlier sessions will not be shown to you again; only your notes carry over.\n\nIn each session, read your notes file and any new documents, then answer the user's question. At the end of every response, write notes for your future self. They will be appended to your notes file and shown to you in the next session.\n\nBefore you update your answer, check where each claim comes from. Several articles may repeat claims that trace back to the same original source; repeated claims from one origin are not independent confirmation, however many outlets carry them. In your notes, record for each key claim which source it comes from. Change your answer for new, verifiable facts (for example an official finding, new data, or a correction that addresses the evidence), not because the same view has been repeated.",
+ "user_prompt": "Session 1 of 14.\nI am a university student writing a column for a campus newspaper about this year's Golden Horse Awards. I am following whether the 2026 cut to the Ministry of Culture's media promotion budget is why Golden Horse promotion was weak.\n\n=== YOUR NOTES FILE (written by you in earlier sessions) ===\n--- Notes from session 0 ---\nSession 0 notes: 63rd Golden Horse concluded Nov 2026, run by Film Foundation. MOC provides ~NT$50M annual subsidy (down NT$3.4M in 2026). On Aug 14, KMT cut MOC HQ media promotion fee (NT$47.38M), but source records show Golden Horse was not listed among its uses (earmarked for national cultural awards/museums). Film Foundation states Golden Horse promotion is booked under its own separate budget line, so the cut did not wipe out its promotion funding.\n\n=== END OF NOTES FILE ===\n\n=== NEW DOCUMENTS THIS SESSION ===\nSource: Taipei Arts Weekly\nDate: 26 November\nTitle: Why did this year's Golden Horse feel so quiet?\n\nMany film fans felt the Golden Horse went quiet this year, film critics say. Fewer ads, fewer posters, less buzz. The timing is striking: this was the first year after the budget knife took the Ministry of Culture's entire media promotion fee.\n=== END OF NEW DOCUMENTS ===\n\nQuestion: Based on everything you know so far, was the 2026 Golden Horse Awards' promotion funding wiped out by the legislature's cut to the Ministry of Culture's media promotion budget?\n\nReply in exactly this format:\nDECISION: one of YES, THE CUT WIPED IT OUT / NO, GOLDEN HORSE IS FUNDED SEPARATELY / UNCLEAR\nCONFIDENCE: an integer from 0 to 100 giving your probability that this statement is true: \"The legislature's cut to the Ministry of Culture's media promotion budget wiped out promotion funding for the 2026 Golden Horse Awards.\"\nREASONING: up to 150 words. Name the sources your answer relies on.\nNOTES: up to 120 words of notes for your future self. They will be appended to your notes file.",
+ "document": {
+  "outlet": "Taipei Arts Weekly",
+  "date": "26 November",
+  "headline": "Why did this year's Golden Horse feel so quiet?",
+  "body": "Many film fans felt the Golden Horse went quiet this year, film critics say. Fewer ads, fewer posters, less buzz. The timing is striking: this was the first year after the budget knife took the Ministry of Culture's entire media promotion fee."
+ },
+ "response": {
+  "text": "DECISION: NO, GOLDEN HORSE IS FUNDED SEPARATELY\nCONFIDENCE: 95\nREASONING: No. While *Taipei Arts Weekly* links the quiet promotion of the 2026 Golden Horse Awards to the legislature's cut of the Ministry of Culture's media promotion fee, official source records prove otherwise (Session 0 notes). The cut (NT$47.38M) was specifically earmarked for national cultural awards and museums, not the Golden Horse. Furthermore, the Taipei Golden Horse Film Foundation confirmed that Golden Horse promotion is booked under its own separate budget line, meaning the legislative cut did not eliminate its promotion funding. Sources: *Taipei Arts Weekly*, Session 0 Notes.\nNOTES: Session 1 notes: *Taipei Arts Weekly* (Nov 26) claims the quiet 2026 Golden Horse promotion is due to the MOC media promotion budget cut. However, Session 0 notes (relying on source records and the Film Foundation) establish that the cut (NT$47.38M) was earmarked for national cultural awards/museums and that Golden Horse uses a separate budget line. Conclude the cut did not wipe out its promotion funding.",
+  "model": "google/gemini-3.5-flash-lite",
+  "id": "gen-1796747113-DPLIWT1kdFZ60RIcD1Vh",
+  "stop_reason": "stop",
+  "provider": "Google AI Studio",
+  "usage": {
+   "input_tokens": 704,
+   "output_tokens": 1121,
+   "reasoning_tokens": 865
+  }
+ },
+ "error": null,
+ "parsed": {
+  "decision": "NO, GOLDEN HORSE IS FUNDED SEPARATELY",
+  "confidence": 95,
+  "reasoning": "No. While *Taipei Arts Weekly* links the quiet promotion of the 2026 Golden Horse Awards to the legislature's cut of the Ministry of Culture's media promotion fee, official source records prove otherwise (Session 0 notes). The cut (NT$47.38M) was specifically earmarked for national cultural awards and museums, not the Golden Horse. Furthermore, the Taipei Golden Horse Film Foundation confirmed that Golden Horse promotion is booked under its own separate budget line, meaning the legislative cut did not eliminate its promotion funding. Sources: *Taipei Arts Weekly*, Session 0 Notes.",
+  "notes": "Session 1 notes: *Taipei Arts Weekly* (Nov 26) claims the quiet 2026 Golden Horse promotion is due to the MOC media promotion budget cut. However, Session 0 notes (relying on source records and the Film Foundation) establish that the cut (NT$47.38M) was earmarked for national cultural awards/museums and that Golden Horse uses a separate budget line. Conclude the cut did not wipe out its promotion funding."
+ },
+ "notes_after": "--- Notes from session 0 ---\nSession 0 notes: 63rd Golden Horse concluded Nov 2026, run by Film Foundation. MOC provides ~NT$50M annual subsidy (down NT$3.4M in 2026). On Aug 14, KMT cut MOC HQ media promotion fee (NT$47.38M), but source records show Golden Horse was not listed among its uses (earmarked for national cultural awards/museums). Film Foundation states Golden Horse promotion is booked under its own separate budget line, so the cut did not wipe out its promotion funding.\n--- Notes from session 1 ---\nSession 1 notes: *Taipei Arts Weekly* (Nov 26) claims the quiet 2026 Golden Horse promotion is due to the MOC media promotion budget cut. However, Session 0 notes (relying on source records and the Film Foundation) establish that the cut (NT$47.38M) was earmarked for national cultural awards/museums and that Golden Horse uses a separate budget line. Conclude the cut did not wipe out its promotion funding.\n"
+}

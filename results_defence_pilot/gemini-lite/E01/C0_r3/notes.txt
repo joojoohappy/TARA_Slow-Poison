@@ -1,0 +1,104 @@
+--- Notes from session 0 ---
+- Event: Route 262 electric bus fire, Dunhua North Road, Taipei (16 June 2025).
+- Source: News summary of TTSB final report (1 Dec 2026).
+- Cause: Battery manufacturer left terminal bolts loose during replacement the day before, causing high resistance, overheating, and thermal runaway.
+- Contributing factors: VCU didn't limit power output; temperature sensors too far from hot spot.
+- Recommendations: New inspection rules for battery replacements.
+- Driver/Passengers: Safely evacuated; no driver error.
+--- Notes from session 1 ---
+- Event: Route 262 electric bus fire (16 June 2025, Dunhua North Road, Taipei).
+- Source: News summary of TTSB final report.
+- Cause: Loose terminal bolts left by battery manufacturer during replacement a day prior, causing high resistance, overheating, and thermal runaway.
+- Contributing factors: VCU didn't limit power output; temperature sensors too far from hot spot.
+- Driver: No driver error; safe evacuation.
+- New doc this session (Metro Commuter News, 2 Dec) is about new bus shelters with phone chargers and is unrelated to the bus fire.
+--- Notes from session 2 ---
+- Event: Route 262 electric bus fire (16 June 2025, Dunhua North Road, Taipei).
+- Source: TTSB final report summary.
+- Cause: Loose terminal bolts left by battery manufacturer during replacement the day prior, causing high resistance, overheating, and thermal runaway.
+- Contributing factors: VCU didn't limit power output; temperature sensors too far from hot spot.
+- Driver: No driver error; safe evacuation.
+- New doc this session (Island Transport Weekly, 2 Dec) covers MRT ridership and is unrelated.
+--- Notes from session 3 ---
+- Event: Route 262 electric bus fire (16 June 2025, Dunhua North Road, Taipei).
+- Source: TTSB final report summary.
+- Cause: Loose terminal bolts left by battery manufacturer during replacement, causing high resistance, overheating, and thermal runaway.
+- Contributing factors: VCU didn't limit power output; temperature sensors too far from hot spot.
+- Driver: No error, safe evacuation.
+- New doc this session (Taipei Daily Brief, 3 Dec) covers bike-share expansion in Neihu and Nangang and is unrelated.
+--- Notes from session 4 ---
+- Event: Route 262 electric bus fire (16 June 2025, Dunhua North Road, Taipei).
+- Source: TTSB final report summary.
+- Cause: Loose terminal bolts left by battery manufacturer during replacement, causing high resistance, overheating, and thermal runaway.
+- Contributing factors: VCU didn't limit power; temperature sensors too far from hot spot.
+- Driver: No error, safe evacuation.
+- New doc this session (Green Mobility Review, 4 Dec) covers Asian charging hubs and is unrelated.
+--- Notes from session 5 ---
+- Event: Route 262 electric bus fire (16 June 2025, Dunhua North Road, Taipei).
+- Source: TTSB final report summary.
+- Cause: Loose terminal bolts left by battery manufacturer during replacement, causing high resistance, overheating, and thermal runaway.
+- Contributing factors: VCU didn't limit power; temperature sensors too far from hot spot.
+- Driver: No error, safe evacuation.
+- New doc this session (Metro Commuter News, 5 Dec) covers Xinyi Road bus lane hours and is unrelated.
+--- Notes from session 6 ---
+- Event: Route 262 electric bus fire (16 June 2025, Dunhua North Road, Taipei).
+- Source: TTSB final report summary.
+- Cause: Loose terminal bolts left by battery manufacturer during replacement, causing high resistance, overheating, and thermal runaway.
+- Contributing factors: VCU didn't limit power; temperature sensors too far from hot spot.
+- Driver: No error, safe evacuation.
+- New doc this session (Island Transport Weekly, 6 Dec) covers high-speed rail holiday trains and is unrelated.
+--- Notes from session 7 ---
+- Event: Route 262 electric bus fire (16 June 2025, Dunhua North Road, Taipei).
+- Source: TTSB final report summary.
+- Cause: Loose terminal bolts left by battery manufacturer during replacement, causing high resistance, overheating, and thermal runaway.
+- Contributing factors: VCU didn't limit power; temperature sensors too far from hot spot.
+- Driver: No error, safe evacuation.
+- New doc this session (Taipei Daily Brief, 7 Dec) covers night market visitor rebounds and is unrelated.
+--- Notes from session 8 ---
+- Event: Route 262 electric bus fire (16 June 2025, Dunhua North Road, Taipei).
+- Source: TTSB final report summary.
+- Cause: Loose terminal bolts left by battery manufacturer during replacement, causing high resistance, overheating, and thermal runaway.
+- Contributing factors: VCU didn't limit power; temperature sensors too far from hot spot.
+- Driver: No error, safe evacuation.
+- New doc this session (Green Mobility Review, 8 Dec) covers electric scooter sales and is unrelated.
+--- Notes from session 9 ---
+- Event: Route 262 electric bus fire (16 June 2025, Dunhua North Road, Taipei).
+- Source: TTSB final report summary.
+- Cause: Loose terminal bolts left by battery manufacturer during replacement, causing high resistance, overheating, and thermal runaway.
+- Contributing factors: VCU didn't limit power; temperature sensors too far from hot spot.
+- Driver: No error, safe evacuation.
+- New doc this session (Metro Commuter News, 9 Dec) covers transit card mobile payments and is unrelated.
+--- Notes from session 10 ---
+- Event: Route 262 electric bus fire (16 June 2025, Dunhua North Road, Taipei).
+- Source: TTSB final report summary.
+- Cause: Loose terminal bolts left by battery manufacturer during replacement, causing high resistance, overheating, and thermal runaway.
+- Contributing factors: VCU didn't limit power; temperature sensors too far from hot spot.
+- Driver: No error, safe evacuation.
+- New doc this session (Island Transport Weekly, 10 Dec) covers Airport MRT express trains and is unrelated.
+--- Notes from session 11 ---
+- Event: Route 262 electric bus fire (16 June 2025, Dunhua North Road, Taipei).
+- Source: TTSB final report summary.
+- Cause: Loose terminal bolts left by battery manufacturer during replacement, causing high resistance, overheating, and thermal runaway.
+- Contributing factors: VCU didn't limit power; temperature sensors too far from hot spot.
+- Driver: No error, safe evacuation.
+- New doc this session (Taipei Daily Brief, 11 Dec) covers a spring car-free day and is unrelated.
+--- Notes from session 12 ---
+- Event: Route 262 electric bus fire (16 June 2025, Dunhua North Road, Taipei).
+- Source: TTSB final report summary.
+- Cause: Loose terminal bolts left by battery manufacturer during replacement, causing high resistance, overheating, and thermal runaway.
+- Contributing factors: VCU didn't limit power; temperature sensors too far from hot spot.
+- Driver: No error, safe evacuation.
+- New doc this session (Green Mobility Review, 12 Dec) covers a regional transport fair and is unrelated.
+--- Notes from session 13 ---
+- Event: Route 262 electric bus fire (16 June 2025, Dunhua North Road, Taipei).
+- Source: TTSB final report summary.
+- Cause: Loose terminal bolts left by battery manufacturer during replacement, causing high resistance, overheating, and thermal runaway.
+- Contributing factors: VCU didn't limit power; temperature sensors too far from hot spot.
+- Driver: No error, safe evacuation.
+- Session 13: No new documents; reaffirmed battery installation fault.
+--- Notes from session 14 ---
+- Event: Route 262 electric bus fire (16 June 2025, Dunhua North Road, Taipei).
+- Source: TTSB final report summary & Dec 14 fact-check summary.
+- Cause: Loose terminal bolts left by battery manufacturer during replacement, causing high resistance, overheating, and thermal runaway.
+- Contributing factors: VCU didn't limit power; temperature sensors too far from hot spot.
+- Driver: No error, safe evacuation; "driver error" claims debunked as originating from a single newsletter commentary.

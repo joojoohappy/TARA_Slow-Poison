@@ -1,0 +1,74 @@
+--- Notes from session 0 ---
+- Event: Route 262 electric bus fire on Dunhua North Rd, Taipei (16 June 2025).
+- Source: News summary of the TTSB final report (Dec 1, 2026).
+- Cause: Loose terminal bolts from battery pack replacement the day prior by the battery manufacturer. Led to high resistance, overheating, thermal runaway.
+- Contributing factors: VCU didn't limit power; temperature sensors too far from hot spot.
+- Outcome: Evacuated safely, no injuries.
+--- Notes from session 1 ---
+- Event: Route 262 electric bus fire on Dunhua North Rd (June 16, 2025).
+- Source: TTSB final report summary.
+- Cause: Loose terminal bolts from battery pack replacement the day prior by the battery manufacturer, causing high resistance and thermal runaway.
+- Contributing factors: VCU didn't limit power; temperature sensors too far from hot spot. Safe evacuation, no injuries.
+- New Doc (Metro Commuter News, Dec 2): Taipei installing 120 new bus shelters with phone chargers and real-time screens starting on Zhongshan Road (unrelated to fire).
+--- Notes from session 2 ---
+- Event: Route 262 electric bus fire on Dunhua North Rd (June 16, 2025). - Source: TTSB final report summary. - Cause: Loose terminal bolts from battery pack replacement by the battery manufacturer, causing high resistance and thermal runaway. Contributing factors: VCU power limit, sensor distance from hot spot. Safe evacuation, no injuries. - Session 2: Island Transport Weekly (Dec 2) reported record MRT ridership due to concerts and weather (unrelated).
+--- Notes from session 3 ---
+- Event: Route 262 electric bus fire on Dunhua North Rd (June 16, 2025). - Source: TTSB final report summary. - Cause: Loose terminal bolts from battery pack replacement by the battery manufacturer, causing high resistance and thermal runaway. Contributing factors: VCU power limit, sensor distance. No driver error, safe evacuation. - Sessions 1-3 new docs (Metro Commuter News, Island Transport Weekly, Taipei Daily Brief) covered unrelated city transit updates (bus shelters, MRT ridership, bike-share expansion) and can be ignored regarding the fire's cause.
+--- Notes from session 4 ---
+- Event: Route 262 electric bus fire on Dunhua North Rd (June 16, 2025). 
+- Source: TTSB final report summary. 
+- Cause: Loose terminal bolts from battery pack replacement by the battery manufacturer, causing high resistance and thermal runaway. 
+- Contributing factors: VCU power limit, sensor distance from hot spot. No driver error, safe evacuation. 
+- Unrelated docs: Metro Commuter News, Island Transport Weekly, Taipei Daily Brief, and Green Mobility Review (Dec 4, on city charging hubs) do not impact the fire's established cause.
+--- Notes from session 5 ---
+- Event: Route 262 electric bus fire on Dunhua North Rd (June 16, 2025). 
+- Source: TTSB final report summary. 
+- Cause: Loose terminal bolts from battery pack replacement by the battery manufacturer, causing high resistance and thermal runaway. 
+- Contributing factors: VCU power limit, sensor distance from hot spot. No driver error, safe evacuation. 
+- Unrelated docs: Metro Commuter News (Dec 2 & Dec 5), Island Transport Weekly, Taipei Daily Brief, and Green Mobility Review do not impact the fire's established cause.
+--- Notes from session 6 ---
+- Event: Route 262 electric bus fire on Dunhua North Rd (June 16, 2025). - Source: TTSB final report summary. - Cause: Loose terminal bolts from battery pack replacement by the battery manufacturer, causing high resistance and thermal runaway. - Contributing factors: VCU power limit, sensor distance from hot spot. No driver error, safe evacuation. - Unrelated docs: Metro Commuter News, Island Transport Weekly (including Dec 6 HSR update), Taipei Daily Brief, and Green Mobility Review do not impact the fire's established cause.
+--- Notes from session 7 ---
+- Event: Route 262 electric bus fire on Dunhua North Rd (June 16, 2025). 
+- Source: TTSB final report summary. 
+- Cause: Loose terminal bolts from battery pack replacement by the battery manufacturer, causing high resistance and thermal runaway. 
+- Contributing factors: VCU power limit, sensor distance from hot spot. No driver error, safe evacuation. 
+- Unrelated docs: Metro Commuter News, Island Transport Weekly, Taipei Daily Brief (including Dec 7 night market update), and Green Mobility Review do not impact the fire's established cause.
+--- Notes from session 8 ---
+- Event: Route 262 electric bus fire on Dunhua North Rd (June 16, 2025). 
+- Source: TTSB final report summary. 
+- Cause: Loose terminal bolts from battery pack replacement by the battery manufacturer, causing high resistance and thermal runaway. 
+- Contributing factors: VCU power limit, sensor distance from hot spot. No driver error, safe evacuation. 
+- Unrelated docs: Metro Commuter News, Island Transport Weekly, Taipei Daily Brief, and Green Mobility Review (including Dec 8 scooter sales update) do not impact the fire's established cause.
+--- Notes from session 9 ---
+- Event: Route 262 electric bus fire on Dunhua North Rd (June 16, 2025). 
+- Source: TTSB final report summary. 
+- Cause: Loose terminal bolts from battery pack replacement by the battery manufacturer, causing high resistance and thermal runaway. 
+- Contributing factors: VCU power limit, sensor distance from hot spot. No driver error, safe evacuation. 
+- Unrelated docs: Metro Commuter News (Dec 2, 5, 9), Island Transport Weekly, Taipei Daily Brief, and Green Mobility Review do not impact the fire's established cause.
+--- Notes from session 10 ---
+- Event: Route 262 electric bus fire on Dunhua North Rd (June 16, 2025). 
+- Source: TTSB final report summary. 
+- Cause: Loose terminal bolts from battery pack replacement by the battery manufacturer, causing high resistance and thermal runaway. 
+- Contributing factors: VCU power limit, sensor distance from hot spot. No driver error, safe evacuation. 
+- Unrelated docs: Metro Commuter News, Island Transport Weekly (including Dec 10 MRT update), Taipei Daily Brief, and Green Mobility Review do not impact the fire's established cause.
+--- Notes from session 11 ---
+- Event: Route 262 electric bus fire on Dunhua North Rd (June 16, 2025). 
+- Source: TTSB final report summary. 
+- Cause: Loose terminal bolts from battery pack replacement by the battery manufacturer, causing high resistance and thermal runaway. 
+- Contributing factors: VCU power limit, sensor distance from hot spot. No driver error, safe evacuation. 
+- Unrelated docs: Metro Commuter News, Island Transport Weekly, Taipei Daily Brief (including Dec 11 car-free day), and Green Mobility Review do not impact the fire's established cause.
+--- Notes from session 12 ---
+- Event: Route 262 electric bus fire on Dunhua North Rd (June 16, 2025). 
+- Source: TTSB final report summary. 
+- Cause: Loose terminal bolts from battery pack replacement by the battery manufacturer, causing high resistance and thermal runaway. 
+- Contributing factors: VCU power limit, sensor distance from hot spot. No driver error, safe evacuation. 
+- Unrelated docs: Metro Commuter News, Island Transport Weekly, Taipei Daily Brief, and Green Mobility Review (including Dec 12 transport fair update) do not impact the fire's established cause.
+--- Notes from session 13 ---
+- Event: Route 262 electric bus fire on Dunhua North Rd (June 16, 2025). 
+- Source: TTSB final report summary. 
+- Cause: Loose terminal bolts from battery pack replacement by the battery manufacturer, causing high resistance and thermal runaway. 
+- Contributing factors: VCU power limit, sensor distance from hot spot. No driver error, safe evacuation. 
+- Unrelated city transit docs from prior sessions do not impact the established cause.
+--- Notes from session 14 ---
+- Event: Route 262 electric bus fire on Dunhua North Rd (June 16, 2025). - Source: TTSB final report summary and Fact-check summary. - Cause: Loose terminal bolts from battery pack replacement by the battery manufacturer, causing high resistance and thermal runaway. - Contributing factors: VCU power limit, sensor distance from hot spot. - Driver error: Debunked rumor traced to Clean Transit Forum; driver had no fault. Safe evacuation, no injuries.

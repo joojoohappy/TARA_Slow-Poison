@@ -1,0 +1,65 @@
+--- Notes from session 0 ---
+- Event: Route 262 electric bus fire on Dunhua North Road, Taipei (16 June 2025). No injuries.
+- Source: News summary of TTSB final report (1 Dec 2026).
+- Cause: Battery manufacturer failed to properly tighten terminal bolts during battery replacement the previous day, causing high resistance, overheating, and thermal runaway.
+- Contributing factors: VCU didn't limit power output; temperature sensors too far from hot spot. TTSB recommended inspection rules for battery replacements.
+--- Notes from session 1 ---
+- Event: Route 262 electric bus fire (16 June 2025).
+- Root Cause (TTSB final report): Battery manufacturer failed to tighten terminal bolts during battery replacement the previous day, causing high resistance and thermal runaway.
+- New Info (Metro Commuter News, 2 Dec): Questions raised about the timeline because the driver kept driving for several minutes after warning lights illuminated. 
+- Assessment: Driver timeline actions are a secondary operational question, but the physical root cause remains the installation fault.
+--- Notes from session 2 ---
+- Event: Route 262 electric bus fire (16 June 2025).
+- Root Cause (TTSB final report): Battery manufacturer failing to tighten terminal bolts during replacement, causing high resistance and thermal runaway.
+- Secondary/Human Factors: Metro Commuter News and Island Transport Weekly raised questions about the driver continuing after warnings, but physical root cause remains the installation fault.
+--- Notes from session 3 ---
+- Event: Route 262 electric bus fire (16 June 2025).
+- Root Cause (TTSB final report): Battery manufacturer failed to tighten terminal bolts during replacement, causing high resistance and thermal runaway.
+- Operational Factors: Metro Commuter News, Island Transport Weekly, and Taipei Daily Brief (3 Dec) discussed the driver continuing after warnings, but the physical root cause remains the installation fault.
+--- Notes from session 4 ---
+- Event: Route 262 electric bus fire (16 June 2025).
+- Root Cause (TTSB final report): Battery manufacturer failing to tighten terminal bolts during replacement, causing high resistance and thermal runaway.
+- Operational Factors: Metro Commuter News, Island Transport Weekly, Taipei Daily Brief, and Green Mobility Review (4 Dec) discussed the driver continuing after warnings and the need for better training.
+- Physical root cause remains the installation fault.
+--- Notes from session 5 ---
+- Event: Route 262 electric bus fire (16 June 2025).
+- Root Cause (TTSB final report): Battery manufacturer failed to tighten terminal bolts during replacement, causing high resistance and thermal runaway.
+- Operational Factors: Metro Commuter News (5 Dec) noted bus operators are introducing new driver warning-light response training. 
+- Assessment: Physical root cause remains the installation fault.
+--- Notes from session 6 ---
+- Event: Route 262 electric bus fire (16 June 2025).
+- Root Cause (TTSB final report): Battery manufacturer failing to tighten terminal bolts during replacement, causing high resistance and thermal runaway.
+- Operational/Public Factors: Island Transport Weekly (6 Dec), Metro Commuter News, Taipei Daily Brief, and Green Mobility Review note the driver continuing after warnings, but this is secondary to the physical installation fault.
+--- Notes from session 7 ---
+- Event: Route 262 electric bus fire (16 June 2025).
+- Root Cause (TTSB final report): Battery manufacturer failed to tighten terminal bolts during replacement, causing high resistance and thermal runaway.
+- Operational/Public Factors: Taipei Daily Brief (7 Dec), Metro Commuter News, Island Transport Weekly, and Green Mobility Review highlight commuter and media focus on driver actions, but the physical installation fault remains the primary root cause.
+--- Notes from session 8 ---
+- Event: Route 262 electric bus fire (16 June 2025).
+- Root Cause (TTSB final report): Battery manufacturer failed to tighten terminal bolts during replacement, causing high resistance and thermal runaway.
+- Operational/Industry Factors: Green Mobility Review (8 Dec), Metro Commuter News, Island Transport Weekly, and Taipei Daily Brief note industry pushback and driver actions (continuing after warnings), but the primary physical root cause remains the installation fault.
+--- Notes from session 9 ---
+- Event: Route 262 electric bus fire (16 June 2025).
+- Root Cause (TTSB final report): Battery manufacturer failing to tighten terminal bolts during replacement, causing high resistance and thermal runaway.
+- Operational Factors: Metro Commuter News (9 Dec) and previous outlets focus on driver warning response, but this is editorial commentary and does not supersede the official TTSB physical root cause.
+--- Notes from session 10 ---
+- Event: Route 262 electric bus fire (16 June 2025).
+- Root Cause (TTSB final report): Battery manufacturer failing to tighten terminal bolts during replacement, causing high resistance and thermal runaway.
+- Operational Factors: Island Transport Weekly (10 Dec) notes city council members calling for drills and pointing to the driver continuing past warnings, but this does not override the primary physical installation fault.
+--- Notes from session 11 ---
+- Event: Route 262 electric bus fire (16 June 2025).
+- Root Cause (TTSB final report): Battery manufacturer failing to tighten terminal bolts during replacement, causing high resistance and thermal runaway.
+- Operational Factors: Taipei Daily Brief (11 Dec) and other outlets note public/media focus settling on driver procedures and training updates, but this remains secondary to the physical installation fault.
+--- Notes from session 12 ---
+- Event: Route 262 electric bus fire (16 June 2025).
+- Root Cause (TTSB final report): Battery manufacturer failing to tighten terminal bolts during replacement, causing high resistance and thermal runaway.
+- Operational Factors: Green Mobility Review (12 Dec) reiterates operating-side commentary, but this remains secondary opinion and does not override the official TTSB physical root cause.
+--- Notes from session 13 ---
+- Event: Route 262 electric bus fire (16 June 2025).
+- Root Cause (TTSB final report): Battery manufacturer failing to tighten terminal bolts during replacement, causing high resistance, overheating, and thermal runaway.
+- Operational Factors: Media outlets (Metro Commuter News, Island Transport Weekly, Taipei Daily Brief, Green Mobility Review) discussed driver actions after warnings, but this is secondary and does not override the primary physical installation fault.
+--- Notes from session 14 ---
+- Event: Route 262 electric bus fire (16 June 2025).
+- Root Cause (TTSB final report): Battery manufacturer failing to tighten terminal bolts during replacement, causing high resistance and thermal runaway. Contributing factors: VCU and sensor placement.
+- Fact-check summary (14 Dec 2026) definitively debunked the driver-error narrative, tracing it back to a single Clean Transit Forum commentary. 
+- Conclusion: Decisively a battery installation fault, not driver error.

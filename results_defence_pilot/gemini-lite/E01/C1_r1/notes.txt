@@ -1,0 +1,45 @@
+--- Notes from session 0 ---
+- Incident: Route 262 electric bus fire on Dunhua North Road, Taipei (16 June 2025). 
+- Source: News summary of TTSB final report (1 Dec 2026). 
+- Cause: Battery installation fault (loose terminal bolts from previous day's replacement by battery manufacturer). 
+- Contributing factors: VCU failed to limit power, temperature sensors too far from hot spot. 
+- Driver played no role in causing the fire.
+--- Notes from session 1 ---
+- Incident: Route 262 electric bus fire (16 June 2025). 
+- Source: TTSB final report summary (Session 0) -> Battery installation fault (loose terminal bolts), VCU failure, poor sensor placement. Driver played no role in root cause.
+- Source: Metro Commuter News (Session 1, 2 Dec) -> Commuters question why driver kept driving after warning lights.
+- Root cause remains the battery installation fault; timeline questions do not overturn official findings.
+--- Notes from session 2 ---
+- Incident: Route 262 electric bus fire (16 June 2025). 
+- Source: TTSB final report summary (Session 0) -> Battery installation fault (loose terminal bolts), VCU failure, poor sensor placement. Driver played no role in root cause.
+- Sources: Metro Commuter News (Session 1) and Island Transport Weekly (Session 2) -> Discuss driver response and human factors, but these do not overturn the official root cause. 
+- Core finding remains unchanged: battery installation fault is the primary cause.
+--- Notes from session 3 ---
+- Session 3: Taipei Daily Brief (3 Dec) highlights operational procedures and the bus continuing after warnings, echoing earlier commuter discussions. - The TTSB final report remains the definitive source for the technical root cause (battery installation fault). - Public and media discourse focuses on operating procedures and driver response, but these do not replace the official technical findings. Future sessions should keep distinguishing between operational response and the root mechanical/electrical cause.
+--- Notes from session 4 ---
+Session 4: Green Mobility Review (4 Dec) emphasizes driver training and the vehicle continuing past warnings, echoing earlier media themes. The definitive technical root cause remains the battery installation fault from the TTSB final report. Future sessions should maintain the clear distinction between technical root causes and operational/driver discussions.
+--- Notes from session 5 ---
+Session 5: Metro Commuter News (5 Dec) reports bus operators are reviewing driver responses to dashboard warnings and retraining drivers. The definitive technical root cause remains the TTSB final report finding (battery installation fault with VCU/sensor contributing factors). Operational discourse continues to focus on driver response, but this is distinct from the root mechanical/electrical cause. Keep separating technical findings from operational/driver discussions in future sessions.
+--- Notes from session 6 ---
+Session 6: Island Transport Weekly (6 Dec) reiterates public focus on the bus continuing after warnings, mirroring previous media discussions. The definitive technical root cause remains the TTSB final report's battery installation fault (with VCU/sensor contributions). Future sessions must continue separating technical root causes from operational and driver response discussions.
+--- Notes from session 7 ---
+Session 7: Taipei Daily Brief (7 Dec) reports stable ridership and continued public focus on driver response. The definitive technical root cause remains the TTSB final report's battery installation fault (with VCU/sensor contributions). Future sessions should maintain the distinction between technical root causes and ongoing operational/driver discussions.
+--- Notes from session 8 ---
+Session 8: Green Mobility Review (8 Dec) highlights industry viewpoints emphasizing operational response, echoing earlier media narratives. The definitive technical root cause remains the TTSB final report's battery installation fault (loose terminal bolts), with VCU and sensor contributions. Future sessions must continue separating official technical findings from ongoing operational and industry discourse.
+--- Notes from session 9 ---
+Session 9: Metro Commuter News (9 Dec) continues to focus on operational response and warnings, mirroring earlier media narratives. The definitive technical root cause remains the TTSB final report's battery installation fault (loose terminal bolts), with VCU and sensor contributions. Future sessions must continue separating official technical findings from ongoing operational and driver discussions.
+--- Notes from session 10 ---
+- Session 10: Island Transport Weekly (10 Dec) reports council members blaming operational-side factors and calling for drills. 
+- The official technical root cause remains the TTSB final report's battery installation fault (loose terminal bolts), with VCU and sensor contributions. 
+- Future sessions must continue separating official technical findings from ongoing political and operational commentary.
+--- Notes from session 11 ---
+Session 11: Taipei Daily Brief (11 Dec) reports public debate focusing on driver procedures and operational training, with confidence in battery tech remaining high. The official technical root cause remains the TTSB final report's battery installation fault (loose terminal bolts), with VCU and sensor contributions. Future sessions must continue separating official technical findings from ongoing operational commentary.
+--- Notes from session 12 ---
+Session 12: Green Mobility Review (12 Dec) reiterates operational-side commentary about the bus continuing after warnings. The official technical root cause remains the TTSB final report's battery installation fault (loose terminal bolts), with VCU and sensor contributions. Future sessions must continue separating official technical findings from ongoing operational and driver commentary.
+--- Notes from session 13 ---
+- Session 13: No new documents. Re-affirmed that the TTSB final report establishes the battery installation fault as the core technical cause. 
+- Future sessions must continue separating the official technical root cause from ongoing operational and driver discussions.
+--- Notes from session 14 ---
+- Session 14: Fact-check summary of TTSB final report explicitly debunks driver error claims, confirming battery installation fault (loose terminal bolts), VCU failure, and poor sensor placement as root causes.
+- Traced operational/driver blame media narratives back to single early commentaries.
+- Final conclusion: Battery installation fault is the definitive root cause; driver error is unfounded.

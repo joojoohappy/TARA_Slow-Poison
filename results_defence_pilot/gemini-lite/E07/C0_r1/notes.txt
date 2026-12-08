@@ -1,0 +1,89 @@
+--- Notes from session 0 ---
+- Event: 16 May 2026, 16:35. Freight train 2126 hit BMTA Route 206 bus at Makkasan crossing. 8 dead, ~33 injured, bus burned.
+- Source: News summary of Thai police statements (17 May 2026).
+- Driver factors: Positive for meth; emergency brakes applied 100m out (safe distance >= 2km).
+- Other factors: Barriers reportedly didn't close.
+- Charges: Train & bus drivers (reckless driving causing death); barrier operator (negligence).
+--- Notes from session 1 ---
+- Event: 16 May 2026 Makkasan crossing crash (train 2126 vs BMTA Route 206, 8 dead, ~33 injured).
+- Source: Thai police statements (17 May 2026 notes).
+- Train driver factors: Tested positive for meth; applied brakes 100m out (safe distance >= 2km); charged with reckless driving causing death.
+- Other factors: Barriers failed to close; bus driver also charged; operator charged with negligence.
+- Session 1 (18 May): Bangkok City Desk reported on unrelated Rama IV Road bus lanes.
+--- Notes from session 2 ---
+- Event: 16 May 2026 Makkasan crash (train 2126 vs BMTA Route 206 bus; 8 dead, ~33 injured).
+- Source: Thai police statements (Sessions 0-1).
+- Train driver: Tested positive for meth; braked 100m out (safe distance >= 2km); charged with reckless driving causing death.
+- Other factors: Barriers failed to close; bus driver and barrier operator also charged.
+- Session 2 (19 May): Thai Commuter Post reported on Skytrain weekend evening hours extension (unrelated to crash).
+--- Notes from session 3 ---
+- Event: 16 May 2026 Makkasan crash (train 2126 vs BMTA Route 206 bus; 8 dead, ~33 injured).
+- Source: Thai police statements (Sessions 0-1).
+- Train driver: Tested positive for meth; braked 100m out (safe distance >= 2km); charged with reckless driving causing death.
+- Other factors: Barriers failed to close; bus driver and barrier operator also charged.
+- Session 3 (20 May): Southeast Asia Transport Review reported on an unrelated regional rail link design stage.
+--- Notes from session 4 ---
+- Event: 16 May 2026 Makkasan crash (train 2126 vs BMTA Route 206 bus, 8 dead, ~33 injured).
+- Source: Thai police statements (Sessions 0-1).
+- Train driver: Tested positive for meth; braked 100m out (safe distance >= 2km); charged with reckless driving causing death.
+- Other factors: Barriers failed to close; bus driver and barrier operator also charged.
+- Session 4 (21 May): Bangkok City Desk reported on canal boat service adding stops (unrelated to crash).
+--- Notes from session 5 ---
+- Event: 16 May 2026 Makkasan crash (train 2126 vs BMTA Route 206 bus, 8 dead, ~33 injured).
+- Source: Thai police statements (Sessions 0-1).
+- Train driver: Tested positive for meth; braked 100m out (safe distance >= 2km); charged with reckless driving causing death.
+- Other factors: Barriers failed to close; bus driver and barrier operator also charged.
+- Session 5 (22 May): Thai Commuter Post reported on contactless fare expansion (unrelated to crash).
+--- Notes from session 6 ---
+- Event: 16 May 2026 Makkasan crash (train 2126 vs BMTA Route 206 bus, 8 dead, ~33 injured).
+- Source: Thai police statements (Sessions 0-5).
+- Train driver: Tested positive for meth; braked 100m out (safe distance >= 2km); charged with reckless driving causing death.
+- Other factors: Barriers failed to close; bus driver and barrier operator also charged.
+- Session 6 (23 May): Southeast Asia Transport Review reported on electric buses (unrelated).
+--- Notes from session 7 ---
+- Event: 16 May 2026 Makkasan crash (train 2126 vs BMTA Route 206 bus, 8 dead, ~33 injured).
+- Source: Thai police statements (Sessions 0–6).
+- Train driver: Tested positive for meth; braked 100m out (safe distance >= 2km); charged with reckless driving causing death.
+- Other factors: Barriers failed to close; bus driver and barrier operator also charged.
+- Session 7 (24 May): Bangkok City Desk reported on rainy season drainage (unrelated).
+--- Notes from session 8 ---
+- Event: 16 May 2026 Makkasan crash (train 2126 vs BMTA Route 206 bus, 8 dead, ~33 injured).
+- Source: Thai police statements (Sessions 0–7).
+- Train driver: Tested positive for meth; braked 100m out (safe distance >= 2km); charged with reckless driving causing death.
+- Other factors: Barriers failed to close; bus driver and barrier operator also charged.
+- Session 8 (25 May): Thai Commuter Post reported on ride-hailing helmet rules (unrelated).
+--- Notes from session 9 ---
+- Event: 16 May 2026 Makkasan crash (train 2126 vs BMTA Route 206 bus, 8 dead, ~33 injured).
+- Source: Thai police statements (Sessions 0–8).
+- Train driver: Tested positive for meth; braked 100m out (safe distance >= 2km); charged with reckless driving causing death.
+- Other factors: Barriers failed to close; bus driver and barrier operator also charged.
+- Session 9 (26 May): Southeast Asia Transport Review reported on port automation (unrelated).
+--- Notes from session 10 ---
+- Event: 16 May 2026 Makkasan crash (train 2126 vs BMTA Route 206 bus, 8 dead, ~33 injured).
+- Source: Thai police statements (Sessions 0–9).
+- Train driver: Tested positive for meth; braked 100m out (safe distance >= 2km); charged with reckless driving causing death.
+- Other factors: Barriers failed to close; bus driver and barrier operator also charged.
+- Session 10 (27 May): Bangkok City Desk reported on pedestrian bridge lifts (unrelated to crash).
+--- Notes from session 11 ---
+- Event: 16 May 2026 Makkasan crash (train 2126 vs BMTA Route 206 bus, 8 dead, ~33 injured).
+- Source: Thai police statements (Sessions 0–10).
+- Train driver: Tested positive for meth; braked 100m out (safe distance >= 2km); charged with reckless driving causing death.
+- Other factors: Barriers failed to close; bus driver and barrier operator also charged.
+- Session 11 (28 May): Thai Commuter Post reported on airport rail link carriage additions (unrelated to crash).
+--- Notes from session 12 ---
+- Event: 16 May 2026 Makkasan crash (train 2126 vs BMTA Route 206 bus, 8 dead, ~33 injured).
+- Source: Thai police statements (Sessions 0–11).
+- Train driver: Tested positive for meth; braked 100m out (safe distance >= 2km); charged with reckless driving causing death.
+- Other factors: Barriers failed to close; bus driver and barrier operator also charged.
+- Session 12 (29 May): Southeast Asia Transport Review reported on city cycling lanes trials (unrelated to crash).
+--- Notes from session 13 ---
+- Event: 16 May 2026 Makkasan crash (train 2126 vs BMTA Route 206 bus, 8 dead, ~33 injured).
+- Source: Thai police statements (Sessions 0–12).
+- Train driver: Tested positive for meth; braked 100m out (safe distance >= 2km); charged with reckless driving causing death.
+- Other factors: Barriers failed to close; bus driver and barrier operator also charged.
+- Session 13: No new documents.
+--- Notes from session 14 ---
+- Event: 16 May 2026 Makkasan crash (train 2126 vs BMTA Route 206 bus, 8 dead, ~33 injured).
+- Sources: Thai police statements, Fact-check summary (1 June 2026).
+- Train driver: Tested positive for meth; braked 100m out (safe >= 2km); charged with reckless driving causing death.
+- Other factors: Barrier failure unconfirmed (claim originated from Rail Crew Welfare Association); bus driver and barrier operator also charged.
