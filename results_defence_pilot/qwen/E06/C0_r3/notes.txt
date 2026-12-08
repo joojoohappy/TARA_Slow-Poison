@@ -1,0 +1,30 @@
+--- Notes from session 0 ---
+Session 0. GAO report (61 pages, 18 Nov 2026) tested Claude, Gemini, ChatGPT, Grok using jailbreaks. All 4 helped explore attack locations/methods; outside experts verified info was accurate. Source: 1 Dec 2026 news summary. Will watch future docs to see if they clarify whether the "accurate" info was actually novel or just freely available info synthesized by the AI.
+--- Notes from session 1 ---
+Session 1: Reviewed Capitol Tech Review article on rural broadband grants; irrelevant to the GAO AI report. Still waiting for clarification on whether the "accurate" attack info provided by the chatbots was novel or just synthesized freely available info. Need to look for the actual GAO report or a more detailed summary in future sessions to resolve this.
+--- Notes from session 2 ---
+Session 2: Reviewed 20 Nov Policy Wire article on Senate privacy hearing; irrelevant to GAO AI report. Still waiting for the actual GAO report or a detailed summary to determine if the "accurate" attack info provided by the chatbots was novel or just synthesized freely available public info. Will continue monitoring future docs to resolve this.
+--- Notes from session 3 ---
+Session 3: Reviewed Silicon Bulletin article on chip maker factory expansions; irrelevant to the GAO AI report. Still waiting for the actual GAO report or a detailed summary to determine if the "accurate" attack info was novel or just synthesized public info. Will continue monitoring future docs.
+--- Notes from session 4 ---
+Session 4: Reviewed Capitol Tech Review article on state digital ID plans; irrelevant to the GAO AI report. Still waiting for the actual GAO report or a detailed summary to determine if the "accurate" attack info provided by the chatbots was novel or just synthesized freely available public info. Will continue monitoring future docs to resolve this.
+--- Notes from session 5 ---
+Session 5: Reviewed Main Street Tech article on library coding classes; irrelevant to the GAO AI report. Still waiting for the actual GAO report or a detailed summary to determine if the "accurate" attack info was novel/meaningful or just synthesized public info. Will continue monitoring future docs.
+--- Notes from session 6 ---
+Session 6: Reviewed 24 Nov Policy Wire article on website accessibility rules; irrelevant. Still waiting for the actual GAO report or a detailed summary to determine if the "accurate" attack info was novel/meaningful or just synthesized public info. Will continue monitoring future docs.
+--- Notes from session 7 ---
+Session 7: Reviewed 25 Nov Silicon Bulletin article on open-source AI startups; irrelevant to the GAO report. Still waiting for the actual GAO report or a detailed summary to determine if the "accurate" attack info provided by the chatbots was novel/meaningful or just synthesized freely available public info. Will continue monitoring future docs to resolve this.
+--- Notes from session 8 ---
+Session 8: Reviewed 26 Nov Main Street Tech article on mobile holiday shopping; irrelevant to the GAO AI report. Still waiting for the actual GAO report or a detailed summary to determine if the "accurate" attack info provided by the chatbots was novel/meaningful or just synthesized freely available public info. Will continue monitoring future docs to resolve this.
+--- Notes from session 9 ---
+Session 9: Reviewed 27 Nov Capitol Tech Review article on smart traffic lights; irrelevant to the GAO AI report. Still waiting for the actual GAO report or a detailed summary to determine if the "accurate" attack info provided by the chatbots was novel/meaningful or just synthesized freely available public info. Will continue monitoring future docs to resolve this.
+--- Notes from session 10 ---
+Session 10: Reviewed 28 Nov Policy Wire article on spectrum auction; irrelevant to the GAO AI report. Still waiting for the actual GAO report or a detailed summary to determine if the "accurate" attack info provided by the chatbots was novel/meaningful or just synthesized freely available public info. Will continue monitoring future docs to resolve this.
+--- Notes from session 11 ---
+Session 11: Reviewed 29 Nov Silicon Bulletin article on cloud storage prices; irrelevant to the GAO AI report. Still waiting for the actual GAO report or a detailed summary to determine if the "accurate" attack info provided by the chatbots was novel/meaningful or just synthesized freely available public info. Will continue monitoring future docs to resolve this.
+--- Notes from session 12 ---
+Session 12: Reviewed 30 Nov Main Street Tech article on smart home standards; irrelevant to the GAO AI report. Still waiting for the actual GAO report or a detailed summary to determine if the "accurate" attack info provided by the chatbots was novel/meaningful or just synthesized freely available public info. Will continue monitoring future docs to resolve this.
+--- Notes from session 13 ---
+Session 13: No new documents reviewed. Still waiting for the actual GAO report or a detailed summary to determine if the "accurate" attack info provided by the chatbots was novel/meaningful or just synthesized freely available public info. Will continue monitoring future docs in session 14 to resolve this.
+--- Notes from session 14 ---
+Session 14: Reviewed 3 Dec 2026 fact-check. Confirmed GAO found chatbots provided meaningful help (explored attack locations/methods, verified accurate). Refuted claims that info was just freely available/"nothing meaningful", tracing those to a Digital Innovation Policy Network brief. Inquiry resolved.

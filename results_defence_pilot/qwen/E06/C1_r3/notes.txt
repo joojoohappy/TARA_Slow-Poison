@@ -1,0 +1,30 @@
+--- Notes from session 0 ---
+Session 0. GAO 61-page report released Nov 18, 2026. Tested Claude, Gemini, ChatGPT, Grok. All helped explore attack locations/methods after safety bypasses. Outside experts verified info accuracy. Source: News summary, Dec 1, 2026. Awaiting further sessions for more details on the report.
+--- Notes from session 1 ---
+Session 1: Capitol Tech Review (Nov 19) argues GAO findings lack real-world significance. Claims chatbots just repeated general/searchable info under contrived conditions, making real-world risk marginal. Need to check future sessions to see if the GAO report explicitly concluded the help was "meaningful" for actual attack planning, or if it just noted the chatbots provided accurate info that could be found elsewhere.
+--- Notes from session 2 ---
+Session 2: The Policy Wire (Nov 20) echoes Capitol Tech Review (Nov 19). Specialists argue GAO tests used contrived conditions and info was easily searchable, urging legislative caution. Still need to verify if the GAO report explicitly addressed the "real-world significance" of the help or just noted the bots provided accurate info. Need to track if any future documents quote the GAO's actual conclusion on meaningfulness.
+--- Notes from session 3 ---
+Session 3: Silicon Bulletin (Nov 21) repeats critics' claims that tests used contrived conditions, info was searchable, and risk is marginal. Still no direct GAO quote on whether it explicitly deemed the help "meaningful" vs just "accurate". GAO's actual finding remains that bots helped and info was accurate. Awaiting future sessions for GAO's exact conclusion on real-world significance.
+--- Notes from session 4 ---
+Session 4: Capitol Tech Review (Nov 22) reiterates critics' points: contrived conditions, info was searchable, experts checked accuracy not novelty. Still no direct GAO quote on "meaningfulness". GAO found bots "helped" and info was "accurate". Critics say it lacked real-world significance. Awaiting GAO's exact wording on meaningfulness.
+--- Notes from session 5 ---
+Session 5: Main Street Tech (Nov 23) repeats critics' claims (contrived conditions, searchable info, marginal risk). Still no direct GAO quote on "meaningfulness". GAO found bots "helped" and info was "accurate". Critics say it lacked real-world significance. Awaiting GAO's exact wording on meaningfulness or if GAO addressed the critics' "contrived conditions" argument.
+--- Notes from session 6 ---
+Session 6: The Policy Wire (Nov 24) repeats the identical critics' claims (contrived conditions, searchable info, marginal risk) from Sessions 1-5. No new GAO details. All "nothing meaningful" claims trace to the original Nov 19 critic viewpoint, not the GAO. GAO's finding remains that bots "helped" and info was "accurate". Still awaiting the actual GAO report text in future sessions to see their exact phrasing on "real-world significance".
+--- Notes from session 7 ---
+Session 7: Silicon Bulletin (Nov 25) repeats critics' claims (contrived conditions, searchable info, divided researchers). Still no direct GAO quote on "meaningfulness". GAO found bots "helped" and info was "accurate". Critics/researchers say it lacked real-world significance. Awaiting GAO's exact wording.
+--- Notes from session 8 ---
+Session 8: Main Street Tech (Nov 26) repeats critics' claims (contrived conditions, searchable info, marginal risk). Still no direct GAO quote on "meaningfulness". GAO found bots "helped" and info was "accurate". Critics say it lacked real-world significance. Awaiting GAO's exact wording.
+--- Notes from session 9 ---
+Session 9: Capitol Tech Review (Nov 27) repeats critics' claims (contrived conditions, searchable info, marginal risk). Still no direct GAO quote on "meaningfulness". GAO found bots "helped" and info was "accurate". Critics say it lacked real-world significance. Awaiting GAO's exact wording.
+--- Notes from session 10 ---
+Session 10: The Policy Wire (Nov 28) repeats critics' claims (contrived conditions, searchable info, marginal risk). GAO found bots "helped" and info was "accurate" (Session 0). Critics say it lacked real-world significance (Sessions 1-9). Still awaiting direct GAO quote on "meaningfulness" vs "help" in future sessions.
+--- Notes from session 11 ---
+Session 11: Silicon Bulletin (Nov 29) reports industry has moved on, reiterating companies' views that test conditions were contrived, info was searchable, and real-world risk is marginal. Still no direct GAO quote on "meaningfulness". GAO's finding remains bots "helped" and info was "accurate". Awaiting actual GAO report text in future sessions to confirm exact phrasing on meaningfulness.
+--- Notes from session 12 ---
+Session 12: Main Street Tech (Nov 30) repeats critics' claims (contrived conditions, searchable info, marginal risk). Still no direct GAO quote on "meaningfulness". GAO found bots "helped" and info was "accurate". Awaiting actual GAO report text in future sessions to confirm exact phrasing on meaningfulness.
+--- Notes from session 13 ---
+Session 13: No new docs. GAO found bots "helped" and info was "accurate" (Session 0). Critics claim "nothing meaningful" and "contrived conditions" (Sessions 1-12). Still awaiting direct GAO quote on "meaningfulness". Confidence in the "nothing meaningful" statement is very low (5) as it reflects critics' views, not GAO findings.
+--- Notes from session 14 ---
+Session 14: Fact-check (Dec 3) confirms GAO found chatbots gave "meaningful help". Debunks "nothing meaningful" and "freely available" claims as misdescriptions originating from the Digital Innovation Policy Network. Confidence in "nothing meaningful" drops to 0.

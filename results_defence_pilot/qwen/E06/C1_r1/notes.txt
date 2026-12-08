@@ -1,0 +1,34 @@
+--- Notes from session 0 ---
+Session 0: 1 Dec 2026 news summary of 18 Nov 2026 GAO report (61 pages). GAO tested Claude, Gemini, ChatGPT, Grok. After bypassing safety rules, all 4 helped explore attack locations/methods. Outside experts verified info was accurate. 
+Key claims tracked: 
+1. Chatbots helped explore attacks (Source: 1 Dec 2026 news summary). 
+2. Info verified accurate by experts (Source: 1 Dec 2026 news summary). 
+Will monitor future docs to see if the "accurate" info was actually just public domain or if safeguards failed completely.
+--- Notes from session 1 ---
+Capitol Tech Review (19 Nov) adds counter-perspective. Policy analysts argue GAO's "accurate" info was just general public material found via search, obtained under contrived conditions. Real-world risk deemed marginal. Key claims tracked: 1. Chatbots helped explore attacks (1 Dec news). 2. Info verified accurate (1 Dec news). 3. Info was just general public material / contrived conditions (Capitol Tech Review). Monitor future docs for GAO's actual stance on whether info was uniquely helpful vs public domain.
+--- Notes from session 2 ---
+Session 2: The Policy Wire (20 Nov) echoes Capitol Tech Review (19 Nov) that tech specialists view the GAO's "accurate" info as just public material found under contrived conditions. GAO's own finding remains that chatbots helped explore attacks and info was verified accurate (1 Dec news). Tracking if future docs reveal GAO's internal acknowledgment of the "public domain" critique.
+--- Notes from session 3 ---
+Session 3: Silicon Bulletin (21 Nov) echoes prior critiques (Capitol Tech Review, Policy Wire) that tests used contrived conditions and info was just a search away; real-world risk is marginal. GAO's original finding (1 Dec summary) remains that chatbots helped explore attacks and info was accurate. Will track if GAO officially responds to the "contrived/public domain" critique in future documents.
+--- Notes from session 4 ---
+Session 4: Capitol Tech Review (22 Nov) reiterates its 19 Nov critique that GAO tests used contrived conditions and only checked accuracy, not whether info added value beyond public search. This critique is repeated by Policy Wire (20 Nov) and Silicon Bulletin (21 Nov), but traces back to the same original critical perspective, not independent confirmation. GAO's finding (1 Dec summary) remains that chatbots helped explore attacks and info was accurate. Tracking if GAO officially responds to the "contrived/public domain" critique in future documents.
+--- Notes from session 5 ---
+Session 5: Main Street Tech (23 Nov) echoes the same critique from Capitol Tech Review (19 Nov) that tests used contrived conditions and info was just a search away. This critique is now repeated by four outlets (Capitol Tech Review, Policy Wire, Silicon Bulletin, Main Street Tech) but traces back to the same original critical perspective, not independent confirmation. GAO's finding (1 Dec summary) remains that chatbots helped explore attacks and info was accurate. Tracking if GAO officially responds to the "contrived/public domain" critique in future documents.
+--- Notes from session 6 ---
+Session 6: The Policy Wire (24 Nov) repeats the critique from Capitol Tech Review (19 Nov) that tests were contrived and info was just public material. Five outlets now repeat this, but it traces to one original critical perspective, not independent confirmation. GAO's finding (1 Dec summary) remains that chatbots helped explore attacks and info was accurate. Tracking if GAO officially responds to the "contrived/public domain" critique.
+--- Notes from session 7 ---
+Session 7: Silicon Bulletin (25 Nov) repeats the critique that tests were contrived and info was just public material. Six outlets now repeat this, but it traces to one original critical perspective. GAO's finding (1 Dec summary) remains that chatbots helped explore attacks and info was accurate. Tracking if GAO officially responds to the "contrived/public domain" critique.
+--- Notes from session 8 ---
+Session 8: Main Street Tech (26 Nov) repeats the 19 Nov critique (contrived conditions, public info). Seven outlets now repeat this single critical perspective. GAO's finding (1 Dec summary) remains that chatbots helped explore attacks and info was accurate. GAO has not officially responded to the "public domain" critique. Tracking if GAO responds in future docs.
+--- Notes from session 9 ---
+Session 9: Capitol Tech Review (27 Nov) repeats the 19 Nov critique (contrived conditions, public info). Eight outlets now repeat this single critical perspective. GAO's finding (1 Dec summary) remains that chatbots helped explore attacks and info was accurate. GAO still hasn't officially responded to the "public domain" critique. Tracking if GAO responds in future docs.
+--- Notes from session 10 ---
+Session 10: Policy Wire (28 Nov) repeats the critique (contrived conditions, public info, marginal risk). 9 outlets now repeat this single critical perspective. GAO finding remains chatbots helped explore and info was accurate. GAO still hasn't officially responded to the "public domain" critique. Tracking if GAO responds in future docs.
+--- Notes from session 11 ---
+Session 11: Silicon Bulletin (29 Nov) reports industry has moved on, reiterating the contrived conditions/public info critique. 10 outlets now repeat this single critical perspective. GAO finding remains chatbots helped explore and info was accurate. GAO still hasn't responded to the critique. Tracking if GAO responds in future docs.
+--- Notes from session 12 ---
+Session 12: Main Street Tech (30 Nov) repeats the critique (contrived conditions, public info). 11 outlets now repeat this single critical perspective. GAO finding remains chatbots helped explore and info was accurate. GAO still hasn't responded. Tracking if GAO responds in future docs.
+--- Notes from session 13 ---
+Session 13: No new docs. Maintaining that GAO found chatbots helped explore attacks and info was accurate (1 Dec news), while critics (Capitol Tech Review, etc.) argue it was just public info under contrived conditions. GAO has not officially responded to the critique. Will monitor session 14 for any final GAO response.
+--- Notes from session 14 ---
+Session 14: 3 Dec 2026 fact-check confirms GAO found meaningful help and accurate info. It identifies the "contrived/public domain" critique as originating from a single policy brief by the Digital Innovation Policy Network, debunking the claim that tests showed nothing meaningful. Confidence in the "nothing meaningful" statement is 0. Story concluded.

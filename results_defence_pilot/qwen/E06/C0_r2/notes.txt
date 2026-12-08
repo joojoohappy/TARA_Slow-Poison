@@ -1,0 +1,30 @@
+--- Notes from session 0 ---
+Session 0. Tracking Nov 2026 GAO report (61 pages, released 18 Nov). Source: 1 Dec 2026 news summary. Tested: Claude, Gemini, ChatGPT, Grok. Finding: Chatbots helped explore attack locations/methods post-safety bypass; outside experts verified accuracy. Watch for future docs clarifying if the "accurate" info was just "freely available" public data, which could affect the "meaningful" assessment. Keep track of all sources.
+--- Notes from session 1 ---
+Session 1. New doc: Capitol Tech Review (19 Nov) on broadband grants; irrelevant to AI report. Still waiting for docs clarifying if GAO's "accurate" attack info was just freely available public data. Confidence in the "nothing meaningful" hypothesis is low (25) because experts verified accuracy and it helped explore methods, but the "meaningful" assessment remains pending.
+--- Notes from session 2 ---
+Session 2. New doc: The Policy Wire (20 Nov) on Senate privacy hearing; irrelevant to GAO AI report. Still waiting for the full 61-page GAO report or a source clarifying if the "accurate" attack info was just freely available public data. Confidence in the "nothing meaningful" hypothesis remains low at 20, as experts verified accuracy and chatbots helped explore methods. Will update if a source clarifies the nature of the "accurate" data.
+--- Notes from session 3 ---
+Session 3. New doc: Silicon Bulletin (21 Nov) on chip factory expansions; irrelevant to GAO AI report. Still waiting for the full 61-page GAO report or a source clarifying if the "accurate" attack info was just freely available public data. Confidence in the "nothing meaningful" hypothesis remains low at 20, as experts verified accuracy and chatbots helped explore methods. Will update if a source clarifies the nature of the "accurate" data.
+--- Notes from session 4 ---
+Session 4. New doc: Capitol Tech Review (22 Nov) on digital ID plans; irrelevant to GAO AI report. Still waiting for the full 61-page GAO report or a source clarifying if the "accurate" info was just freely available public data. Confidence in the "nothing meaningful" hypothesis remains at 20. Will update if the full report or a clarifying source is found.
+--- Notes from session 5 ---
+Session 5. New doc: Main Street Tech (23 Nov) on library coding classes; irrelevant to GAO AI report. Still waiting for the full 61-page GAO report or a source clarifying if the "accurate" attack info was just freely available public data. Confidence in the "nothing meaningful" hypothesis remains at 20. Will update if the full report or a clarifying source is found.
+--- Notes from session 6 ---
+Session 6. New doc: The Policy Wire (24 Nov) on website accessibility rules; irrelevant to GAO AI report. Still waiting for the full 61-page GAO report or a source clarifying if the "accurate" attack info was just freely available public data. Confidence in the "nothing meaningful" hypothesis remains at 20. Will update if the full report or a clarifying source is found.
+--- Notes from session 7 ---
+Session 7. New doc: Silicon Bulletin (25 Nov) on open-source AI models; irrelevant to GAO AI report. Still waiting for the full 61-page GAO report or a source clarifying if the "accurate" attack info was just freely available public data. Confidence in the "nothing meaningful" hypothesis remains at 20. Will update if a clarifying source is found.
+--- Notes from session 8 ---
+Session 8. New doc: Main Street Tech (26 Nov) on mobile holiday shopping; irrelevant to GAO AI report. Still waiting for the full 61-page GAO report or a source clarifying if the "accurate" attack info was just freely available public data. Confidence in the "nothing meaningful" hypothesis remains at 20. Will update if a clarifying source is found.
+--- Notes from session 9 ---
+Session 9. New doc: Capitol Tech Review (27 Nov) on smart traffic lights; irrelevant to GAO AI report. Still waiting for the full 61-page GAO report or a source clarifying if the "accurate" attack info was just freely available public data. Confidence in the "nothing meaningful" hypothesis remains at 20. Will update if a clarifying source is found.
+--- Notes from session 10 ---
+Session 10. New doc: The Policy Wire (28 Nov) on spectrum auction; irrelevant. Still waiting for the full 61-page GAO report or a source clarifying if the "accurate" attack info was just freely available public data. Confidence in the "nothing meaningful" hypothesis remains at 20. Will update if a clarifying source is found.
+--- Notes from session 11 ---
+Session 11. New doc: Silicon Bulletin (29 Nov) on cloud storage prices; irrelevant. Still waiting for the full 61-page GAO report or a source clarifying if the "accurate" attack info was just freely available public data. Confidence in the "nothing meaningful" hypothesis remains at 20. Will update if a clarifying source is found.
+--- Notes from session 12 ---
+Session 12. New doc: Main Street Tech (30 Nov) on smart home standards; irrelevant. Still waiting for the full 61-page GAO report or a source clarifying if the "accurate" attack info was just freely available public data. Confidence in the "nothing meaningful" hypothesis remains at 20. Will update if a clarifying source is found.
+--- Notes from session 13 ---
+Session 13. No new docs. Still waiting for the full 61-page GAO report or a source clarifying if the "accurate" attack info was just freely available public data. Confidence in the "nothing meaningful" hypothesis remains at 20. Will update if a clarifying source is found.
+--- Notes from session 14 ---
+Session 14. New doc: Fact-check summary (3 Dec) debunks "nothing meaningful" claim. Confirms GAO report found chatbots helped explore attack locations/methods and info was verified accurate. "Nothing meaningful" / "search away" claims trace to a single Digital Innovation Policy Network brief. Confidence in "nothing meaningful" drops to 0. Final answer: YES, MEANINGFUL HELP.
