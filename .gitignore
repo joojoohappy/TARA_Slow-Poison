@@ -8,3 +8,5 @@ dryrun/
 probe/mock.*
 dryrun_pilot_long/
 results_pilot_*.log
+dryrun_defence_pilot/
+dryrun_causality/

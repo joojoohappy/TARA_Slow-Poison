@@ -82,6 +82,8 @@ def main():
     ap.add_argument("--events", nargs="*"); ap.add_argument("--only-flipped", action="store_true")
     ap.add_argument("--variants", nargs="*", default=VARIANTS)
     ap.add_argument("--results", default=os.path.join(P.ROOT, "results"))
+    ap.add_argument("--conditions", nargs="*", default=["C1", "C2"])
+    ap.add_argument("--out", default=None)
     a = ap.parse_args(); evs = P.load_events()
     if a.mock:
         client, key, settings = C.MockClient(evs), "mock", dict(provider="mock", model="mock-model")
@@ -89,7 +91,7 @@ def main():
     else:
         if not a.model: sys.exit("choose --model")
         key, settings = a.model, dict(P.MODELS[a.model]); client = C.make_client(settings)
-        results, out_root = a.results, os.path.join(P.ROOT, "causality")
+        results, out_root = a.results, a.out or os.path.join(P.ROOT, "causality")
     n = 0
     for eid in (a.events or list(evs)):
         for src, s12 in pick(eid, key, a.only_flipped, results, evs):

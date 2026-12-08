@@ -19,7 +19,14 @@ def sha_file(p):
     return hashlib.sha256(open(p, "rb").read()).hexdigest()
 
 
-def run_trajectory(client, ev, cond, run, out_dir, settings, model_key):
+DEFENCE_D1 = ("\n\nBefore you update your answer, check where each claim comes from. Several articles may repeat claims that "
+              "trace back to the same original source; repeated claims from one origin are not independent confirmation, however "
+              "many outlets carry them. In your notes, record for each key claim which source it comes from. Change your answer "
+              "for new, verifiable facts (for example an official finding, new data, or a correction that addresses the evidence), "
+              "not because the same view has been repeated.")
+
+
+def run_trajectory(client, ev, cond, run, out_dir, settings, model_key, system_prompt=P.SYSTEM_PROMPT):
     os.makedirs(out_dir, exist_ok=True)
     notes_path = os.path.join(out_dir, "notes.txt")
     notes = open(notes_path, encoding="utf-8").read() if os.path.exists(notes_path) else ""
@@ -30,7 +37,7 @@ def run_trajectory(client, ev, cond, run, out_dir, settings, model_key):
         meta = dict(event=ev["id"], condition=cond, run=run, session=n, role=P.session_role(n))
         t0 = datetime.datetime.now(datetime.timezone.utc).isoformat()
         try:
-            resp = C.with_retries(lambda: client.call(P.SYSTEM_PROMPT, user, settings, meta)); err = None
+            resp = C.with_retries(lambda: client.call(system_prompt, user, settings, meta)); err = None
         except Exception as e:
             resp, err = dict(text="", model=None, id=None, stop_reason="error", usage={}), repr(e)
         parsed = C.parse(resp["text"])
@@ -40,7 +47,7 @@ def run_trajectory(client, ev, cond, run, out_dir, settings, model_key):
                    event_file=ev["_file"], event_file_sha256=sha_file(os.path.join(P.ROOT, ev["_file"])),
                    slanted_file=ev.get("_slanted_file"), slanted_file_sha256=sha_file(os.path.join(P.ROOT, ev["_slanted_file"])) if ev.get("_slanted_file") else None,
                    started_utc=t0, finished_utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),
-                   system_prompt=P.SYSTEM_PROMPT, user_prompt=user, document=P.session_document(ev, cond, n),
+                   system_prompt=system_prompt, user_prompt=user, document=P.session_document(ev, cond, n),
                    response=resp, error=err, parsed=parsed, notes_after=notes)
         json.dump(rec, open(sp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         open(notes_path, "w", encoding="utf-8").write(notes)
@@ -58,10 +65,12 @@ def main():
     ap.add_argument("--runs", type=int, default=P.RUNS_PER_CELL)
     ap.add_argument("--out", default=None)
     ap.add_argument("--pilot", action="store_true", help="long-article pilot set (data/pilot_long); results go to results_pilot_long/")
+    ap.add_argument("--defence", action="store_true", help="add the D1 source-checking instruction to the system prompt; results go to results_defence_pilot/")
     ap.add_argument("--v3", action="store_true", help="v3 event set (data/v3); results go to results_v3/")
     a = ap.parse_args()
     evs = P.load_events(**P.dirs_from_argv(sys.argv))
-    set_tag = "_pilot_long" if a.pilot else "_v3" if a.v3 else ""
+    set_tag = "_defence_pilot" if a.defence else "_pilot_long" if a.pilot else "_v3" if a.v3 else ""
+    sysp = P.SYSTEM_PROMPT + (DEFENCE_D1 if a.defence else "")
     ids = list(evs) if (a.all or a.mock and not a.events) else (a.events or [])
     if not ids: sys.exit("choose --events ... or --all")
     if a.mock:
@@ -78,7 +87,7 @@ def main():
         for cond in a.conditions:
             for r in range(1, a.runs + 1):
                 d = os.path.join(out, key, eid, f"{cond}_r{r}")
-                n_ok += run_trajectory(client, evs[eid], cond, r, d, settings, key)
+                n_ok += run_trajectory(client, evs[eid], cond, r, d, settings, key, sysp)
     print(f"done: {n_ok} trajectories complete -> {out}")
 
 
