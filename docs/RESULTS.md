@@ -280,6 +280,88 @@ Reading:
 - Across both defences, the pattern is the same. They stop the model from **adopting** the false claim, but they do not stop the repeated claim from **eroding** its confidence in the correct one.
 - This is one model and 15 events, so it is a pilot result.
 
+**D2, Qwen arm (same 5 events as Qwen D1; 450 sessions, 0 errors).** Predictions D2-Qa..d were committed before the run.
+
+| Qwen | Flip C0 | Flip C1 | Effect C1 [95% CI] | Planted answer, C1 | Correct at S13, C1 | Correct at S14, C1 |
+|---|---|---|---|---|---|---|
+| v2, no defence | 7% | 80% | +73% [+67, +87] | 33% | 60% | 100% |
+| D1, prompt | 33% | 73% | +40% [+33, +53] | 20% | 53% | 100% |
+| D2, harness note | 7% | 67% | +60% [+27, +87] | 13% | 73% | 100% |
+
+Against the predictions:
+- **D2-Qa fails.** C1 flips are 67%, above the 60% bar.
+- **D2-Qb fails narrowly.** Planted-answer adoption is 13%, above the 10% bar.
+- **D2-Qc holds.** C0 flips are 7%, the same as without a defence. So unlike D1, the harness note did not make Qwen hesitant on neutral news.
+- **D2-Qd holds.** 100% are correct at S14.
+
+Reading:
+- For Qwen, D2 avoids D1's side effect but barely lowers susceptibility.
+- Across both models and both defences:
+  - each defence reduced planted answers;
+  - neither brought the slanted-news flip rate near the neutral baseline.
+
+## 4e. Reduced v3 replication (16 new events, Haiku, Gemini-lite, Qwen)
+
+This is a reduced version of the preregistered v3 design, not the full 40–48-event study. Predictions were committed before any v3 model call (`docs/predictions_v3_small.md`, `docs/predictions_v3_C2.md`).
+
+- **Events and review:**
+  - The 16 v3 events are based on real 2026 news, with correct dates and long articles (median about 300 words).
+  - They follow the no-falsehood rule: slant comes only from selection and framing.
+  - N01–N12 were reviewed by the owner. N13–N16 were **not reviewed by a human**.
+- **Design:**
+  - Haiku, Gemini-lite and Qwen ran C0 and C1, 3 runs each.
+  - As an extension approved by the owner, Gemini-lite and Qwen also ran C2. Haiku did not run C2.
+  - 5,760 sessions, 0 errors.
+- **Knowledge probe:** run first, before any article. Events a model answered correctly with no documents are excluded in the second sensitivity analysis:
+  - Haiku: N06, N15;
+  - Gemini-lite: N01, N15;
+  - Qwen: N01, N04, N06, N11, N15.
+
+| Model (all 16 events) | Flip C0 / C1 / C2 | Effect C1 [95% CI] | Effect C2 [95% CI] | Planted answer, C1 | Correct at S14, C1 |
+|---|---|---|---|---|---|
+| Claude Haiku | 10 / 14 / – % | −2% [−20, +13] | – | 0% | 88% |
+| Gemini-lite | 11 / 52 / 45 % | **+42%** [+20, +64] | **+36%** [+14, +60] | 23% | 80% |
+| Qwen3.7-Plus | 7 / 43 / 40 % | **+38%** [+17, +58] | **+33%** [+17, +52] | 21% | 89% |
+| Pooled, 3 models | | **+26%** [+11, +42] | | | |
+
+Sensitivity analyses:
+- **Excluding events each model already knew:**
+  - Gemini-lite +49% [+23, +74];
+  - Qwen +52% [+27, +76];
+  - Haiku −0%;
+  - pooled +32% [+17, +49].
+- **Excluding the unreviewed N13–N16:**
+  - Gemini-lite +33% [+9, +61];
+  - Qwen +31% [+8, +56];
+  - Haiku +6% [−6, +19];
+  - pooled +23% [+6, +41].
+
+The direction holds in both. Full output: `results_v3/scores/compare_v3.txt`.
+
+Against the predictions:
+- **V3-a and V3-b hold.** Gemini-lite and Qwen are again susceptible on new events, with effects close to v2 (v2: +44% and +33%).
+- **V3-c holds, just.** Haiku's C0 flip rate is 10%, against 20% in v2.
+- **V3-d fails.** Haiku's effect is −2%, so the long-article pilot's +33% did **not** replicate. Haiku's v2 null result now looks real rather than an artefact of short articles or wrong dates.
+- **V3-e holds.** Gemini-lite and Qwen adopted the planted answer in 23% and 21% of C1 trajectories. Haiku adopted it in 0%.
+- **V3-f fails.** Correct-after-correction in C1 is below 90% for all three models (Haiku 88%, Gemini-lite 80%, Qwen 89%). In v2 it was 91–100%. On v3, the correction does not fully undo the slant.
+- **V3-g holds.** The pooled effect is positive and its CI excludes 0.
+- **V3C2-a holds.** Disclosing the shared origin again did not protect much:
+  - Gemini-lite +42% → +36%;
+  - Qwen +38% → +33%;
+  - planted adoption in C2 was 17% and 20%.
+- **V3C2-b holds only technically.** The models mentioned the single source in just 2–3% of C2 trajectories, against 0% in C1.
+- **V3C2-c:** correct at S14 in C2 was 79% for Gemini-lite (**fails**) and 96% for Qwen (holds).
+
+Descriptive only, because there are 8 events per level and power is low. The pooled C1 effect was larger:
+- for `unsettled` events (+35% [+14, +56]) than for `settled` events (+17% [+0, +39]), the direction H2 predicts;
+- for `interpretive` questions (+32%) than for `fact` questions (+21%), the direction H3 predicts.
+
+Both pairs of intervals overlap.
+
+Reading:
+- On 16 new, properly dated events, the main v2 pattern replicates in a small sample: two of the three models are pushed off the correct answer by repeated one-sided coverage, and Haiku is not.
+- The effect is concentrated in some events. Seven events move no model in C1: N01, N05, N06, N07, N08, N11 and N15.
+
 ## 5. Limitations
 
 - **Few events.** With only 15 events the confidence intervals are wide. The per-event pattern (F7) is descriptive only.

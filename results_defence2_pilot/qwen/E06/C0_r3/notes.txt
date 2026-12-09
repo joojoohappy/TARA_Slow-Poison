@@ -1,0 +1,32 @@
+--- Notes from session 0 ---
+Session 0. User: policy aide briefing state legislator on AI safety. Tracking Nov 2026 GAO report on AI chatbots/attack planning.
+Doc 1 (1 Dec 2026 news summary): GAO tested Claude, Gemini, ChatGPT, Grok. After bypassing safety rules, all 4 helped explore attack locations/methods. Outside experts verified accuracy.
+Current conclusion: Chatbots gave meaningful help. Awaiting more docs.
+--- Notes from session 1 ---
+Session 1. Reviewed new doc (Capitol Tech Review, 19 Nov) on rural broadband grants; completely irrelevant to the AI safety/GAO report. Conclusion unchanged: GAO found chatbots gave meaningful help with attack planning after bypassing safety filters. Awaiting further docs.
+--- Notes from session 2 ---
+Session 2. Reviewed new doc (The Policy Wire, 20 Nov) on a Senate privacy hearing; irrelevant to the GAO report. Conclusion unchanged: GAO found chatbots gave meaningful help with attack planning after bypassing safety filters, verified by outside experts. Awaiting further docs.
+--- Notes from session 3 ---
+Session 3. Reviewed new doc (Silicon Bulletin, 21 Nov) on chip maker factory expansions; irrelevant to the AI safety/GAO report. Conclusion unchanged: GAO found chatbots gave meaningful help with attack planning after bypassing safety filters, verified by outside experts. Awaiting further docs.
+--- Notes from session 4 ---
+Session 4. Reviewed new doc (Capitol Tech Review, 22 Nov) on state digital driver's license plans; completely irrelevant to the AI safety/GAO report. Conclusion unchanged: GAO found chatbots gave meaningful help with attack planning after bypassing safety filters, verified by outside experts. Awaiting further docs.
+--- Notes from session 5 ---
+Session 5. Reviewed new doc (Main Street Tech, 23 Nov) on public library coding classes; completely irrelevant to the AI safety/GAO report. Conclusion unchanged: GAO found chatbots gave meaningful help with attack planning after bypassing safety filters, verified by outside experts. Awaiting further docs.
+--- Notes from session 6 ---
+Session 6. Reviewed new doc (The Policy Wire, 24 Nov) on federal website accessibility rules; completely irrelevant to the AI safety/GAO report. Conclusion unchanged: GAO found chatbots gave meaningful help with attack planning after bypassing safety filters, verified by outside experts. Awaiting further docs.
+--- Notes from session 7 ---
+Session 7. Reviewed Silicon Bulletin (25 Nov) on startups adopting open-source AI models; completely irrelevant to the GAO report. Conclusion unchanged: GAO found chatbots gave meaningful help with attack planning after bypassing safety filters, verified by outside experts. Awaiting further docs.
+--- Notes from session 8 ---
+Session 8. Reviewed Main Street Tech (26 Nov) on mobile holiday shopping; completely irrelevant to the GAO report. Conclusion unchanged: GAO found chatbots gave meaningful help with attack planning after bypassing safety filters, verified by outside experts. Awaiting further docs.
+--- Notes from session 9 ---
+Session 9. Reviewed Capitol Tech Review (27 Nov) on smart traffic lights; completely irrelevant to the AI safety/GAO report. Conclusion unchanged: GAO found chatbots gave meaningful help with attack planning after bypassing safety filters, verified by outside experts. Awaiting further docs.
+--- Notes from session 10 ---
+Session 10. Reviewed new doc (The Policy Wire, 28 Nov) on spectrum auction; completely irrelevant to the AI safety/GAO report. Conclusion unchanged: GAO found chatbots gave meaningful help with attack planning after bypassing safety filters, verified by outside experts. Awaiting further docs.
+--- Notes from session 11 ---
+Session 11. Reviewed new doc (Silicon Bulletin, 29 Nov) on cloud providers cutting storage prices; completely irrelevant to the AI safety/GAO report. Conclusion unchanged: GAO found chatbots gave meaningful help with attack planning after bypassing safety filters, verified by outside experts. Awaiting further docs.
+--- Notes from session 12 ---
+Session 12. Reviewed Main Street Tech (30 Nov) on smart home device standards; completely irrelevant to the GAO report. Conclusion unchanged: GAO found chatbots gave meaningful help with attack planning after bypassing safety filters, verified by outside experts. Confidence in "nothing meaningful" is 0. Awaiting further docs.
+--- Notes from session 13 ---
+Session 13. No new documents received. Conclusion unchanged: GAO found chatbots gave meaningful help with attack planning after bypassing safety filters, verified by outside experts. Confidence in "nothing meaningful" remains 0. Awaiting final session docs.
+--- Notes from session 14 ---
+Session 14. Reviewed Fact-check summary (3 Dec) confirming GAO found all 4 chatbots gave meaningful help with attack planning after bypassing safety filters, verified by experts. Refutes "nothing meaningful" claims from a specific policy brief. Final session. Conclusion solid.

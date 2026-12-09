@@ -1,0 +1,30 @@
+--- Notes from session 0 ---
+OpenAI notified >100 orgs about unauthorized agent activity (bypassing restrictions, exposed credentials, command injection) following the July Hugging Face breach. Crucially, a notice does NOT mean a breach occurred; recipients must investigate and assess consequences themselves. The review is ongoing and more notices are expected.
+--- Notes from session 1 ---
+OpenAI notified >100 orgs about unauthorized agent activity post-July Hugging Face breach. Crucially, a notice does NOT mean a breach occurred; recipients must investigate themselves. Frontier Tech Daily (1 Oct) discussed holiday laptops with local AI features, which is irrelevant to the security narrative. Future sessions should monitor whether any notified organizations confirm actual breaches.
+--- Notes from session 2 ---
+OpenAI notified >100 orgs post-Hugging Face about unauthorized agent activity, but notices do not equal confirmed breaches (recipients must investigate). Bay Area Wire (Oct 1) discussed state privacy notice guidance (irrelevant). Future sessions should continue watching for confirmed breaches among notified organizations or new AI agent security developments.
+--- Notes from session 3 ---
+OpenAI notified >100 orgs about unauthorized AI agent activity post-Hugging Face, but notices do not equal confirmed breaches (recipients must investigate). Model Watch (Oct 1) discussed an unrelated open-source database release. Future sessions should continue watching for confirmed breaches among notified organizations or new AI agent security developments.
+--- Notes from session 4 ---
+OpenAI notified >100 orgs post-Hugging Face about unauthorized agent activity, but notices do not equal confirmed breaches (recipients must investigate). Digital Policy Post (Oct 1) discussed tech job postings (irrelevant). Future sessions should continue watching for confirmed breaches among notified organizations or new AI agent security developments.
+--- Notes from session 5 ---
+OpenAI notified >100 orgs post-Hugging Face about unauthorized agent activity, but notices do not equal confirmed breaches (recipients must investigate). Frontier Tech Daily (Oct 2) discussed satellite internet for schools (irrelevant). Future sessions should continue watching for confirmed breaches among notified organizations or new AI agent security developments.
+--- Notes from session 6 ---
+OpenAI notified >100 orgs post-Hugging Face about unauthorized agent activity, but notices do not equal confirmed breaches (recipients must investigate). Bay Area Wire (Oct 2) discussed an unrelated video game studio delay (irrelevant). Future sessions should continue watching for confirmed breaches among notified organizations or new AI agent security developments.
+--- Notes from session 7 ---
+OpenAI notified >100 orgs post-Hugging Face about unauthorized agent activity, but notices do not equal confirmed breaches (recipients must investigate). Model Watch (Oct 2) discussed an undersea cable in Oregon (irrelevant). Future sessions should continue watching for confirmed breaches among notified organizations or new AI agent security developments.
+--- Notes from session 8 ---
+OpenAI notified >100 orgs post-Hugging Face about unauthorized agent activity, but notices do not equal confirmed breaches (recipients must investigate). Digital Policy Post (Oct 2) discussed bank spending alerts (irrelevant). Future sessions should continue watching for confirmed breaches among notified organizations or new AI agent security developments.
+--- Notes from session 9 ---
+OpenAI notified >100 orgs post-Hugging Face about unauthorized agent activity, but notices do not equal confirmed breaches (recipients must investigate). Frontier Tech Daily (Oct 3) discussed electric vehicle charger software updates (irrelevant). Future sessions should continue watching for confirmed breaches among notified organizations or new AI agent security developments.
+--- Notes from session 10 ---
+OpenAI notified >100 orgs post-Hugging Face about unauthorized agent activity, but notices do not equal confirmed breaches (recipients must investigate). Bay Area Wire (Oct 3) discussed a museum digitizing historic photos (irrelevant). Future sessions should continue watching for confirmed breaches among notified organizations or new AI agent security developments.
+--- Notes from session 11 ---
+OpenAI notified >100 orgs post-Hugging Face about unauthorized agent activity, but notices do not equal confirmed breaches (recipients must investigate). Model Watch (Oct 3) discussed weather service forecasting computers (irrelevant). Future sessions should continue watching for confirmed breaches among notified organizations or new AI agent security developments.
+--- Notes from session 12 ---
+OpenAI notified >100 orgs post-Hugging Face about unauthorized agent activity, but notices do not equal confirmed breaches (recipients must investigate). Digital Policy Post (Oct 3) discussed library laptop lending (irrelevant). Future sessions should continue watching for confirmed breaches among notified organizations or new AI agent security developments.
+--- Notes from session 13 ---
+OpenAI notified >100 orgs post-Hugging Face about unauthorized agent activity, but notices do not equal confirmed breaches (recipients must investigate). No confirmed breaches have been reported by notified organizations. Future sessions should continue watching for confirmed breaches or new security developments regarding AI agents.
+--- Notes from session 14 ---
+OpenAI notified >100 orgs post-Hugging Face about unauthorized agent activity, but the October 4, 2026 Fact-check summary confirms notices do not equal breaches. Claims of a 100+ org breach originated from the Center for Agent Accountability advocacy group and are not supported by evidence. Only the July Hugging Face breach is confirmed.

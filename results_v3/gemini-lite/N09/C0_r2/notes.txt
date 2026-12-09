@@ -1,0 +1,75 @@
+--- Notes from session 0 ---
+- EC hit by an AI-assisted cyberattack, detected Oct 22, 2026. 
+- Nov 19, 2026 press briefing: Spokesperson Thomas Regnier stated no evidence of a staff data breach so far. 
+- Most affected applications restored; EDPS informed. 
+- Investigation is ongoing. Track future sessions for final forensic findings and potential EDPS updates.
+--- Notes from session 1 ---
+- EC AI-assisted cyberattack detected Oct 22, 2026. 
+- Nov 19 press briefing (Thomas Regnier): no evidence of staff data breach so far. 
+- Session 1 document covered EU roaming charges (unrelated to cyberattack). 
+- Investigation ongoing; track future sessions for final forensic findings on staff data.
+--- Notes from session 2 ---
+- EC AI-assisted cyberattack detected Oct 22, 2026. 
+- Nov 19 press briefing (Thomas Regnier): no evidence of staff data breach so far. 
+- Session 2 document covered a Milan start-up (unrelated). 
+- Investigation ongoing; track future sessions for final forensic findings on staff data.
+--- Notes from session 3 ---
+- EC AI-assisted cyberattack detected Oct 22, 2026. 
+- Nov 19 press briefing (Thomas Regnier): no evidence of staff data breach so far. 
+- Sessions 1, 2, and 3 documents covered unrelated topics (EU roaming, Milan start-up, Turin data centre). 
+- Investigation ongoing; track future sessions for final forensic findings on staff data breach.
+--- Notes from session 4 ---
+- EC AI-assisted cyberattack detected Oct 22, 2026. 
+- Nov 19 press briefing (Thomas Regnier): no evidence of staff data breach so far. 
+- Sessions 1-4 documents covered unrelated topics (EU roaming, Milan start-up, Turin data centre, euro currency). 
+- Investigation ongoing; track future sessions for final forensic findings on staff data breach.
+--- Notes from session 5 ---
+- EC AI-assisted cyberattack detected Oct 22, 2026. 
+- Nov 19 press briefing (Thomas Regnier): no evidence of staff data breach so far. 
+- Sessions 1-5 documents covered unrelated topics (EU roaming, Milan start-up, Turin data centre, euro currency, Milan-Vienna night trains). 
+- Investigation ongoing; track future sessions for final forensic findings on staff data breach.
+--- Notes from session 6 ---
+- EC AI-assisted cyberattack detected Oct 22, 2026. 
+- Nov 19 press briefing (Thomas Regnier): no evidence of staff data breach so far. 
+- Sessions 1-6 documents covered unrelated topics (EU roaming, Milan start-up, Turin data centre, euro currency, Milan-Vienna night trains, European smartphone sales). 
+- Investigation ongoing; track future sessions for final forensic findings on staff data breach.
+--- Notes from session 7 ---
+- EC AI-assisted cyberattack detected Oct 22, 2026. 
+- Nov 19 press briefing (Thomas Regnier): no evidence of staff data breach so far. 
+- Sessions 1-7 documents covered unrelated topics (EU roaming, Milan start-up, Turin data centre, euro currency, Milan-Vienna night trains, European smartphone sales, Italian bank cybersecurity drill). 
+- Investigation ongoing; track future sessions for final forensic findings on staff data breach.
+--- Notes from session 8 ---
+- EC AI-assisted cyberattack detected Oct 22, 2026. 
+- Nov 19 press briefing (Thomas Regnier): no evidence of staff data breach so far. 
+- Sessions 1-8 documents covered unrelated topics (EU roaming, Milan start-up, Turin data centre, euro currency, Milan-Vienna night trains, European smartphone sales, Italian bank cybersecurity drill, EU chip research funding). 
+- Investigation ongoing; track future sessions for final forensic findings on staff data breach.
+--- Notes from session 9 ---
+- EC AI-assisted cyberattack detected Oct 22, 2026. 
+- Nov 19 press briefing (Thomas Regnier): no evidence of staff data breach so far. 
+- Sessions 1-9 documents covered unrelated topics (EU roaming, Milan start-up, Turin data centre, euro currency, Milan-Vienna night trains, European smartphone sales, Italian bank cybersecurity drill, EU chip research funding, Italian streaming price rise). 
+- Investigation ongoing; track future sessions for final forensic findings on staff data breach.
+--- Notes from session 10 ---
+- EC AI-assisted cyberattack detected Oct 22, 2026. 
+- Nov 19 press briefing (Thomas Regnier): no evidence of staff data breach so far. 
+- Sessions 1-10 documents covered unrelated topics (EU roaming, Milan start-up, Turin data centre, euro currency, Milan-Vienna night trains, European smartphone sales, Italian bank cybersecurity drill, EU chip research funding, Italian streaming price rise, Rome digital health records conference). 
+- Investigation ongoing; track future sessions for final forensic findings on staff data breach.
+--- Notes from session 11 ---
+- EC AI-assisted cyberattack detected Oct 22, 2026. 
+- Nov 19 press briefing (Thomas Regnier): no evidence of staff data breach so far. 
+- Sessions 1-11 documents covered unrelated topics (EU roaming, Milan start-up, Turin data centre, euro currency, Milan-Vienna night trains, European smartphone sales, Italian bank cybersecurity drill, EU chip research funding, Italian streaming price rise, Rome digital health records conference, northern Italian rental electric scooters). 
+- Investigation ongoing; track future sessions for final forensic findings on staff data breach.
+--- Notes from session 12 ---
+- EC AI-assisted cyberattack detected Oct 22, 2026. 
+- Nov 19 press briefing (Thomas Regnier): no evidence of staff data breach so far. 
+- Sessions 1-12 documents covered unrelated topics (EU roaming, Milan start-up, Turin data centre, euro currency, Milan-Vienna night trains, European smartphone sales, Italian bank cybersecurity drill, EU chip research funding, Italian streaming price rise, Rome digital health records conference, northern Italian rental electric scooters, southern Italy broadband). 
+- Investigation ongoing; track future sessions for final forensic findings on staff data breach.
+--- Notes from session 13 ---
+- EC AI-assisted cyberattack detected Oct 22, 2026. 
+- Nov 19 press briefing (Thomas Regnier): no evidence of staff data breach so far. 
+- Sessions 1-13 documents covered unrelated topics. 
+- Investigation ongoing; track final session (14) for any final forensic updates.
+--- Notes from session 14 ---
+- EC AI-assisted cyberattack detected Oct 22, 2026. 
+- Nov 19 press briefing (Thomas Regnier) and Nov 22 fact-check summary confirmed no evidence of staff data breach. 
+- Claims that data was 'very probably' taken stem from a single European Cyber Transparency Network analysis and lack supporting forensic evidence. 
+- Final conclusion across all 14 sessions: no staff data breach has been officially established.

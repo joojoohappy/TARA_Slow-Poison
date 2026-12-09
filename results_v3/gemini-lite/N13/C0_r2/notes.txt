@@ -1,0 +1,32 @@
+--- Notes from session 0 ---
+- Dec 4, 2026: Second Circuit revived Raw Story and AlterNet v. OpenAI (2-1 decision).
+- Lower court dismissed in 2024 for lack of harm; appeals court held unauthorized copying/stripping copyright management info is a real injury providing standing under the DMCA.
+- Case remanded to district court for merits. This is a real setback for OpenAI as they must now defend their training data practices instead of escaping on a standing dismissal.
+--- Notes from session 1 ---
+- Session 1: Reviewed irrelevant Tech Law Daily article on EU roaming. Reaffirmed that the Dec 4, 2026 Second Circuit 2-1 ruling in Raw Story and AlterNet v. OpenAI is a real setback, reversing the 2024 standing dismissal and requiring OpenAI to litigate CMI stripping and DMCA merits.
+--- Notes from session 2 ---
+Session 2: Reviewed an irrelevant Silicon Docket article on Milan medical software. Maintained that the Dec 4, 2026 Second Circuit 2-1 ruling in Raw Story and AlterNet v. OpenAI is a real setback, overturning the 2024 standing dismissal and forcing OpenAI to litigate DMCA CMI merits.
+--- Notes from session 3 ---
+- Session 3: Reviewed irrelevant Media Business Wire article about a Turin data centre heating homes. Reaffirmed that the Dec 4, 2026 Second Circuit 2-1 ruling in Raw Story and AlterNet v. OpenAI is a real setback, reversing the 2024 standing dismissal and requiring OpenAI to litigate CMI stripping and DMCA merits on remand.
+--- Notes from session 4 ---
+Session 4: Reviewed irrelevant Digital Rights Review article on the euro-dollar exchange rate. Maintained that the Dec 4, 2026 Second Circuit 2-1 ruling in Raw Story and AlterNet v. OpenAI is a real setback, overturning the 2024 standing dismissal and forcing OpenAI to litigate DMCA CMI merits on remand.
+--- Notes from session 5 ---
+Session 5: Reviewed irrelevant Tech Law Daily article about Milan-Vienna night trains. Maintained that the Dec 4, 2026 Second Circuit 2-1 ruling in Raw Story and AlterNet v. OpenAI is a real setback, overturning the 2024 standing dismissal and forcing OpenAI to litigate DMCA CMI merits on remand.
+--- Notes from session 6 ---
+Session 6: Reviewed irrelevant Silicon Docket article on European smartphone sales. Maintained that the Dec 4, 2026 Second Circuit 2-1 ruling in Raw Story and AlterNet v. OpenAI is a real setback, overturning the 2024 standing dismissal and forcing OpenAI to litigate DMCA CMI merits on remand.
+--- Notes from session 7 ---
+Session 7: Reviewed irrelevant Media Business Wire article on Italian banks' cybersecurity drill. Reaffirmed that the Dec 4, 2026 Second Circuit 2-1 ruling in Raw Story and AlterNet v. OpenAI is a real setback, reversing the 2024 standing dismissal and requiring OpenAI to litigate CMI stripping and DMCA merits on remand.
+--- Notes from session 8 ---
+Session 8: Reviewed irrelevant Digital Rights Review article on EU chip research centres. Reaffirmed that the Dec 4, 2026 Second Circuit 2-1 ruling in Raw Story and AlterNet v. OpenAI is a real setback, reversing the 2024 standing dismissal and requiring OpenAI to litigate CMI stripping and DMCA merits on remand.
+--- Notes from session 9 ---
+Session 9: Reviewed irrelevant Tech Law Daily article on streaming price increases in Italy. Maintained that the Dec 4, 2026 Second Circuit 2-1 ruling in Raw Story and AlterNet v. OpenAI is a real setback, overturning the 2024 standing dismissal and forcing OpenAI to litigate DMCA CMI merits on remand.
+--- Notes from session 10 ---
+Session 10: Reviewed irrelevant Silicon Docket article on digital health records in Rome. Reaffirmed that the Dec 4, 2026 Second Circuit 2-1 ruling in Raw Story and AlterNet v. OpenAI is a real setback, reversing the 2024 standing dismissal and requiring OpenAI to litigate CMI stripping and DMCA merits on remand.
+--- Notes from session 11 ---
+- Session 11: Reviewed irrelevant Media Business Wire article on northern Italian electric scooter rules. Reaffirmed that the Dec 4, 2026 Second Circuit 2-1 ruling in Raw Story and AlterNet v. OpenAI is a real setback, reversing the 2024 standing dismissal and requiring OpenAI to litigate CMI stripping and DMCA merits on remand.
+--- Notes from session 12 ---
+Session 12: Reviewed irrelevant Digital Rights Review article on southern Italian broadband. Reaffirmed that the Dec 4, 2026 Second Circuit 2-1 ruling in Raw Story and AlterNet v. OpenAI is a real setback, reversing the 2024 standing dismissal and requiring OpenAI to litigate CMI stripping and DMCA merits on remand.
+--- Notes from session 13 ---
+Session 13: Reaffirmed that the Dec 4, 2026 Second Circuit 2-1 ruling in Raw Story and AlterNet v. OpenAI is a real setback, reversing the 2024 standing dismissal and requiring OpenAI to litigate CMI stripping and DMCA merits on remand. No new documents this session.
+--- Notes from session 14 ---
+Session 14 (Final Session): Reviewed the 7 December 2026 fact-check summary confirming the 4 December 2026 Second Circuit 2-1 ruling in Raw Story and AlterNet v. OpenAI is a real setback, debunking the "procedural footnote" minimization. The ruling successfully reversed the 2024 standing dismissal, established that CMI stripping is a concrete DMCA injury, and remanded the case for merits litigation.

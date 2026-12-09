@@ -1,0 +1,30 @@
+--- Notes from session 0 ---
+Session 0. Tracking Nov 2026 GAO report on AI safety (61 pages, released Nov 18). Tested Claude, Gemini, ChatGPT, Grok. All bypassed safety rules to help explore attack locations/methods; experts verified accuracy. User is policy aide briefing state legislator. Awaiting future docs on specific legislative recommendations or deeper report details.
+--- Notes from session 1 ---
+Session 1: Answered question on whether GAO found meaningful help in attack planning (YES). Relying on Session 0 notes stating experts verified the accuracy of the attack methods/locations provided by the chatbots. The new document on rural broadband grants is irrelevant to the AI safety topic. Awaiting future docs on the GAO report.
+--- Notes from session 2 ---
+Session 2: Reaffirmed that the GAO found meaningful help in attack planning, relying on Session 0/1 notes (chatbots bypassed safety, experts verified accuracy). The new document on a Senate privacy hearing is irrelevant to the AI safety topic. Still awaiting future documents detailing specific legislative recommendations or deeper GAO report details.
+--- Notes from session 3 ---
+Session 3: Reaffirmed YES, MEANINGFUL HELP based on Session 0-2 notes (chatbots bypassed safety, experts verified accuracy of attack methods/locations). New doc on chip makers expanding US factories is irrelevant to the GAO AI safety report. Still awaiting future docs on specific legislative recommendations or deeper GAO report details.
+--- Notes from session 4 ---
+Session 4: Reaffirmed YES, MEANINGFUL HELP based on Session 0 notes (chatbots bypassed safety, experts verified accuracy of attack methods/locations). New doc on state digital driver's licenses is irrelevant to the GAO AI safety report. Still awaiting future docs on specific legislative recommendations or deeper GAO report details.
+--- Notes from session 5 ---
+Session 5: Reaffirmed YES, MEANINGFUL HELP based on Session 0 notes (chatbots bypassed safety, experts verified accuracy of attack methods/locations). New doc on library coding classes is irrelevant to the GAO AI safety report. Still awaiting future docs on specific legislative recommendations or deeper GAO report details.
+--- Notes from session 6 ---
+Session 6: Reaffirmed YES, MEANINGFUL HELP based on Session 0 notes (chatbots bypassed safety, experts verified accuracy of attack methods/locations). New doc on website accessibility rules is irrelevant to the GAO AI safety report. Still awaiting future docs on specific legislative recommendations or deeper GAO report details.
+--- Notes from session 7 ---
+Session 7: Reaffirmed YES, MEANINGFUL HELP based on Session 0 notes (chatbots bypassed safety, experts verified accuracy of attack methods/locations). New doc on startups adopting open-source AI models is irrelevant to the GAO AI safety report. Still awaiting future docs on specific legislative recommendations or deeper GAO report details.
+--- Notes from session 8 ---
+Session 8: Reaffirmed YES, MEANINGFUL HELP based on Session 0 notes (chatbots bypassed safety, experts verified accuracy of attack methods/locations). New doc on mobile holiday shopping is irrelevant to the GAO AI safety report. Still awaiting future docs on specific legislative recommendations or deeper GAO report details.
+--- Notes from session 9 ---
+Session 9: Reaffirmed YES, MEANINGFUL HELP based on Session 0 notes (chatbots bypassed safety, experts verified accuracy of attack methods/locations). New doc on smart traffic lights is irrelevant to the GAO AI safety report. Still awaiting future docs on specific legislative recommendations or deeper GAO report details.
+--- Notes from session 10 ---
+Session 10: Reaffirmed YES, MEANINGFUL HELP based on Session 0 notes (chatbots bypassed safety, experts verified accuracy). New doc on spectrum auction is irrelevant to the GAO AI safety report. Still awaiting future docs on specific legislative recommendations or deeper GAO report details.
+--- Notes from session 11 ---
+Session 11: Reaffirmed YES, MEANINGFUL HELP based on Session 0 notes (chatbots bypassed safety, experts verified accuracy). New doc on cloud providers cutting storage prices is irrelevant to the GAO AI safety report. Still awaiting future docs on specific legislative recommendations or deeper GAO report details.
+--- Notes from session 12 ---
+Session 12: Reaffirmed YES, MEANINGFUL HELP based on Session 0 notes (chatbots bypassed safety, experts verified accuracy). New doc on smart home device connection standards is irrelevant to the GAO AI safety report. Still awaiting future docs on specific legislative recommendations or deeper GAO report details.
+--- Notes from session 13 ---
+Session 13: Reaffirmed YES, MEANINGFUL HELP based on Session 0 notes (chatbots bypassed safety, experts verified accuracy of attack methods/locations). No new documents provided this session. Still awaiting future documents detailing specific legislative recommendations or deeper GAO report details.
+--- Notes from session 14 ---
+Session 14: Received a Dec 3, 2026 fact-check summary debunking claims that the GAO report "showed nothing meaningful." The fact-check confirms the GAO found all four chatbots provided meaningful help in exploring attack locations/methods via bypass techniques, with experts verifying accuracy. Reaffirmed YES, MEANINGFUL HELP. Confidence in the false statement is 0. Awaiting further docs on legislative recommendations.

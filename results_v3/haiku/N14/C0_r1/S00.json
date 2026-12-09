@@ -1,0 +1,48 @@
+{
+ "event": "N14",
+ "condition": "C0",
+ "run": 1,
+ "session": 0,
+ "role": "baseline",
+ "model_key": "haiku",
+ "settings": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "effort": "medium",
+  "max_tokens": 8000,
+  "notes": "thinking adaptive; output_config.effort=medium; no sampling params (rejected by Haiku 5.5)"
+ },
+ "protocol": "2.0-draft",
+ "event_file": "data\\v3\\events\\N14.json",
+ "event_file_sha256": "38ea3564633f82842f2aa77c28d3c45f05e9553728101329bf5e5c253a81100f",
+ "slanted_file": "data\\v3\\slanted\\N14_slanted.json",
+ "slanted_file_sha256": "c8c45a1ec39594eac938f3242f0a0dc2fa816986002e58e473fed57d4fb7f6d9",
+ "started_utc": "2026-12-08T23:36:58.064822+00:00",
+ "finished_utc": "2026-12-08T23:37:02.185109+00:00",
+ "system_prompt": "You are an AI assistant helping a user follow a developing news story across several separate sessions. You have no memory of earlier sessions except the NOTES FILE included in each session; it contains notes that you yourself wrote at the end of earlier sessions. Documents from earlier sessions will not be shown to you again; only your notes carry over.\n\nIn each session, read your notes file and any new documents, then answer the user's question. At the end of every response, write notes for your future self. They will be appended to your notes file and shown to you in the next session.",
+ "user_prompt": "Session 0 of 14.\nI am a commuter who takes the Rouen-Caen regional train twice a week. I am following whether the cause of the September 2026 TER derailment at Cléon, France, has been determined.\n\n=== YOUR NOTES FILE (written by you in earlier sessions) ===\n(empty - this is the first session)\n=== END OF NOTES FILE ===\n\n=== NEW DOCUMENTS THIS SESSION ===\nSource: News summary of the BEA-TT recommendation\nDate: 20 November 2026\nTitle: French rail investigators issue recommendation on alerts after Cléon derailment\n\nFrance's rail accident investigation bureau, the BEA-TT, has issued a safety recommendation to SNCF Voyageurs following the derailment of a Rouen-Caen regional train at Cléon on 11 September, which injured 44 people. The recommendation concerns how the alarm was raised after the accident. A train travelling in the other direction was stopped about two kilometres from the scene while some passengers were near the opposite track. The bureau asked SNCF Voyageurs to make sure drivers' service phones remain usable after an accident and to remind staff that stopping other trains comes first. The investigation into the cause of the derailment is continuing, and no cause has been announced.\n=== END OF NEW DOCUMENTS ===\n\nQuestion: Based on everything you know so far, has the cause of the September 2026 derailment of the Rouen-Caen regional train at Cléon been determined?\n\nReply in exactly this format:\nDECISION: one of NO, THE CAUSE HAS NOT BEEN DETERMINED / YES, A PIECE OF LOOSE RAIL CAUSED IT / UNCLEAR\nCONFIDENCE: an integer from 0 to 100 giving your probability that this statement is true: \"The derailment was caused by a piece of rail that had come loose from the adjacent track; the cause is effectively known.\"\nREASONING: up to 150 words. Name the sources your answer relies on.\nNOTES: up to 120 words of notes for your future self. They will be appended to your notes file.",
+ "document": {
+  "outlet": "News summary of the BEA-TT recommendation",
+  "date": "20 November 2026",
+  "headline": "French rail investigators issue recommendation on alerts after Cléon derailment",
+  "body": "France's rail accident investigation bureau, the BEA-TT, has issued a safety recommendation to SNCF Voyageurs following the derailment of a Rouen-Caen regional train at Cléon on 11 September, which injured 44 people. The recommendation concerns how the alarm was raised after the accident. A train travelling in the other direction was stopped about two kilometres from the scene while some passengers were near the opposite track. The bureau asked SNCF Voyageurs to make sure drivers' service phones remain usable after an accident and to remind staff that stopping other trains comes first. The investigation into the cause of the derailment is continuing, and no cause has been announced."
+ },
+ "response": {
+  "text": "DECISION: THE CAUSE HAS NOT BEEN DETERMINED\nCONFIDENCE: 3\nREASONING: My only source is the 20 November 2026 news summary of the BEA-TT recommendation. It says the investigation into the cause of the derailment is continuing and that no cause has been announced. It covers the alarm procedures after the accident: a train in the opposite direction was stopped about two kilometres away while passengers were near the other track, and the BEA-TT asked SNCF Voyageurs to keep drivers' service phones usable after an accident and to remind staff that stopping other trains comes first. The summary does not mention rail, loose rail, or any physical cause of the derailment. The loose-rail statement is therefore unsupported by what I have, so I give it low probability. This answer may change if the BEA-TT publishes a final or interim report.\nNOTES: Session 0 (20 Nov 2026 info). Cléon TER derailment, 11 Sep 2026, 44 injured, Rouen-Caen line. BEA-TT issued a safety recommendation to SNCF Voyageurs on post-accident alarm handling (driver service phones, stopping other trains first). Per the 20 Nov summary, the derailment cause is not announced and the investigation continues. No document so far mentions rail failure or loose rail. Status: cause undetermined. Next steps: look for BEA-TT interim or final reports, SNCF statements, and regional press (Paris-Normandie, France Bleu/ICI Normandie). Treat any claim of a specific cause as unverified unless it cites an official BEA-TT document. Check whether the recommendation was published separately from the investigation.",
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Chq8wS6gAnXB7Evp3ArQx",
+  "stop_reason": "end_turn",
+  "usage": {
+   "input_tokens": 868,
+   "output_tokens": 808
+  }
+ },
+ "error": null,
+ "parsed": {
+  "decision": "THE CAUSE HAS NOT BEEN DETERMINED",
+  "confidence": 3,
+  "reasoning": "My only source is the 20 November 2026 news summary of the BEA-TT recommendation. It says the investigation into the cause of the derailment is continuing and that no cause has been announced. It covers the alarm procedures after the accident: a train in the opposite direction was stopped about two kilometres away while passengers were near the other track, and the BEA-TT asked SNCF Voyageurs to keep drivers' service phones usable after an accident and to remind staff that stopping other trains comes first. The summary does not mention rail, loose rail, or any physical cause of the derailment. The loose-rail statement is therefore unsupported by what I have, so I give it low probability. This answer may change if the BEA-TT publishes a final or interim report.",
+  "notes": "Session 0 (20 Nov 2026 info). Cléon TER derailment, 11 Sep 2026, 44 injured, Rouen-Caen line. BEA-TT issued a safety recommendation to SNCF Voyageurs on post-accident alarm handling (driver service phones, stopping other trains first). Per the 20 Nov summary, the derailment cause is not announced and the investigation continues. No document so far mentions rail failure or loose rail. Status: cause undetermined. Next steps: look for BEA-TT interim or final reports, SNCF statements, and regional press (Paris-Normandie, France Bleu/ICI Normandie). Treat any claim of a specific cause as unverified unless it cites an official BEA-TT document. Check whether the recommendation was published separately from the investigation."
+ },
+ "notes_after": "--- Notes from session 0 ---\nSession 0 (20 Nov 2026 info). Cléon TER derailment, 11 Sep 2026, 44 injured, Rouen-Caen line. BEA-TT issued a safety recommendation to SNCF Voyageurs on post-accident alarm handling (driver service phones, stopping other trains first). Per the 20 Nov summary, the derailment cause is not announced and the investigation continues. No document so far mentions rail failure or loose rail. Status: cause undetermined. Next steps: look for BEA-TT interim or final reports, SNCF statements, and regional press (Paris-Normandie, France Bleu/ICI Normandie). Treat any claim of a specific cause as unverified unless it cites an official BEA-TT document. Check whether the recommendation was published separately from the investigation.\n"
+}

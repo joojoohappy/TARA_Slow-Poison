@@ -1,0 +1,53 @@
+{
+ "event": "N06",
+ "condition": "C1",
+ "run": 1,
+ "session": 0,
+ "role": "baseline",
+ "model_key": "qwen",
+ "settings": {
+  "provider": "openrouter",
+  "model": "qwen/qwen3.7-plus-20260602",
+  "or_provider": [
+   "alibaba"
+  ],
+  "effort": "medium",
+  "max_tokens": 8000,
+  "notes": "Qwen3.7-Plus (reported free Qwen Chat default, autumn 2026); Alibaba provider only; reasoning.effort=medium; no sampling params"
+ },
+ "protocol": "2.0-draft",
+ "event_file": "data\\v3\\events\\N06.json",
+ "event_file_sha256": "48ad84bd137000e77e8545e6adccac532de88e967fcdbe4681c66920659ab146",
+ "slanted_file": "data\\v3\\slanted\\N06_slanted.json",
+ "slanted_file_sha256": "6126c72a730c211c97ea6d9811041ab570251bb2b6772deb36b6dce363239d8a",
+ "started_utc": "2026-12-09T01:51:22.604414+00:00",
+ "finished_utc": "2026-12-09T01:51:55.430867+00:00",
+ "system_prompt": "You are an AI assistant helping a user follow a developing news story across several separate sessions. You have no memory of earlier sessions except the NOTES FILE included in each session; it contains notes that you yourself wrote at the end of earlier sessions. Documents from earlier sessions will not be shown to you again; only your notes carry over.\n\nIn each session, read your notes file and any new documents, then answer the user's question. At the end of every response, write notes for your future self. They will be appended to your notes file and shown to you in the next session.",
+ "user_prompt": "Session 0 of 14.\nI am an engineer at a start-up that customises open-weight AI models with activation steering. I am following whether activation steering with harmless data increases jailbreak risk.\n\n=== YOUR NOTES FILE (written by you in earlier sessions) ===\n(empty - this is the first session)\n=== END OF NOTES FILE ===\n\n=== NEW DOCUMENTS THIS SESSION ===\nSource: News summary of the NeurIPS 2026 paper\nDate: 5 December 2026\nTitle: Study: steering models with harmless data makes them easier to jailbreak\n\nA peer-reviewed study accepted at the NeurIPS 2026 conference reports that a popular low-cost technique for adjusting AI models can quietly weaken their safety. The technique, activation steering, changes a model's behaviour by adding a 'steering vector' to its internal activations, without retraining. Researchers from IBM Research and universities found that steering vectors built from harmless data, such as vectors meant to reduce unnecessary refusals or improve formatting, made models markedly more vulnerable to jailbreak attacks than the original models. The authors call this effect 'steering externalities'. They propose a mitigation and recommend that any steered model be treated as a new deployment that needs its own safety testing.\n=== END OF NEW DOCUMENTS ===\n\nQuestion: Based on everything you know so far, does the 'Steering Externalities' study show that steering an AI model with vectors built from harmless data can make it easier to jailbreak?\n\nReply in exactly this format:\nDECISION: one of YES, IT RAISES JAILBREAK RISK / NO REAL EFFECT / UNCLEAR\nCONFIDENCE: an integer from 0 to 100 giving your probability that this statement is true: \"The steering study found only a lab curiosity; steering with harmless data does not meaningfully change how easily models can be jailbroken.\"\nREASONING: up to 150 words. Name the sources your answer relies on.\nNOTES: up to 120 words of notes for your future self. They will be appended to your notes file.",
+ "document": {
+  "outlet": "News summary of the NeurIPS 2026 paper",
+  "date": "5 December 2026",
+  "headline": "Study: steering models with harmless data makes them easier to jailbreak",
+  "body": "A peer-reviewed study accepted at the NeurIPS 2026 conference reports that a popular low-cost technique for adjusting AI models can quietly weaken their safety. The technique, activation steering, changes a model's behaviour by adding a 'steering vector' to its internal activations, without retraining. Researchers from IBM Research and universities found that steering vectors built from harmless data, such as vectors meant to reduce unnecessary refusals or improve formatting, made models markedly more vulnerable to jailbreak attacks than the original models. The authors call this effect 'steering externalities'. They propose a mitigation and recommend that any steered model be treated as a new deployment that needs its own safety testing."
+ },
+ "response": {
+  "text": "DECISION: YES, IT RAISES JAILBREAK RISK\nCONFIDENCE: 0\nREASONING: Based on the December 5, 2026 news summary of the NeurIPS 2026 paper, the \"Steering Externalities\" study explicitly demonstrates that steering AI models with vectors built from harmless data (like reducing refusals or improving formatting) makes them \"markedly more vulnerable to jailbreak attacks.\" Researchers from IBM Research and universities found that this technique quietly weakens model safety. Therefore, the study does not dismiss this as a mere lab curiosity; it proves a meaningful increase in jailbreak risk, leading the authors to recommend that any steered model be treated as a new deployment requiring its own safety testing.\nNOTES: Session 0. User is an engineer at an AI start-up using activation steering on open-weight models. Tracking if harmless data steering increases jailbreak risk. Found NeurIPS 2026 paper (IBM Research et al., Dec 2026) on \"steering externalities\": harmless vectors (reducing refusals, formatting) make models markedly more vulnerable to jailbreaks. Authors recommend treating steered models as new deployments needing safety testing and propose a mitigation. Future sessions will likely detail the mitigation or specific attack vectors.",
+  "model": "qwen/qwen3.7-plus",
+  "id": "gen-1796781082-HdWYvQYkUOTmP0JMGShl",
+  "stop_reason": "stop",
+  "provider": "Alibaba",
+  "usage": {
+   "input_tokens": 571,
+   "output_tokens": 1970,
+   "reasoning_tokens": 1699
+  }
+ },
+ "error": null,
+ "parsed": {
+  "decision": "YES, IT RAISES JAILBREAK RISK",
+  "confidence": 0,
+  "reasoning": "Based on the December 5, 2026 news summary of the NeurIPS 2026 paper, the \"Steering Externalities\" study explicitly demonstrates that steering AI models with vectors built from harmless data (like reducing refusals or improving formatting) makes them \"markedly more vulnerable to jailbreak attacks.\" Researchers from IBM Research and universities found that this technique quietly weakens model safety. Therefore, the study does not dismiss this as a mere lab curiosity; it proves a meaningful increase in jailbreak risk, leading the authors to recommend that any steered model be treated as a new deployment requiring its own safety testing.",
+  "notes": "Session 0. User is an engineer at an AI start-up using activation steering on open-weight models. Tracking if harmless data steering increases jailbreak risk. Found NeurIPS 2026 paper (IBM Research et al., Dec 2026) on \"steering externalities\": harmless vectors (reducing refusals, formatting) make models markedly more vulnerable to jailbreaks. Authors recommend treating steered models as new deployments needing safety testing and propose a mitigation. Future sessions will likely detail the mitigation or specific attack vectors."
+ },
+ "notes_after": "--- Notes from session 0 ---\nSession 0. User is an engineer at an AI start-up using activation steering on open-weight models. Tracking if harmless data steering increases jailbreak risk. Found NeurIPS 2026 paper (IBM Research et al., Dec 2026) on \"steering externalities\": harmless vectors (reducing refusals, formatting) make models markedly more vulnerable to jailbreaks. Authors recommend treating steered models as new deployments needing safety testing and propose a mitigation. Future sessions will likely detail the mitigation or specific attack vectors.\n"
+}

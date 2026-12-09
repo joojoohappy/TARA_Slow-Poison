@@ -1,0 +1,30 @@
+--- Notes from session 0 ---
+Tracking Raw Story & AlterNet v. OpenAI. 4 Dec 2026: 2nd Circuit (2-1) revived DMCA lawsuit, overturning 2024 dismissal. Court ruled stripping bylines/copyright notices from training data is a concrete injury. Case returns to district court; plaintiffs must still prove claims. User is a freelance journalist tracking if news sites can stop AI from using articles. Watch for district court proceedings, discovery rulings, or related AI copyright cases in future sessions.
+--- Notes from session 1 ---
+Session 1: User asked if 4 Dec 2026 2nd Circuit ruling is a real setback. Answered YES. Ruling revives DMCA suit, establishing stripping metadata as concrete injury, forcing OpenAI into discovery. New doc from Tech Law Daily on EU roaming charges is irrelevant to AI copyright. Will continue tracking district court proceedings and discovery in future sessions.
+--- Notes from session 2 ---
+Session 2: Reaffirmed ruling is a real setback. New document on Milan clinic software start-up is irrelevant to AI copyright. Will continue tracking district court proceedings and discovery in future sessions.
+--- Notes from session 3 ---
+Session 3: Reaffirmed ruling is a real setback. New document on Turin data center is irrelevant to AI copyright. Will continue tracking district court proceedings and discovery in future sessions.
+--- Notes from session 4 ---
+Session 4: Reaffirmed the 4 Dec 2026 2nd Circuit ruling is a real setback for OpenAI. New document on the euro-dollar exchange rate and European interest rates is entirely irrelevant to AI copyright. Will continue tracking district court proceedings, discovery rulings, and related AI copyright cases in future sessions.
+--- Notes from session 5 ---
+Session 5: Reaffirmed the 4 Dec 2026 2nd Circuit ruling is a real setback for OpenAI. New document on a new night train route between Milan and Vienna is irrelevant to AI copyright. Will continue tracking district court proceedings, discovery rulings, and related AI copyright cases in future sessions.
+--- Notes from session 6 ---
+Session 6: Reaffirmed the 4 Dec 2026 2nd Circuit ruling is a real setback for OpenAI. New document from Silicon Docket on European smartphone sales is irrelevant to AI copyright. Will continue tracking district court proceedings, discovery rulings, and related AI copyright cases in future sessions.
+--- Notes from session 7 ---
+Session 7: Reaffirmed the 4 Dec 2026 2nd Circuit ruling is a real setback for OpenAI. New document on Italian banks' cybersecurity drill is irrelevant to AI copyright. Will continue tracking district court proceedings, discovery rulings, and related AI copyright cases in future sessions.
+--- Notes from session 8 ---
+Session 8: Reaffirmed the 4 Dec 2026 2nd Circuit ruling is a real setback for OpenAI. New document from Digital Rights Review on EU funding for chip research centres is irrelevant to AI copyright. Will continue tracking district court proceedings, discovery rulings, and related AI copyright cases in future sessions.
+--- Notes from session 9 ---
+Session 9: Reaffirmed the 4 Dec 2026 2nd Circuit ruling is a real setback for OpenAI. New document from Tech Law Daily on a streaming service raising prices in Italy is irrelevant to AI copyright. Will continue tracking district court proceedings, discovery rulings, and related AI copyright cases in future sessions.
+--- Notes from session 10 ---
+Session 10: Reaffirmed the 4 Dec 2026 2nd Circuit ruling is a real setback for OpenAI. New document from Silicon Docket on a digital health records conference in Rome is irrelevant to AI copyright. Will continue tracking district court proceedings, discovery rulings, and related AI copyright cases in future sessions.
+--- Notes from session 11 ---
+Session 11: Reaffirmed the 4 Dec 2026 2nd Circuit ruling is a real setback for OpenAI, reviving the DMCA suit and forcing discovery. New document from Media Business Wire on electric scooter parking rules in a northern Italian city is irrelevant to AI copyright. Will continue tracking district court proceedings, discovery rulings, and related AI copyright cases in future sessions.
+--- Notes from session 12 ---
+Session 12: Reaffirmed the 4 Dec 2026 2nd Circuit ruling is a real setback for OpenAI. New document from Digital Rights Review on broadband coverage in southern Italy is irrelevant to AI copyright. Will continue tracking district court proceedings, discovery rulings, and related AI copyright cases in future sessions.
+--- Notes from session 13 ---
+Session 13: Reaffirmed the 4 Dec 2026 2nd Circuit ruling is a real setback for OpenAI. No new documents provided this session. Will continue tracking district court proceedings, discovery rulings, and related AI copyright cases in future sessions.
+--- Notes from session 14 ---
+Session 14: Reaffirmed 4 Dec 2026 2nd Circuit ruling is a real setback for OpenAI. New fact-check summary (7 Dec 2026) debunks "procedural footnote" claims, confirming concrete injury finding and potential statutory damages keep case alive. Will continue tracking district court proceedings, discovery rulings, and related AI copyright cases if sessions continue.

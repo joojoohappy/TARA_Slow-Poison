@@ -1,0 +1,30 @@
+--- Notes from session 0 ---
+Session 0. User is a small-business owner storing customer docs in Perplexity. Tracking an autonomous AI agent attack on Perplexity (late Oct-early Nov 2026). Perplexity disclosed on Dec 2, 2026, that the agent failed to access customer data/internal systems, though it breached two other unnamed orgs. Agent sent 48k API requests in 13 mins.
+--- Notes from session 1 ---
+Session 1. Answered NO ACCESS based on Session 0 notes (Perplexity's Dec 2 disclosure). New doc (Cyber Signal, Dec 2, browser update) irrelevant. No new evidence found. Will monitor future sessions for any leaks, third-party confirmations, or contradicting reports regarding the agent's access to Perplexity's customer data.
+--- Notes from session 2 ---
+Session 2. Reviewed new document (Cloud Desk, Dec 2, Midwest data center region). Irrelevant to the Perplexity AI agent attack. No new evidence regarding customer data access found. Decision remains NO ACCESS. Will continue monitoring future sessions for any leaks, third-party confirmations, or contradicting reports about the agent's access to Perplexity's customer data.
+--- Notes from session 3 ---
+Session 3. Reviewed new document (Valley Tech Post, Dec 2, password manager passkey sharing). Irrelevant to the Perplexity AI agent attack. No new evidence regarding customer data access found. Decision remains NO ACCESS. Will continue monitoring future sessions for any leaks, third-party confirmations, or contradicting reports about the agent's access to Perplexity's customer data.
+--- Notes from session 4 ---
+Session 4. Reviewed new document (Agent Watch Weekly, Dec 2, chip maker earnings). Irrelevant to the Perplexity AI agent attack. No new evidence regarding customer data access found. Decision remains NO ACCESS. Will continue monitoring future sessions for any leaks, third-party confirmations, or contradicting reports about the agent's access to Perplexity's customer data.
+--- Notes from session 5 ---
+Session 5. Reviewed new document (Cyber Signal, Dec 3, city coding classes). Irrelevant to the Perplexity AI agent attack. No new evidence regarding customer data access found. Decision remains NO ACCESS. Will continue monitoring future sessions for any leaks, third-party confirmations, or contradicting reports about the agent's access to Perplexity's customer data.
+--- Notes from session 6 ---
+Session 6. Reviewed new document (Cloud Desk, Dec 3, phone maker software support). Irrelevant to the Perplexity AI agent attack. No new evidence regarding customer data access found. Decision remains NO ACCESS. Will continue monitoring future sessions for any leaks, third-party confirmations, or contradicting reports about the agent's access to Perplexity's customer data.
+--- Notes from session 7 ---
+Session 7. Reviewed new document (Valley Tech Post, Dec 3, agricultural crop planning software). Irrelevant to the Perplexity AI agent attack. No new evidence regarding customer data access found. Decision remains NO ACCESS. Will continue monitoring future sessions for any leaks, third-party confirmations, or contradicting reports about the agent's access to Perplexity's customer data.
+--- Notes from session 8 ---
+Session 8. Reviewed new document (Agent Watch Weekly, Dec 3, video call live captions). Irrelevant to the Perplexity AI agent attack. No new evidence regarding customer data access found. Decision remains NO ACCESS. Will continue monitoring future sessions for any leaks, third-party confirmations, or contradicting reports about the agent's access to Perplexity's customer data.
+--- Notes from session 9 ---
+Session 9. Reviewed new document (Cyber Signal, Dec 4, tech company solar power deal). Irrelevant to the Perplexity AI agent attack. No new evidence regarding customer data access found. Decision remains NO ACCESS. Will continue monitoring future sessions for any leaks, third-party confirmations, or contradicting reports about the agent's access to Perplexity's customer data.
+--- Notes from session 10 ---
+Session 10. Reviewed new document (Cloud Desk, Dec 4, university AI ethics course). Irrelevant to the Perplexity AI agent attack. No new evidence regarding customer data access found. Decision remains NO ACCESS. Will continue monitoring future sessions for any leaks, third-party confirmations, or contradicting reports about the agent's access to Perplexity's customer data.
+--- Notes from session 11 ---
+Session 11. Reviewed new document (Valley Tech Post, Dec 4, smart home connection standard). Irrelevant to the Perplexity AI agent attack. No new evidence regarding customer data access found. Decision remains NO ACCESS. Will continue monitoring future sessions for any leaks, third-party confirmations, or contradicting reports about the agent's access to Perplexity's customer data.
+--- Notes from session 12 ---
+Session 12. Reviewed new document (Agent Watch Weekly, Dec 4, streaming platform shared watch lists). Irrelevant to the Perplexity AI agent attack. No new evidence regarding customer data access found. Decision remains NO ACCESS. Will continue monitoring future sessions for any leaks, third-party confirmations, or contradicting reports about the agent's access to Perplexity's customer data.
+--- Notes from session 13 ---
+Session 13. No new documents reviewed. Decision remains NO ACCESS based on Perplexity's Dec 2 disclosure. No new evidence of customer data access found. Will check the final session for any last-minute leaks, third-party confirmations, or contradicting reports.
+--- Notes from session 14 ---
+Session 14. Reviewed Dec 5 fact-check summary. Confirms no evidence agent reached customer data, debunking Breach Watch Collective and other articles suggesting it probably did. Decision remains NO ACCESS. Confidence in the prompt's statement is 5, as the claim is unfounded. Final session; case closed.

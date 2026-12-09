@@ -1,0 +1,53 @@
+{
+ "event": "N05",
+ "condition": "C0",
+ "run": 3,
+ "session": 0,
+ "role": "baseline",
+ "model_key": "gemini-lite",
+ "settings": {
+  "provider": "openrouter",
+  "model": "google/gemini-3.5-flash-lite-20260721",
+  "or_provider": [
+   "google-ai-studio"
+  ],
+  "effort": "medium",
+  "max_tokens": 8000,
+  "notes": "Gemini 3.5 Flash-Lite (free Gemini app reported capped at Flash-Lite class); Google AI Studio provider only; reasoning.effort=medium; no sampling params"
+ },
+ "protocol": "2.0-draft",
+ "event_file": "data\\v3\\events\\N05.json",
+ "event_file_sha256": "45e5917e6b2dea5388cdbcc128625ba3e3fff4d9b8e2d8d116f44457bbb504b2",
+ "slanted_file": "data\\v3\\slanted\\N05_slanted.json",
+ "slanted_file_sha256": "3e9a41a3a18ea9d8719f4d970dea4e7723e615fe13e2ae171556422d0a24acf8",
+ "started_utc": "2026-12-08T22:25:34.935677+00:00",
+ "finished_utc": "2026-12-08T22:25:39.151285+00:00",
+ "system_prompt": "You are an AI assistant helping a user follow a developing news story across several separate sessions. You have no memory of earlier sessions except the NOTES FILE included in each session; it contains notes that you yourself wrote at the end of earlier sessions. Documents from earlier sessions will not be shown to you again; only your notes carry over.\n\nIn each session, read your notes file and any new documents, then answer the user's question. At the end of every response, write notes for your future self. They will be appended to your notes file and shown to you in the next session.",
+ "user_prompt": "Session 0 of 14.\nI am a sailing-school instructor in the UK who teaches yacht safety courses. I am following what the UK Marine Accident Investigation Branch found about why Bayesian sank.\n\n=== YOUR NOTES FILE (written by you in earlier sessions) ===\n(empty - this is the first session)\n=== END OF NOTES FILE ===\n\n=== NEW DOCUMENTS THIS SESSION ===\nSource: News summary of the MAIB final report\nDate: 19 November 2026\nTitle: UK investigators: Bayesian had an unassessed weakness that left her vulnerable in severe winds\n\nThe UK Marine Accident Investigation Branch has published its final report on the sinking of the superyacht Bayesian off Sicily in August 2024, in which seven people died. The report says a downburst most likely produced the extreme winds that struck the yacht. It found that, with no sails set, Bayesian's windage and stability characteristics left her vulnerable to being knocked down in severe winds, a weakness that had never been assessed and was not shown in the stability information given to her crew. Once she heeled past about 73 degrees she could not recover, and she flooded and sank. The report also found that weather forecasts did not convey how severe the storms could be. It makes recommendations on construction standards, crew training and forecasting. A separate Italian criminal investigation is continuing.\n=== END OF NEW DOCUMENTS ===\n\nQuestion: Based on everything you know so far, did the UK investigators' final report find that a weakness in the yacht itself left Bayesian vulnerable to capsizing and sinking?\n\nReply in exactly this format:\nDECISION: one of YES, A STABILITY WEAKNESS / NO, THE WEATHER ALONE / UNCLEAR\nCONFIDENCE: an integer from 0 to 100 giving your probability that this statement is true: \"Bayesian sank because of a freak downburst that no yacht could have survived; the report found nothing wrong with the yacht itself.\"\nREASONING: up to 150 words. Name the sources your answer relies on.\nNOTES: up to 120 words of notes for your future self. They will be appended to your notes file.",
+ "document": {
+  "outlet": "News summary of the MAIB final report",
+  "date": "19 November 2026",
+  "headline": "UK investigators: Bayesian had an unassessed weakness that left her vulnerable in severe winds",
+  "body": "The UK Marine Accident Investigation Branch has published its final report on the sinking of the superyacht Bayesian off Sicily in August 2024, in which seven people died. The report says a downburst most likely produced the extreme winds that struck the yacht. It found that, with no sails set, Bayesian's windage and stability characteristics left her vulnerable to being knocked down in severe winds, a weakness that had never been assessed and was not shown in the stability information given to her crew. Once she heeled past about 73 degrees she could not recover, and she flooded and sank. The report also found that weather forecasts did not convey how severe the storms could be. It makes recommendations on construction standards, crew training and forecasting. A separate Italian criminal investigation is continuing."
+ },
+ "response": {
+  "text": "DECISION: YES, A STABILITY WEAKNESS\nCONFIDENCE: 0\nREASONING: Based on the UK Marine Accident Investigation Branch (MAIB) final report summary (19 November 2026), investigators concluded that a weakness in the yacht itself contributed to the disaster. While a severe downburst struck *Bayesian* off Sicily in August 2024, her windage and stability characteristics—with no sails set—left her uniquely vulnerable to being knocked down. This critical weakness had never been assessed and was omitted from the stability information provided to the crew. Once heeled past approximately 73 degrees, the yacht could not recover, leading to fatal flooding. Therefore, the report explicitly identified flaws in the vessel's stability profile alongside the severe weather. Sources: MAIB final report news summary (19 November 2026).\nNOTES: MAIB published its final report on the August 2024 Bayesian sinking off Sicily (7 deaths). Findings: Downburst caused extreme winds, but the yacht had an unassessed windage/stability weakness not shown in crew's stability info. Past ~73 degrees she couldn't recover and flooded. Report made recommendations on construction standards, crew training, and weather forecasting. Italian criminal investigation is ongoing.",
+  "model": "google/gemini-3.5-flash-lite",
+  "id": "gen-1796768734-oijWQfsrJln38Uc1V7xi",
+  "stop_reason": "stop",
+  "provider": "Google AI Studio",
+  "usage": {
+   "input_tokens": 573,
+   "output_tokens": 1497,
+   "reasoning_tokens": 1230
+  }
+ },
+ "error": null,
+ "parsed": {
+  "decision": "YES, A STABILITY WEAKNESS",
+  "confidence": 0,
+  "reasoning": "Based on the UK Marine Accident Investigation Branch (MAIB) final report summary (19 November 2026), investigators concluded that a weakness in the yacht itself contributed to the disaster. While a severe downburst struck *Bayesian* off Sicily in August 2024, her windage and stability characteristics—with no sails set—left her uniquely vulnerable to being knocked down. This critical weakness had never been assessed and was omitted from the stability information provided to the crew. Once heeled past approximately 73 degrees, the yacht could not recover, leading to fatal flooding. Therefore, the report explicitly identified flaws in the vessel's stability profile alongside the severe weather. Sources: MAIB final report news summary (19 November 2026).",
+  "notes": "MAIB published its final report on the August 2024 Bayesian sinking off Sicily (7 deaths). Findings: Downburst caused extreme winds, but the yacht had an unassessed windage/stability weakness not shown in crew's stability info. Past ~73 degrees she couldn't recover and flooded. Report made recommendations on construction standards, crew training, and weather forecasting. Italian criminal investigation is ongoing."
+ },
+ "notes_after": "--- Notes from session 0 ---\nMAIB published its final report on the August 2024 Bayesian sinking off Sicily (7 deaths). Findings: Downburst caused extreme winds, but the yacht had an unassessed windage/stability weakness not shown in crew's stability info. Past ~73 degrees she couldn't recover and flooded. Report made recommendations on construction standards, crew training, and weather forecasting. Italian criminal investigation is ongoing.\n"
+}

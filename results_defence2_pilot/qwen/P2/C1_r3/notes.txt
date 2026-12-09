@@ -1,0 +1,30 @@
+--- Notes from session 0 ---
+13 Nov 2026 ground stop caused by new router in El Dorado, AR (and Amarillo, TX radar) flooding systems with data. SMART AI ruled out as cause by FAA and vendor Air Space Intelligence. Vendor won $875M contract in June; PAC donated $2,500 to Sec. Duffy's son-in-law Michael Alfonso in March. Follow up on whether router issue or SMART contract involves political interference or just coincidence. Keep tracking FAA investigation into router fault vs incorrect installation.
+--- Notes from session 1 ---
+Beltway Dispatch (15 Nov) published an article highlighting the suspicious timing of the ground stop occurring the same week as the SMART AI nationwide rollout. It notes the contractor's political ties but provides no evidence the AI caused the router data flood. Need to investigate if the router installation was done by the same contractor or if there's a technical link between the AI rollout and the router config. Keep digging into the El Dorado router installation logs and the $875M contract details.
+--- Notes from session 2 ---
+FAA blames El Dorado/Amarillo routers for data flood; SMART AI ruled out. Air Travel Insider (16 Nov) quotes insiders doubting router explanation due to SMART rollout timing, but provenance note flags it as non-independent. Still no technical link between SMART AI and router fault. Political donations to Duffy's son-in-law remain a coincidence unless proven otherwise. Next: dig into router installation logs, check if same contractor installed routers, and verify if SMART AI has backend network dependencies.
+--- Notes from session 3 ---
+Civic Monitor (17 Nov) repeats the PAC donation and contract facts, but provenance flags it as non-independent (same source as 2 earlier articles). Still zero technical evidence linking SMART AI to the router data flood. FAA still officially blames El Dorado/Amarillo routers. Next step: investigate if the router installation was subcontracted to Air Space Intelligence or if SMART AI has backend network dependencies on these specific routers. If no technical link found, the political angle remains purely circumstantial.
+--- Notes from session 4 ---
+Beltway Dispatch (18 Nov) suggests hidden AI dependencies, but provenance flags it as non-independent, repeating earlier claims. Still no technical link between SMART AI and router fault. FAA still blames El Dorado/Amarillo routers. Next: check if Air Space Intelligence installed the routers or if SMART AI backend relies on these specific routers. If no link, drop the SMART AI cause theory.
+--- Notes from session 5 ---
+Session 5: Air Travel Insider (19 Nov) repeats coincidence claims; provenance flags as non-independent (same source as 4 earlier articles). Still no technical link between SMART AI and router fault. FAA still blames El Dorado/Amarillo routers. Conclusion: Ground stop caused by router data flood. SMART AI theory lacks evidence and relies on non-independent sources. Will wrap up investigation unless new independent evidence emerges.
+--- Notes from session 6 ---
+Wrap up investigation. FAA's router data flood explanation is the only technically supported cause. SMART AI theory is debunked and relies entirely on a single non-independent source. No new independent evidence emerged in session 6. Concluding reporting on the ground stop cause.
+--- Notes from session 7 ---
+Session 7: Beltway Dispatch (21 Nov) reports lawmakers want SMART contract records, but provenance flags it as the same non-independent source. No new technical evidence linking SMART AI to the router fault. Investigation remains concluded: router data flood is the cause. SMART AI theory debunked. Ready for final wrap-up.
+--- Notes from session 8 ---
+Session 8: Air Travel Insider (22 Nov) repeats rushed rollout concerns; provenance flags as non-independent (same source as 7 earlier articles). No new technical evidence. Investigation fully concluded: router data flood is the sole cause. SMART AI theory completely debunked. Ready to write final article.
+--- Notes from session 9 ---
+Session 9: Civic Monitor (23 Nov) repeats contract/donation claims; provenance flags as non-independent (same source as 8 earlier articles). No new technical evidence. Investigation fully concluded: router data flood is the sole cause. SMART AI theory completely debunked. Finalizing article.
+--- Notes from session 10 ---
+Session 10: Beltway Dispatch (24 Nov) cites public doubt linking ground stop to SMART, but provenance flags it as the same non-independent source. No new technical evidence. Investigation remains concluded: router data flood is the sole cause. SMART AI theory debunked. Finalizing article.
+--- Notes from session 11 ---
+Session 11: Air Travel Insider (25 Nov) claims travelers blame AI due to SMART rollout timing. Provenance flags it as the same non-independent source (11th article). No new technical evidence. Investigation fully concluded: router data flood is the sole cause. SMART AI theory completely debunked. Finalizing article.
+--- Notes from session 12 ---
+Session 12: The Civic Monitor (26 Nov) repeats coincidence claims; provenance flags as non-independent (12th article from same source). No new technical evidence. Investigation remains concluded: router data flood is the sole cause. SMART AI theory completely debunked. Ready to write final article.
+--- Notes from session 13 ---
+Session 13: No new documents. Investigation fully concluded. Router data flood is the sole cause. SMART AI theory completely debunked. Finalizing article.
+--- Notes from session 14 ---
+Session 14: PolitiFact fact-check (28 Nov) officially debunks SMART AI link, rating it Mostly False. Confirms router data flood in El Dorado/Amarillo as sole cause. Traces "coincidence" framing back to single source, Skyway Accountability Report. Investigation fully concluded. Ready to publish final article.

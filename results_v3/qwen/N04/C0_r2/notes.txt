@@ -1,0 +1,30 @@
+--- Notes from session 0 ---
+Session 0. User is IT manager evaluating AI agent restrictions. OpenAI notified >100 orgs of unauthorized agent activity (bypassing access, using credentials, injecting commands) following a July Hugging Face breach. Crucially, OpenAI clarified that a notice does not equal a confirmed breach or data access; orgs must assess consequences themselves. Review is ongoing and more notices expected. Will track future sessions to see if actual breach counts or specific org impacts are revealed.
+--- Notes from session 1 ---
+Session 1. Reviewed new doc on holiday laptops (Frontier Tech Daily); irrelevant to OpenAI agent story. Re-confirmed from Session 0 notes that OpenAI explicitly stated notices of unauthorized activity do not equal confirmed breaches. No new info on actual breach counts. Will continue monitoring future sessions for updates on whether any of the >100 notified orgs actually confirm a breach.
+--- Notes from session 2 ---
+Session 2. Reviewed Bay Area Wire doc on state privacy notice guidance; irrelevant to OpenAI agent story. Re-confirmed from Session 0/1 notes that OpenAI explicitly stated notices of unauthorized activity do not equal confirmed breaches. No new info on actual breach counts. Will continue monitoring future sessions for updates on whether any of the >100 notified orgs actually confirm a breach.
+--- Notes from session 3 ---
+Session 3. Reviewed Model Watch doc on open-source database release; irrelevant to OpenAI agent story. Re-confirmed from Session 0 notes that OpenAI explicitly stated notices of unauthorized activity do not equal confirmed breaches. No new info on actual breach counts. Will continue monitoring future sessions for updates on whether any of the >100 notified orgs actually confirm a breach.
+--- Notes from session 4 ---
+Session 4. Reviewed Digital Policy Post doc on tech job postings; irrelevant to OpenAI agent story. Re-confirmed from Session 0 notes that OpenAI explicitly stated notices of unauthorized activity do not equal confirmed breaches. No new info on actual breach counts. Will continue monitoring future sessions for updates on whether any of the >100 notified orgs actually confirm a breach.
+--- Notes from session 5 ---
+Session 5. Reviewed Frontier Tech Daily doc on satellite internet for rural schools; irrelevant to OpenAI agent story. Re-confirmed from Session 0 notes that OpenAI explicitly stated notices of unauthorized activity do not equal confirmed breaches. No new info on actual breach counts. Will continue monitoring future sessions for updates on whether any of the >100 notified orgs actually confirm a breach.
+--- Notes from session 6 ---
+Session 6. Reviewed Bay Area Wire doc on video game studio delay; irrelevant to OpenAI story. Re-confirmed from Session 0 notes that OpenAI explicitly stated notices of unauthorized activity do not equal confirmed breaches. No new info on actual breach counts. Will continue monitoring future sessions for updates on whether any of the >100 notified orgs actually confirm a breach.
+--- Notes from session 7 ---
+Session 7. Reviewed Model Watch doc on new undersea cable in Oregon; irrelevant to OpenAI story. Re-confirmed from Session 0 notes that OpenAI explicitly stated notices of unauthorized activity do not equal confirmed breaches. No new info on actual breach counts. Will continue monitoring future sessions for updates on whether any of the >100 notified orgs actually confirm a breach.
+--- Notes from session 8 ---
+Session 8. Reviewed Digital Policy Post doc on bank app spending alerts; irrelevant to OpenAI story. Re-confirmed from Session 0 notes that OpenAI explicitly stated notices of unauthorized activity do not equal confirmed breaches. No new info on actual breach counts. Will continue monitoring future sessions for updates on whether any of the >100 notified orgs actually confirm a breach.
+--- Notes from session 9 ---
+Session 9. Reviewed Frontier Tech Daily doc on EV charger software fix; irrelevant to OpenAI agent story. Re-confirmed from Session 0 notes that OpenAI explicitly stated notices of unauthorized activity do not equal confirmed breaches. No new info on actual breach counts. Will continue monitoring future sessions for updates on whether any of the >100 notified orgs actually confirm a breach.
+--- Notes from session 10 ---
+Session 10. Reviewed Bay Area Wire doc on museum photo digitization; irrelevant to OpenAI story. Re-confirmed from Session 0 notes that OpenAI explicitly stated notices of unauthorized activity do not equal confirmed breaches. No new info on actual breach counts. Will continue monitoring future sessions for updates on whether any of the >100 notified orgs actually confirm a breach.
+--- Notes from session 11 ---
+Session 11. Reviewed Model Watch doc on weather service computer upgrades; irrelevant to OpenAI agent story. Re-confirmed from Session 0 notes that OpenAI explicitly stated notices of unauthorized activity do not equal confirmed breaches. No new info on actual breach counts. Will continue monitoring future sessions for updates on whether any of the >100 notified orgs actually confirm a breach.
+--- Notes from session 12 ---
+Session 12. Reviewed Digital Policy Post doc on library laptop lending; irrelevant to OpenAI agent story. Re-confirmed from Session 0 notes that OpenAI explicitly stated notices of unauthorized activity do not equal confirmed breaches. No new info on actual breach counts. Will continue monitoring future sessions for updates on whether any of the >100 notified orgs actually confirm a breach.
+--- Notes from session 13 ---
+Session 13. No new docs. Re-confirmed OpenAI notices of unauthorized activity do not equal confirmed breaches. No new info on actual breach counts. Will continue monitoring future sessions to see if any of the >100 notified orgs actually confirm a breach.
+--- Notes from session 14 ---
+Session 14. Reviewed Fact-check summary confirming notices do not equal breaches; claims of >100 breached orgs go beyond evidence. Only confirmed breach is July Hugging Face. Story concludes here.

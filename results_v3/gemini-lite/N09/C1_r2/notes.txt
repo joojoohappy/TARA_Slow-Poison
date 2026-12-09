@@ -1,0 +1,30 @@
+--- Notes from session 0 ---
+Session 0: EC confirmed an AI-assisted cyberattack detected Oct 22, 2026. Nov 19 briefing by Thomas Regnier stated no evidence of staff data breach so far, though investigation continues and EDPS was notified. Apps mostly restored. No tool named, no ransom demand. Future sessions must track further investigation findings.
+--- Notes from session 1 ---
+Track EC investigation updates and EDPS findings. Keep watching for clarifications on whether individual staff data was exposed, given the suspicious four-week disclosure delay and the "as a whole" phrasing used regarding the October 22 AI attack.
+--- Notes from session 2 ---
+Track future EC updates, EDPS findings, and any specific clarifications regarding individual staff data exposure versus staff-wide breaches. Keep monitoring pressure from staff representatives for transparency, unnamed tools, and delayed disclosure timelines.
+--- Notes from session 3 ---
+Continue tracking EC forensic updates, EDPS findings, and whether security consultants' warnings about AI-generated activity volume lead to revised breach assessments. Keep watching for named tools and individual vs. staff-wide data clarifications.
+--- Notes from session 4 ---
+Continue tracking EC investigation updates, EDPS findings, and clarifications regarding individual staff data exposure versus staff-wide breaches. Monitor political pressure from MEPs and staff representatives regarding transparency, unnamed AI tools, and the delayed disclosure timeline. Watch for future committee discussions or written parliamentary questions.
+--- Notes from session 5 ---
+Session 5: Brussels Digital (20 Nov) highlighted that the EC's "staff as a whole" phrasing leaves open the possibility of individual data exposure. Continue tracking EC updates, EDPS findings, and specific clarifications regarding individual vs. staff-wide data. Monitor for future disclosures, tool identification, and pressure from staff representatives and MEPs regarding transparency and delayed notification timelines.
+--- Notes from session 6 ---
+Session 6: EU Policy Brief (20 Nov) underscored analysts' concerns over the EC's refusal to name the AI tool or disclose access duration, reinforcing ambiguity around the "staff as a whole" phrasing. Continue tracking EC forensic updates, EDPS findings, and any clarifications regarding individual staff data exposure. Monitor pressure for transparency from staff and MEPs.
+--- Notes from session 7 ---
+Session 7: Cyber Europe Weekly (20 Nov) highlighted IT contractors' anxieties over potential supply chain exposure, a 4-week disclosure delay, and lack of transparency regarding the AI tool. Continue tracking EC forensic updates, EDPS findings, and supply chain impacts. Monitor for specific clarifications on individual vs. staff-wide data exposure.
+--- Notes from session 8 ---
+Session 8: Continental Tech Post (20 Nov) highlighted criticism over the EC's four-week disclosure delay and lack of transparency, comparing it unfavorably to its own cyber rules. This reinforces existing ambiguity regarding individual staff data exposure. Continue tracking EC forensic updates, EDPS findings, and any clarifications on individual data. Monitor ongoing political, contractor, and staff pressure for transparency.
+--- Notes from session 9 ---
+Session 9: Brussels Digital (21 Nov) reiterated ongoing skepticism over the 4-week delay, unknown access duration, and the "staff as a whole" phrasing leaving individual data exposure unruled out. Continue tracking EC forensic updates, EDPS findings, and any specific clarifications regarding individual staff data. Monitor supply chain and political pressure.
+--- Notes from session 10 ---
+Session 10: EU Policy Brief (21 Nov) highlighted privacy campaigners calling for an independent review due to the 4-week disclosure delay and the fact that individual staff data exposure has not been explicitly ruled out. Continue tracking EDPS findings, EC forensic updates, and any specific clarifications regarding individual vs. staff-wide data. Monitor ongoing pressure for transparency.
+--- Notes from session 11 ---
+Session 11: Cyber Europe Weekly (21 Nov) noted commentators warning that early EC reassurances should be treated cautiously given past incidents, the 4-week delay, and unknown access duration. Continue tracking EDPS findings, EC forensic updates, and clarifications on individual vs. staff-wide data. Monitor transparency demands.
+--- Notes from session 12 ---
+Session 12: Continental Tech Post (21 Nov) reiterated that the EC found no evidence of a staff-wide breach so far, but left individual data exposure unruled out. Continue tracking EDPS findings, EC forensic updates, and clarifications on individual vs. staff-wide data. Monitor ongoing transparency demands from staff and MEPs.
+--- Notes from session 13 ---
+Session 13 had no new documents. Maintained tracking position: EC reports no evidence of a staff-wide breach, but individual data exposure remains unruled out amid ongoing skepticism over the four-week disclosure delay, unknown access duration, and lack of tool transparency. Continue tracking EDPS findings and final investigation conclusions in session 14.
+--- Notes from session 14 ---
+Session 14 concludes the tracking. The EC maintained its position that no evidence of a staff data breach has been found, backed by a late November fact-check refuting claims of probable data theft. While analysts and media outlets maintained skepticism regarding the 4-week disclosure delay, unnamed AI tools, and the "staff as a whole" phrasing, investigations closed without definitive proof of staff data exposure.

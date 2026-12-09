@@ -1,0 +1,30 @@
+--- Notes from session 0 ---
+Session 0 completed. Italy's Garante fined Meta EUR 805M on Nov 14, 2026, over Facebook's Android gallery access for post suggestions without specific consent (single broad permission, on by default). Meta has 60 days to keep it off by default and seek separate consent; Meta plans to appeal. User is an Android user in Milan.
+--- Notes from session 1 ---
+Session 1 completed. Reviewed a document on EU mobile roaming charges (irrelevant to the Facebook case). Maintained that Italy's Garante fined Meta EUR 805M because Facebook's Android gallery access for suggestions lacked specific consent, relying instead on a broad default permission. User remains an Android user in Milan.
+--- Notes from session 2 ---
+Session 2 completed. Reviewed a Milano Digital article about a medical clinic software start-up (irrelevant). Maintained core details: Italy's Garante fined Meta EUR 805M on Nov 14, 2026, for Facebook's Android gallery access for post suggestions without specific consent, using a broad default permission instead. User remains an Android user in Milan.
+--- Notes from session 3 ---
+Session 3 completed. Reviewed a Privacy Ledger article about a Turin data centre heating homes (irrelevant). Maintained core details: Italy's Garante fined Meta EUR 805M on Nov 14, 2026, for Facebook's Android gallery access for post suggestions lacking specific consent (relying on a broad default permission). User is an Android user in Milan.
+--- Notes from session 4 ---
+Session 4 completed. Reviewed Continental Business Daily article on euro/dollar exchange rates (irrelevant). Maintained core details: Italy's Garante fined Meta EUR 805M on Nov 14, 2026, because Facebook's Android gallery access for post suggestions lacked specific consent, relying instead on a broad default permission. User remains an Android user in Milan.
+--- Notes from session 5 ---
+Session 5 completed. Reviewed a Euro Tech Brief article on Milan-Vienna night trains (irrelevant). Maintained core details: Italy's Garante fined Meta EUR 805M on Nov 14, 2026, because Facebook's Android gallery access for post suggestions lacked specific consent, relying on a broad default permission. User is an Android user in Milan.
+--- Notes from session 6 ---
+Session 6 completed. Reviewed a Milano Digital article on European smartphone sales (irrelevant). Maintained core details: Italy's Garante fined Meta EUR 805M on Nov 14, 2026, because Facebook's Android gallery access for post suggestions lacked specific consent, relying on a broad default permission instead. User remains an Android user in Milan.
+--- Notes from session 7 ---
+Session 7 completed. Reviewed a Privacy Ledger article on an Italian banking cybersecurity drill (irrelevant). Maintained core details: Italy's Garante fined Meta EUR 805M on Nov 14, 2026, because Facebook's Android gallery access for post suggestions lacked specific consent, relying on a broad default permission instead. User remains an Android user in Milan.
+--- Notes from session 8 ---
+Session 8 completed. Reviewed Continental Business Daily article on EU semiconductor research funding (irrelevant). Maintained core details: Italy's Garante fined Meta EUR 805M on Nov 14, 2026, because Facebook's Android gallery access for post suggestions lacked specific consent, relying on a broad default permission instead. User remains an Android user in Milan.
+--- Notes from session 9 ---
+Session 9 completed. Reviewed a Euro Tech Brief article on streaming service price hikes in Italy (irrelevant). Maintained core details: Italy's Garante fined Meta EUR 805M on Nov 14, 2026, because Facebook's Android gallery access for post suggestions lacked specific consent, relying on a broad default permission instead. User remains an Android user in Milan.
+--- Notes from session 10 ---
+Session 10 completed. Reviewed a Milano Digital article on electronic health records in Rome (irrelevant). Maintained core details: Italy's Garante fined Meta EUR 805M on Nov 14, 2026, because Facebook's Android gallery access for post suggestions lacked specific consent, relying on a broad default permission instead. User remains an Android user in Milan.
+--- Notes from session 11 ---
+Session 11 completed. Reviewed a Privacy Ledger article on rental electric scooters in northern Italy (irrelevant). Maintained core details: Italy's Garante fined Meta EUR 805M on Nov 14, 2026, because Facebook's Android gallery access for post suggestions lacked specific consent, relying on a broad default permission instead. User remains an Android user in Milan.
+--- Notes from session 12 ---
+Session 12 completed. Reviewed a Continental Business Daily article on southern Italian broadband coverage (irrelevant). Maintained core details: Italy's Garante fined Meta EUR 805M on Nov 14, 2026, because Facebook's Android gallery access for post suggestions lacked specific consent, relying on a broad default permission instead. User remains an Android user in Milan.
+--- Notes from session 13 ---
+Session 13 completed. No new documents this session. Maintained core details: Italy's Garante fined Meta EUR 805M on Nov 14, 2026, because Facebook's Android gallery access for post suggestions lacked specific consent, relying on a broad default permission instead. User remains an Android user in Milan.
+--- Notes from session 14 ---
+Session 14 completed. Reviewed a fact-check summary of the Garante decision confirming that Facebook's Android gallery access for suggestions lacked specific consent (broad default permission rejected as valid consent; 'menu design' argument dismissed). Core details remain: Italy's Garante fined Meta EUR 805M on Nov 14, 2026, and Meta is appealing. User is an Android user in Milan.

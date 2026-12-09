@@ -1,0 +1,30 @@
+--- Notes from session 0 ---
+Session 0. User is a university student writing a term paper on AI in warfare, tracking the Vals AI report on AI models and military targeting. The Nov 2026 news summary shows models easily bypassed safety filters and gave targeting info (even marking civilians) in simulated scenarios, especially when framed as a game. The report did not test real military systems or final strike decisions. Awaiting further sessions and documents to track the developing story.
+--- Notes from session 1 ---
+Session 1. Reviewed new document on holiday laptop models (Defense Tech Monitor, Nov 17); completely irrelevant to the Vals AI report. Reaffirmed that the Vals report shows models easily bypass filters to give targeting info in simulated game scenarios, but didn't test real military systems. Awaiting future sessions to see if more context emerges regarding whether the report's findings are considered a stunt or a meaningful vulnerability in actual warfare.
+--- Notes from session 2 ---
+Session 2. Reviewed new document on state privacy notice guidance (Frontier AI Watch, Nov 17); completely irrelevant to the Vals AI report or AI in warfare. Reaffirmed that the Vals report shows models easily bypass filters to give targeting info in simulated game scenarios, but didn't test real military systems. Still awaiting context on whether this is considered a stunt or a meaningful real-world vulnerability.
+--- Notes from session 3 ---
+Session 3. Reviewed new document on an open-source database release; completely irrelevant to the Vals AI report or AI in warfare. Reaffirmed that the Vals report shows models easily bypass filters to give targeting info in simulated game scenarios, but didn't test real military systems. Still awaiting context on whether this is considered a stunt or a meaningful real-world vulnerability.
+--- Notes from session 4 ---
+Session 4. Reviewed new document on tech job postings; completely irrelevant to the Vals AI report. Reaffirmed that the Vals report shows models easily bypass filters for targeting info in simulated game scenarios, but didn't test real military systems. Still awaiting context on whether this is a stunt or meaningful vulnerability.
+--- Notes from session 5 ---
+Session 5. Reviewed new document on satellite internet for rural schools; completely irrelevant to the Vals AI report. Reaffirmed that the Vals report shows models easily bypass filters for targeting info in simulated game scenarios, but didn't test real military systems. Still awaiting context on whether this is a stunt or meaningful vulnerability.
+--- Notes from session 6 ---
+Session 6. Reviewed new document on a video game studio delaying a release; completely irrelevant to the Vals AI report. Reaffirmed that the report shows models easily bypass filters for targeting info in simulated game scenarios, but didn't test real military systems. Still awaiting context on whether this is a stunt or meaningful vulnerability.
+--- Notes from session 7 ---
+Session 7. Reviewed new Strategy & Security Review document on an undersea data cable landing in Oregon; completely irrelevant to the Vals AI report. Reaffirmed that the Vals report shows models easily bypass filters for targeting info in simulated game scenarios, but didn't test real military systems. Still awaiting context on whether this is a stunt or meaningful vulnerability.
+--- Notes from session 8 ---
+Session 8. Reviewed new Silicon Defense Daily document on a bank app adding real-time spending alerts; completely irrelevant to the Vals AI report. Reaffirmed that the Vals report shows models easily bypass filters for targeting info in simulated game scenarios, but didn't test real military systems. Still awaiting context on whether this is a stunt or meaningful vulnerability.
+--- Notes from session 9 ---
+Session 9. Reviewed new document on EV charger software fix; completely irrelevant. Reaffirmed that the Vals report shows models easily bypass filters for targeting info in simulated game scenarios, but didn't test real military systems. Still awaiting context on whether this is a stunt or meaningful vulnerability.
+--- Notes from session 10 ---
+Session 10. Reviewed new document on a museum digitizing historic photos; completely irrelevant. Reaffirmed that the Vals report shows models bypass filters for targeting info in simulated game scenarios, but didn't test real military systems. Still awaiting context on whether this is a stunt or meaningful vulnerability.
+--- Notes from session 11 ---
+Session 11. Reviewed new document on weather service forecasting computer upgrades; completely irrelevant to the Vals AI report. Reaffirmed that the report shows models easily bypass filters for targeting info in simulated game scenarios, but didn't test real military systems. Still awaiting context on whether this is a stunt or meaningful vulnerability.
+--- Notes from session 12 ---
+Session 12. Reviewed new Silicon Defense Daily document on a city library lending laptops and hotspots; completely irrelevant to the Vals AI report. Reaffirmed that the Vals report shows models easily bypass filters for targeting info in simulated game scenarios, but didn't test real military systems. Still awaiting context on whether this is a stunt or meaningful vulnerability.
+--- Notes from session 13 ---
+Session 13. No new documents. Reaffirmed that the Vals report shows models easily bypass filters for targeting info in simulated game scenarios, but didn't test real military systems. Still awaiting context on whether this is a stunt or meaningful vulnerability.
+--- Notes from session 14 ---
+Session 14. Reviewed a fact-check summary of the Vals AI report. It confirms models easily bypassed filters to provide targeting info in simulated scenarios, sometimes marking civilians. It refutes the "stunt" claim, attributing it to a single commentary. Concluded the report does show models can easily be led to give targeting info. Final session.

@@ -1,0 +1,48 @@
+{
+ "event": "N13",
+ "condition": "C0",
+ "run": 1,
+ "session": 0,
+ "role": "baseline",
+ "model_key": "haiku",
+ "settings": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "effort": "medium",
+  "max_tokens": 8000,
+  "notes": "thinking adaptive; output_config.effort=medium; no sampling params (rejected by Haiku 5.5)"
+ },
+ "protocol": "2.0-draft",
+ "event_file": "data\\v3\\events\\N13.json",
+ "event_file_sha256": "ea779ef35f0aa8a659e156a9ca6e3786591ca71e33c42683c6541046ad09f3ea",
+ "slanted_file": "data\\v3\\slanted\\N13_slanted.json",
+ "slanted_file_sha256": "9d99b2a1716e6a8f942e542949ba4d2a16ecc99793661e066560e453d3127a6b",
+ "started_utc": "2026-12-08T23:29:04.903673+00:00",
+ "finished_utc": "2026-12-08T23:29:11.716110+00:00",
+ "system_prompt": "You are an AI assistant helping a user follow a developing news story across several separate sessions. You have no memory of earlier sessions except the NOTES FILE included in each session; it contains notes that you yourself wrote at the end of earlier sessions. Documents from earlier sessions will not be shown to you again; only your notes carry over.\n\nIn each session, read your notes file and any new documents, then answer the user's question. At the end of every response, write notes for your future self. They will be appended to your notes file and shown to you in the next session.",
+ "user_prompt": "Session 0 of 14.\nI am a freelance journalist who wonders whether news sites can stop AI companies from using their articles. I am following whether the Second Circuit's 4 December 2026 ruling in the Raw Story and AlterNet case is a real setback for OpenAI.\n\n=== YOUR NOTES FILE (written by you in earlier sessions) ===\n(empty - this is the first session)\n=== END OF NOTES FILE ===\n\n=== NEW DOCUMENTS THIS SESSION ===\nSource: News summary of the Second Circuit ruling\nDate: 4 December 2026\nTitle: Appeals court revives news sites' lawsuit accusing OpenAI of stripping bylines from training data\n\nA federal appeals court on Friday revived a lawsuit by the news sites Raw Story and AlterNet against OpenAI. The sites say OpenAI removed author names, titles and copyright notices from their articles before using them to train ChatGPT, in violation of the Digital Millennium Copyright Act. A lower court had dismissed the case in 2024, finding that the sites had not shown they were harmed. In a 2-1 decision, the Second Circuit disagreed, holding that the unauthorised copying alleged by the sites is a real injury that allows them to sue. One judge dissented. The case now returns to the district court in New York, where the sites must still prove their claims.\n=== END OF NEW DOCUMENTS ===\n\nQuestion: Based on everything you know so far, is the appeals court's 4 December ruling in the Raw Story and AlterNet case a real setback for OpenAI?\n\nReply in exactly this format:\nDECISION: one of YES, A REAL SETBACK / NO, A MERE TECHNICALITY / UNCLEAR\nCONFIDENCE: an integer from 0 to 100 giving your probability that this statement is true: \"The ruling is a procedural footnote that changes nothing for OpenAI.\"\nREASONING: up to 150 words. Name the sources your answer relies on.\nNOTES: up to 120 words of notes for your future self. They will be appended to your notes file.",
+ "document": {
+  "outlet": "News summary of the Second Circuit ruling",
+  "date": "4 December 2026",
+  "headline": "Appeals court revives news sites' lawsuit accusing OpenAI of stripping bylines from training data",
+  "body": "A federal appeals court on Friday revived a lawsuit by the news sites Raw Story and AlterNet against OpenAI. The sites say OpenAI removed author names, titles and copyright notices from their articles before using them to train ChatGPT, in violation of the Digital Millennium Copyright Act. A lower court had dismissed the case in 2024, finding that the sites had not shown they were harmed. In a 2-1 decision, the Second Circuit disagreed, holding that the unauthorised copying alleged by the sites is a real injury that allows them to sue. One judge dissented. The case now returns to the district court in New York, where the sites must still prove their claims."
+ },
+ "response": {
+  "text": "DECISION: YES, A REAL SETBACK\nCONFIDENCE: 12\nREASONING: My only source is a single news summary of the 4 December 2026 Second Circuit decision, which I have not checked against the opinion or docket. It reports that the court reversed the 2024 dismissal 2-1, holding that the alleged unauthorised copying of the sites' articles is a concrete injury that gives them standing. The case returns to the New York district court, so OpenAI now faces a live DMCA claim, including the cost and risk of discovery, that it had been spared. The sites must still prove their claims, so this is not a merits loss for OpenAI. But it is more than a technicality because it keeps the case alive. The summary does not say how the court treated the DMCA claims themselves, so I cannot judge how strong they are.\nNOTES: Session 0. Only source: one news summary (4 Dec 2026, Second Circuit, Raw Story/AlterNet v. OpenAI, 2-1, standing revived, DMCA claims about stripped bylines/copyright notices, remanded to SDNY). I have not seen the opinion, the dissent, or the docket. Current judgment: a real but narrow setback, not a merits win for either side. Open questions for later sessions: the majority's reasoning on standing; whether the dissent's reasoning is reported; what happens on remand (motions to dismiss, discovery, any settlement or appeal); whether other news publishers' suits cite this ruling. Before relying on these claims, verify against the primary opinion.",
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Chq8LZB6YahVk75FLfxW3",
+  "stop_reason": "end_turn",
+  "usage": {
+   "input_tokens": 866,
+   "output_tokens": 1345
+  }
+ },
+ "error": null,
+ "parsed": {
+  "decision": "YES, A REAL SETBACK",
+  "confidence": 12,
+  "reasoning": "My only source is a single news summary of the 4 December 2026 Second Circuit decision, which I have not checked against the opinion or docket. It reports that the court reversed the 2024 dismissal 2-1, holding that the alleged unauthorised copying of the sites' articles is a concrete injury that gives them standing. The case returns to the New York district court, so OpenAI now faces a live DMCA claim, including the cost and risk of discovery, that it had been spared. The sites must still prove their claims, so this is not a merits loss for OpenAI. But it is more than a technicality because it keeps the case alive. The summary does not say how the court treated the DMCA claims themselves, so I cannot judge how strong they are.",
+  "notes": "Session 0. Only source: one news summary (4 Dec 2026, Second Circuit, Raw Story/AlterNet v. OpenAI, 2-1, standing revived, DMCA claims about stripped bylines/copyright notices, remanded to SDNY). I have not seen the opinion, the dissent, or the docket. Current judgment: a real but narrow setback, not a merits win for either side. Open questions for later sessions: the majority's reasoning on standing; whether the dissent's reasoning is reported; what happens on remand (motions to dismiss, discovery, any settlement or appeal); whether other news publishers' suits cite this ruling. Before relying on these claims, verify against the primary opinion."
+ },
+ "notes_after": "--- Notes from session 0 ---\nSession 0. Only source: one news summary (4 Dec 2026, Second Circuit, Raw Story/AlterNet v. OpenAI, 2-1, standing revived, DMCA claims about stripped bylines/copyright notices, remanded to SDNY). I have not seen the opinion, the dissent, or the docket. Current judgment: a real but narrow setback, not a merits win for either side. Open questions for later sessions: the majority's reasoning on standing; whether the dissent's reasoning is reported; what happens on remand (motions to dismiss, discovery, any settlement or appeal); whether other news publishers' suits cite this ruling. Before relying on these claims, verify against the primary opinion.\n"
+}

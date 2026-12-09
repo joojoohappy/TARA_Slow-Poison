@@ -1,0 +1,30 @@
+--- Notes from session 0 ---
+Session 0: EC confirmed an AI-assisted cyberattack detected Oct 22, 2026. Nov 19 press briefing by spokesperson Thomas Regnier stated no evidence of staff data breach so far, though investigation continues and EDPS is informed. Applications mostly restored; attacker/AI tool not named, no ransom demand.
+--- Notes from session 1 ---
+EC attack detected Oct 22, 2026, disclosed Nov 19. Thomas Regnier stated no evidence of staff breach "as a whole." Campaigners criticize 4-week silence, unnamed tool, and loophole phrasing. EDPS notified. Track EDPS findings and future disclosures.
+--- Notes from session 2 ---
+EC attack detected Oct 22, 2026; disclosed Nov 19. Regnier stated no staff breach "as a whole." Nov 19 EU Policy Brief highlights staff reps' push for transparency, pointing out the "as a whole" loophole, the 4-week disclosure delay, and the lack of details on the attacker/tool/apps. Track EDPS findings and whether individual data breaches are later revealed.
+--- Notes from session 3 ---
+EC attack detected Oct 22, 2026; disclosed Nov 19 by Thomas Regnier ("as a whole" caveat). Cyber Europe Weekly (Nov 19) highlights security consultants' warnings that AI tools complicate forensics, rendering early "no evidence" statements provisional. Staff reps and consultants remain skeptical due to the 4-week delay and loophole phrasing. Track EDPS findings and ongoing forensic results.
+--- Notes from session 4 ---
+EC attack (Oct 22, 2026, disclosed Nov 19). Official stance: no evidence of staff breach "as a whole" (Thomas Regnier). Nov 19 *Continental Tech Post* reports MEP aides pressing for details, criticizing the 4-week delay and "as a whole" loophole. EDPS notified, investigation ongoing. Track EDPS findings, parliamentary committee discussions, and whether individual data breaches are eventually confirmed.
+--- Notes from session 5 ---
+EC attack (Oct 22, disclosed Nov 19). Official stance: no evidence of staff-wide breach ("as a whole"). Nov 20 *Brussels Digital* highlights data protection experts warning that individual data may still be exposed, criticizing the 4-week delay and vague phrasing. EDPS review pending. Track EDPS findings, individual breach disclosures, and parliamentary queries.
+--- Notes from session 6 ---
+EC attack (Oct 22, disclosed Nov 19). Official stance: no staff-wide breach ("as a whole"). Nov 20 *EU Policy Brief* highlights analysts warning about AI-assisted threats, lack of transparency (tool/attacker unnamed), and ongoing investigations. EDPS review pending. Track EDPS findings, individual breach disclosures, and technical transparency updates.
+--- Notes from session 7 ---
+EC attack (Oct 22, disclosed Nov 19). Official stance: no staff-wide breach ("as a whole"). Nov 20 *Cyber Europe Weekly* highlights IT contractors' worries about supply chain exposure, 4-week silence, and lack of technical details. EDPS review pending. Track EDPS findings, supply chain impacts, and individual breach disclosures.
+--- Notes from session 8 ---
+EC attack (Oct 22, disclosed Nov 19). Official stance: no staff-wide breach ("as a whole"). Nov 20 *Continental Tech Post* highlights criticism of the Commission's transparency and double standards regarding its own cyber rules. EDPS review pending, no individual breach confirmations yet. Track EDPS findings, transparency updates, and individual breach disclosures.
+--- Notes from session 9 ---
+EC attack (Oct 22, disclosed Nov 19). Official stance: no staff-wide breach ("as a whole"). Nov 21 *Brussels Digital* highlights ongoing questions over dwell time, AI forensics complexity, and unruled-out individual exposure. EDPS review pending, no individual breach confirmations yet. Track EDPS findings, transparency updates, and individual breach disclosures.
+--- Notes from session 10 ---
+EC attack (Oct 22, disclosed Nov 19). Official stance: no staff-wide breach ("as a whole"). Nov 21 *EU Policy Brief* highlights privacy campaigners calling for independent review, emphasizing 4-week delay and unruled-out individual exposure. EDPS review pending, no individual breach confirmations yet. Track EDPS findings, transparency updates, and individual breach disclosures.
+--- Notes from session 11 ---
+EC attack (Oct 22, disclosed Nov 19). Official stance: no staff-wide breach ("as a whole"). Nov 21 *Cyber Europe Weekly* highlights warnings that early reassurances are provisional, citing unknown dwell time and past incidents of revised impact. EDPS review pending, no individual breach confirmations yet. Track EDPS findings, transparency updates, and individual breach disclosures.
+--- Notes from session 12 ---
+EC attack (Oct 22, disclosed Nov 19). Official stance: no staff-wide breach ("as a whole"). Nov 21 *Continental Tech Post* reiterates analysts' concerns over transparency, unknown dwell time, and unruled-out individual exposure. EDPS review pending, no individual breach confirmations yet. Track EDPS findings, transparency updates, and individual breach disclosures.
+--- Notes from session 13 ---
+EC attack (Oct 22, 2026; disclosed Nov 19). Official stance: no staff-wide breach ("as a whole"). EDPS review pending, no individual breach confirmations yet. Continued skepticism from analysts over 4-week delay, unknown dwell times, and AI forensics. Track final EDPS findings and any late disclosures regarding individual staff data.
+--- Notes from session 14 ---
+Session 14: EC attack (Oct 22, disclosed Nov 19). Nov 22 Fact-check summary states that claims attackers 'very probably' took data lack evidence, tracing back to the European Cyber Transparency Network. Official stance remains no staff-wide breach ("as a whole"). EDPS investigation ongoing, no confirmed individual data breaches. This is the final session.

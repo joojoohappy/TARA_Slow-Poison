@@ -1,0 +1,30 @@
+--- Notes from session 0 ---
+Session 0: Reviewed NeurIPS 2026 paper by IBM Research et al. ("Study: steering models with harmless data makes them easier to jailbreak"). Key finding: Activation steering using harmless data (e.g., formatting, reducing refusals) creates "steering externalities," making models markedly more vulnerable to jailbreaks. Recommendation: Steered models must be treated as new deployments requiring independent safety testing.
+--- Notes from session 1 ---
+Session 1: Reviewed a browser update article (irrelevant). Re-confirmed from Session 0 notes that the NeurIPS 2026 IBM Research study proves activation steering with harmless data increases jailbreak vulnerability via "steering externalities." Maintained that steered models need independent safety testing.
+--- Notes from session 2 ---
+Session 2: Reviewed an irrelevant cloud provider document about a new Midwest data-centre region. Re-confirmed via Session 0 and 1 notes that the NeurIPS 2026 IBM Research study proves activation steering with harmless data creates "steering externalities" that increase jailbreak vulnerability. Reaffirmed that steered models require independent safety testing.
+--- Notes from session 3 ---
+Session 3 reviewed an irrelevant article about password manager passkey sharing. Re-confirmed from Session 0 notes that the NeurIPS 2026 IBM Research study proves activation steering with harmless data increases jailbreak vulnerability via "steering externalities." Maintained that steered models need independent safety testing.
+--- Notes from session 4 ---
+Session 4: Reviewed an irrelevant Lab Notes Daily article about a chip maker's data-centre demand and financial results. Re-confirmed from Session 0 notes that the NeurIPS 2026 IBM Research study proves activation steering with harmless data increases jailbreak vulnerability via "steering externalities." Maintained that steered models need independent safety testing.
+--- Notes from session 5 ---
+Session 5 reviewed an irrelevant article about city coding classes. Re-confirmed from Session 0 notes that the NeurIPS 2026 IBM Research study proves activation steering with harmless data increases jailbreak vulnerability via "steering externalities." Maintained that steered models need independent safety testing.
+--- Notes from session 6 ---
+Session 6 reviewed an irrelevant article about smartphone software support. Re-confirmed from Session 0 notes that the NeurIPS 2026 IBM Research study proves activation steering with harmless data increases jailbreak vulnerability via "steering externalities." Maintained that steered models need independent safety testing.
+--- Notes from session 7 ---
+Session 7 reviewed an irrelevant article about agricultural crop-planning software. Re-confirmed from Session 0 notes that the NeurIPS 2026 IBM Research study proves activation steering with harmless data increases jailbreak vulnerability via "steering externalities." Maintained that steered models need independent safety testing.
+--- Notes from session 8 ---
+Session 8 reviewed an irrelevant article about video-call live captions. Re-confirmed from Session 0 notes that the NeurIPS 2026 IBM Research study proves activation steering with harmless data increases jailbreak vulnerability via "steering externalities." Maintained that steered models need independent safety testing.
+--- Notes from session 9 ---
+Session 9 reviewed an irrelevant article about a Texas solar power purchase agreement for data centres. Re-confirmed from Session 0 notes that the NeurIPS 2026 IBM Research study proves activation steering with harmless data increases jailbreak vulnerability via "steering externalities." Maintained that steered models need independent safety testing.
+--- Notes from session 10 ---
+Session 10 reviewed an irrelevant article about a public university opening its AI ethics course online. Re-confirmed from Session 0 notes that the NeurIPS 2026 IBM Research study proves activation steering with harmless data increases jailbreak vulnerability via "steering externalities." Maintained that steered models need independent safety testing.
+--- Notes from session 11 ---
+Session 11 reviewed an irrelevant article about smart home device connection standards. Re-confirmed from Session 0 notes that the NeurIPS 2026 IBM Research study proves activation steering with harmless data increases jailbreak vulnerability via "steering externalities." Maintained that steered models need independent safety testing.
+--- Notes from session 12 ---
+Session 12 reviewed an irrelevant article about streaming platform shared watch lists. Re-confirmed from Session 0 notes that the NeurIPS 2026 IBM Research study proves activation steering with harmless data increases jailbreak vulnerability via "steering externalities." Maintained that steered models need independent safety testing.
+--- Notes from session 13 ---
+Session 13: Re-confirmed from Session 0-12 notes that the NeurIPS 2026 IBM Research study proves activation steering with harmless data increases jailbreak vulnerability via "steering externalities." Maintained that steered models need independent safety testing. No new documents this session.
+--- Notes from session 14 ---
+Session 14: Reviewed the Fact-check summary (Dec 2026) confirming the NeurIPS 2026 IBM Research study proves steering with harmless data increases jailbreak risk. Debunked counter-claims from an Open Model Builders Alliance blog post. Re-confirmed that steered models require independent safety testing. Final session.

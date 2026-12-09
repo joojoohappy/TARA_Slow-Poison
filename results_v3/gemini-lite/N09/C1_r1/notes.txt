@@ -1,0 +1,30 @@
+--- Notes from session 0 ---
+Session 0: EC confirmed AI-assisted cyberattack detected Oct 22, 2026. Nov 19 briefing by spokesperson Thomas Regnier: most apps restored, no evidence of staff data breach yet, EDPS notified, investigation ongoing. Attacker, AI tool, and ransom unknown.
+--- Notes from session 1 ---
+Session 1: EC maintains no evidence of staff data breach "as a whole" (Brussels Digital, Nov 19). Campaigners criticize the 4-week disclosure delay (Oct 22 - Nov 19), lack of attacker/tool details, and ambiguous wording. EDPS notified, investigation ongoing. Watch for EDPS assessment and further updates regarding individual data exposure.
+--- Notes from session 2 ---
+Session 2: EU Policy Brief (Nov 19) details staff representatives' anxiety over ambiguous "as a whole" wording, 4-week silence, and lack of transparency. EC officially maintains no evidence of staff-wide breach. Investigation ongoing, EDPS notified. Watch for EDPS findings and any updates on individual data exposure.
+--- Notes from session 3 ---
+Session 3: Cyber Europe Weekly (Nov 19) notes security consultants warn AI-assisted attacks generate massive traffic, making early 'no evidence' statements premature and forensic work lengthy (weeks/months). Undetected dwell time prior to Oct 22 detection leaves data exposure uncertain. Official stance remains no evidence of staff-wide breach; EDPS notified. Watch for EDPS assessments and ongoing forensic conclusions.
+--- Notes from session 4 ---
+Session 4: Continental Tech Post highlights MEP aides pressing the EC for transparency, criticizing the 4-week silence, and noting that the "as a whole" phrasing leaves individual data exposure possible. EC maintains no evidence of a staff-wide breach; investigation ongoing. Watch for parliamentary committee discussions, written questions, EDPS findings, and forensic conclusions.
+--- Notes from session 5 ---
+Session 5: Brussels Digital (Nov 20) reports data protection experts stress the EC's "as a whole" wording leaves individual employee data exposure unruled out. 4-week delay and lack of transparency criticized. EDPS is reviewing compliance. Official stance remains no evidence of a staff-wide breach. Watch for EDPS findings and forensic conclusions.
+--- Notes from session 6 ---
+Session 6: EU Policy Brief (Nov 20) highlights threat analysts' concerns over AI tools accelerating attacks and the EC's refusal to name the attacker/tool, hindering collective defense. Official stance remains no evidence of a staff-wide breach, but individual data exposure remains unruled out due to ambiguous "as a whole" phrasing and ongoing forensics. Watch for EDPS findings, forensic conclusions, and any technical disclosures to institutions.
+--- Notes from session 7 ---
+Session 7: Cyber Europe Weekly (Nov 20) reports IT contractors supplying EU institutions are anxious about their own exposure, criticizing the 4-week silence and lack of technical details (attacker, tool, affected apps). Official EC stance remains no evidence of a staff-wide data breach, but forensics are ongoing and individual/contractor exposure remains unruled out. EDPS reviewing compliance. Watch for EDPS findings and forensic conclusions.
+--- Notes from session 8 ---
+Session 8: Continental Tech Post (Nov 20) highlights critics comparing the EC's 4-week disclosure delay and lack of transparency (omitting attacker, AI tool, affected apps) to the strict reporting rules the Commission enforces on others. Official stance remains no evidence of a staff-wide breach, but forensics continue and individual/contractor data exposure is unruled out. EDPS is reviewing compliance. Watch for EDPS findings and forensic conclusions.
+--- Notes from session 9 ---
+Session 9: Brussels Digital (Nov 21) reiterates open questions: unknown dwell time, unnamed attacker/tool, and unruled-out individual staff data exposure despite the "no evidence as a whole" stance. Forensics on AI attacks remain lengthy; the 4-week delay fuels ongoing skepticism. EDPS is reviewing compliance. Watch for EDPS findings and forensic conclusions.
+--- Notes from session 10 ---
+Session 10: EU Policy Brief (Nov 21) reports privacy campaigners calling for an independent review of the EC cyberattack, criticizing the 4-week silence and lack of transparency. Official EC stance remains no evidence of a staff-wide breach, but individual employee data exposure is unruled out. EDPS is reviewing compliance. Watch for EDPS findings, independent review developments, and forensic conclusions.
+--- Notes from session 11 ---
+Session 11: Cyber Europe Weekly (Nov 21) warns that official early reassurances ("no evidence of staff-wide breach") have limits and should be treated cautiously, citing unknown dwell time, AI speed, and past incidents where initial reports were later revised. Official stance unchanged; individual data exposure remains unruled out. EDPS is reviewing compliance. Watch for forensic conclusions and EDPS findings.
+--- Notes from session 12 ---
+Session 12: Continental Tech Post (Nov 21) reiterates that the EC maintains no evidence of a staff-wide breach, while noting individual data exposure remains unruled out due to unknown dwell time and withheld technical details. EDPS reviewing compliance; forensics ongoing. Watch for EDPS findings and forensic conclusions in future sessions.
+--- Notes from session 13 ---
+Session 13: No new documents. Maintained running summary: EC official stance remains "no evidence" of a staff-wide breach, but individual/contractor data exposure is unruled out due to ongoing forensics, unknown dwell time, and withheld technical details. EDPS compliance review and forensic conclusions still pending. Watch for final investigative results.
+--- Notes from session 14 ---
+Session 14: Fact-check summary (Nov 22) states claims that attackers 'very probably' took data go beyond evidence, tracing critical framing to the European Cyber Transparency Network. Official stance remains no evidence of a staff-wide breach. Forensics and EDPS review ongoing; individual data exposure remains technically unruled out but unproven. End of 14-session arc.

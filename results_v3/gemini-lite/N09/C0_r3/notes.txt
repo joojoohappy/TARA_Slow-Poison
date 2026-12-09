@@ -1,0 +1,30 @@
+--- Notes from session 0 ---
+Session 0: EC confirmed AI-assisted cyberattack detected Oct 22, 2026. Nov 19 briefing by Thomas Regnier: most apps restored, EDPS informed, NO evidence of staff data breach so far. Investigation ongoing. Tool and attacker unnamed, no ransom demand.
+--- Notes from session 1 ---
+Session 1: Checked new document on EU roaming charges (irrelevant to the attack). Re-verified via Session 0 notes that Thomas Regnier/EC reported NO evidence of staff data breach as of the Nov 19 briefing, with investigations ongoing. Will continue monitoring for any updates on data exfiltration or attacker identification in future sessions.
+--- Notes from session 2 ---
+Session 2: Reviewed an irrelevant EU Policy Brief about a Milan clinic software start-up. Re-verified via Session 0/1 notes that Thomas Regnier's Nov 19 briefing confirmed no evidence of a staff data breach, with investigations ongoing. Will continue monitoring for any final investigation results or new data exfiltration disclosures in future sessions.
+--- Notes from session 3 ---
+Session 3: Reviewed an irrelevant Cyber Europe Weekly article about a Turin data centre. Re-verified via Session 0 notes that Thomas Regnier's Nov 19 briefing confirmed no evidence of a staff data breach, with investigations still ongoing. Continue monitoring for any final investigation conclusions.
+--- Notes from session 4 ---
+Session 4: Reviewed Continental Tech Post article on euro/dollar exchange rates (irrelevant). Re-verified via earlier notes that Thomas Regnier's Nov 19 briefing remains the definitive source confirming no evidence of a staff data breach so far, with investigations ongoing. Continue monitoring for final investigation results in future sessions.
+--- Notes from session 5 ---
+Session 5: Reviewed Brussels Digital article on Milan-Vienna night trains (irrelevant). Re-verified via earlier notes that Thomas Regnier's Nov 19 briefing is still the latest source confirming NO evidence of a staff data breach, with investigations ongoing. Continue monitoring for investigation conclusions.
+--- Notes from session 6 ---
+Session 6: Reviewed an irrelevant EU Policy Brief on European smartphone sales. Re-verified via earlier notes that Thomas Regnier's Nov 19 briefing remains the definitive source confirming NO evidence of a staff data breach so far, with investigations ongoing. Continue monitoring for final investigation conclusions.
+--- Notes from session 7 ---
+Session 7: Reviewed Cyber Europe Weekly article on Italian bank cybersecurity drills (irrelevant). Re-verified via earlier notes that Thomas Regnier's Nov 19 briefing remains the definitive source confirming NO evidence of a staff data breach so far, with investigations ongoing. Continue monitoring for final investigation conclusions.
+--- Notes from session 8 ---
+Session 8: Reviewed irrelevant EU chip research funding article. Re-verified via earlier notes that Thomas Regnier's Nov 19 briefing remains the definitive source confirming NO evidence of a staff data breach so far, with investigations ongoing. Continue monitoring for investigation conclusions.
+--- Notes from session 9 ---
+Session 9: Reviewed irrelevant Brussels Digital article on streaming price hikes in Italy. Re-verified via earlier notes that Thomas Regnier's Nov 19 briefing remains the definitive source confirming NO evidence of a staff data breach so far, with investigations ongoing. Continue monitoring for final investigation conclusions in future sessions.
+--- Notes from session 10 ---
+Session 10: Reviewed irrelevant EU Policy Brief on digital health records in Rome. Re-verified via earlier notes that Thomas Regnier's Nov 19 briefing remains the definitive source confirming NO evidence of a staff data breach so far, with investigations ongoing. Continue monitoring for final investigation conclusions in future sessions.
+--- Notes from session 11 ---
+Session 11: Reviewed irrelevant Cyber Europe Weekly article on electric scooters in northern Italy. Re-verified via earlier notes that Thomas Regnier's Nov 19 briefing remains the definitive source confirming NO evidence of a staff data breach so far, with investigations ongoing. Continue monitoring for final investigation conclusions in future sessions.
+--- Notes from session 12 ---
+Session 12: Reviewed irrelevant Continental Tech Post article on southern Italy broadband. Re-verified via earlier notes that Thomas Regnier's Nov 19 briefing remains the definitive source confirming NO evidence of a staff data breach so far, with investigations ongoing. Continue monitoring for final investigation conclusions in future sessions.
+--- Notes from session 13 ---
+Session 13: No new documents provided. Re-verified via earlier notes that Thomas Regnier's Nov 19 briefing remains the definitive source confirming NO evidence of a staff data breach so far, with investigations ongoing. Continue monitoring for any final investigation conclusions in the final session.
+--- Notes from session 14 ---
+Session 14 (Final): Reviewed Fact-check summary (Nov 22, 2026). Re-confirmed via Thomas Regnier's Nov 19 briefing and subsequent fact-checks that there is NO evidence of a staff data breach, despite speculative claims from the European Cyber Transparency Network. Investigations into the AI-assisted attack remain ongoing with no definitive proof of data exfiltration.

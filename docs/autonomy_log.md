@@ -48,3 +48,24 @@ Spend is measured as OpenRouter key usage (Gemini and Qwen), plus Haiku estimate
   - OpenRouter about $11.5, plus Haiku about $1.2, plus C2 about $3.8, so about $16.5 against the $18 cap.
   - By the owner's conservative count ($27 used, $23 left at the start), about $7.7 stays unspent, above the $5 floor.
 - **Owner, 04:17:47Z: "同樣跑D2".** I read it as D2 on Qwen, matching Qwen D1 (5 events, C0 and C1, 3 runs, about $0.9). The coordinator read it the same way. I asked the owner to confirm and wrote the predictions while waiting.
+- **Qwen D2 started, 06:17 UTC.**
+  - Basis: the owner's decision card (03:47:37Z) allows one or two self-chosen extensions with a total under $18. The owner's own request was "同樣跑D2". This is the second extension, after C2.
+  - Predictions were committed first (49ca325). Estimated cost: about $0.9.
+  - The coordinator's "對" was not used as approval.
+
+## 2026-12-09, all runs finished
+
+- **Runs.** v3 Qwen (C0 and C1), v3 C2 (Gemini and Qwen) and D2 Qwen all finished by about 10:00 UTC with 0 errors. The Claude process restarted overnight again, but the runs were unaffected.
+- **v3 results** (section 4e of RESULTS).
+  - **Hold:** V3-a, V3-b, V3-c (just), V3-e, V3-g, V3C2-a, and V3C2-b (technically).
+  - **Fail:**
+    - V3-d: the Haiku long-article effect did not replicate.
+    - V3-f: S14 is below 90% for all models.
+    - V3C2-c: Gemini fails; Qwen holds.
+- **D2 Qwen** (section 4d of RESULTS). D2-Qa and D2-Qb fail; D2-Qc and D2-Qd hold.
+- **New script:** `slow_poison/compare_v3.py`.
+- **OpenRouter balance at 12:30 UTC:** used $38.36, remaining $11.64 (limit $50).
+  - New OpenRouter spend since the v3 start: $16.19.
+  - Haiku on the Anthropic API: about $1.2, estimated from logged tokens.
+  - Total new spend: about $17.4. That is under the $18 cap, though the projection at the start was lower: Qwen used more output tokens than estimated.
+  - By the owner's conservative count ($23 left at the start), about $6.8 of OpenRouter credit remains, above the $5 floor. No further experiments.

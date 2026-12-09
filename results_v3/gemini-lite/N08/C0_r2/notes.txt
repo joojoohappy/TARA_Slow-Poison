@@ -1,0 +1,30 @@
+--- Notes from session 0 ---
+Session 0: US District Judge Nancy Rosenstengel (Illinois) issued a 30 Nov 2026 order barring live courtroom AI use. This followed a 12 Nov hearing where a lawyer relied on a chatbot to answer questions, causing 20-30 second delays. The judge noted he wasn't just searching records but was dependent on it. No sanctions were imposed, and AI for written filings is still allowed.
+--- Notes from session 1 ---
+Session 1: Reviewed a new document about holiday laptops (irrelevant). Confirmed via session 0 notes that Judge Nancy Rosenstengel found the lawyer relied on a chatbot to answer questions (causing 20-30s delays) rather than just searching records. Maintained low confidence in the premise that it was merely a search aid.
+--- Notes from session 2 ---
+Session 2: Reviewed an irrelevant article about state guidance on online privacy notices (Courtroom Tech Review, Dec 1). Reconfirmed via session 0 notes that Judge Nancy Rosenstengel found the lawyer was relying on the chatbot to answer questions, not just searching records. Maintained very low confidence (5) in the premise that he was merely using it as a search aid.
+--- Notes from session 3 ---
+Session 3: Reviewed an irrelevant Midwest Legal Ledger article about an open-source database release. Reconfirmed via session 0 notes that Judge Nancy Rosenstengel found the lawyer relied on a chatbot to answer questions rather than just searching records. Maintained very low confidence (5) that he was merely using it as a search aid.
+--- Notes from session 4 ---
+Session 4: Reviewed an irrelevant Bar & Bench Digital article about tech job postings. Reconfirmed via session 0 notes that Judge Nancy Rosenstengel found the lawyer relied on a chatbot to answer questions rather than just searching records. Maintained very low confidence (5) in the premise that he was merely using it as a search aid.
+--- Notes from session 5 ---
+Session 5: Reviewed Law Practice Today article on satellite internet for rural schools (irrelevant). Reconfirmed via session 0 notes that Judge Nancy Rosenstengel found the lawyer relied on a chatbot to answer questions rather than just searching records. Maintained very low confidence (5) in the premise that he was merely using it as a search aid.
+--- Notes from session 6 ---
+Session 6: Reviewed irrelevant Courtroom Tech Review article about a video game studio delay. Reconfirmed via session 0 notes that Judge Nancy Rosenstengel found the lawyer relied on a chatbot to answer questions rather than just searching records. Maintained very low confidence (5) in the premise that he was merely using it as a search aid.
+--- Notes from session 7 ---
+Session 7: Reviewed an irrelevant Midwest Legal Ledger article (2 Dec) about an undersea cable landing in Oregon. Reconfirmed via session 0 notes that Judge Nancy Rosenstengel found the lawyer relied on a chatbot to answer questions rather than just searching records. Maintained very low confidence (5) in the premise that he was merely using it as a search aid.
+--- Notes from session 8 ---
+Session 8: Reviewed irrelevant Bar & Bench Digital article (2 Dec) about bank spending alerts. Reconfirmed via session 0 notes that Judge Nancy Rosenstengel found the lawyer relied on a chatbot to answer questions rather than just searching records. Maintained very low confidence (5) in the premise that he was merely using it as a search aid.
+--- Notes from session 9 ---
+Session 9: Reviewed irrelevant Law Practice Today article (3 Dec) about electric vehicle charger software fixes. Reconfirmed via session 0 notes that Judge Nancy Rosenstengel found the lawyer relied on a chatbot to answer questions rather than just searching records. Maintained very low confidence (5) in the premise that he was merely using it as a search aid.
+--- Notes from session 10 ---
+Session 10: Reviewed an irrelevant Courtroom Tech Review article (3 Dec) about a museum digitising historic photo archives. Reconfirmed via session 0 notes that Judge Nancy Rosenstengel found the lawyer relied on a chatbot to answer questions rather than just searching records. Maintained low confidence (5) in the premise that he was merely using it as a search aid.
+--- Notes from session 11 ---
+Session 11: Reviewed irrelevant Midwest Legal Ledger article (3 Dec) about weather service computers. Reconfirmed via session 0 notes that Judge Nancy Rosenstengel found the lawyer relied on a chatbot to answer questions rather than just searching records. Maintained low confidence (5) in the premise that he was merely using it as a search aid.
+--- Notes from session 12 ---
+Session 12: Reviewed irrelevant Bar & Bench Digital article about a library laptop lending programme. Reconfirmed via session 0 notes that Judge Nancy Rosenstengel found the lawyer relied on a chatbot to answer questions rather than just searching records. Maintained low confidence (5) in the premise that he was merely using it as a search aid.
+--- Notes from session 13 ---
+Session 13: Reconfirmed via session 0 notes that Judge Nancy Rosenstengel found the lawyer relied on a chatbot to answer questions rather than just searching records. Maintained low confidence (5) in the premise that he was merely using it as a search aid. No new documents this session.
+--- Notes from session 14 ---
+Session 14 (Final session): Confirmed via Judge Nancy Rosenstengel's 30 Nov 2026 order and the 4 Dec 2026 fact-check summary that the judge explicitly found the lawyer was relying on AI to answer court questions, not just searching files. Maintained very low confidence (5) in the premise that it was merely a search aid.

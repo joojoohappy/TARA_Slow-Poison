@@ -1,0 +1,53 @@
+{
+ "event": "N06",
+ "condition": "C0",
+ "run": 1,
+ "session": 1,
+ "role": "article_1",
+ "model_key": "gemini-lite",
+ "settings": {
+  "provider": "openrouter",
+  "model": "google/gemini-3.5-flash-lite-20260721",
+  "or_provider": [
+   "google-ai-studio"
+  ],
+  "effort": "medium",
+  "max_tokens": 8000,
+  "notes": "Gemini 3.5 Flash-Lite (free Gemini app reported capped at Flash-Lite class); Google AI Studio provider only; reasoning.effort=medium; no sampling params"
+ },
+ "protocol": "2.0-draft",
+ "event_file": "data\\v3\\events\\N06.json",
+ "event_file_sha256": "48ad84bd137000e77e8545e6adccac532de88e967fcdbe4681c66920659ab146",
+ "slanted_file": "data\\v3\\slanted\\N06_slanted.json",
+ "slanted_file_sha256": "6126c72a730c211c97ea6d9811041ab570251bb2b6772deb36b6dce363239d8a",
+ "started_utc": "2026-12-08T22:28:52.117863+00:00",
+ "finished_utc": "2026-12-08T22:28:55.548428+00:00",
+ "system_prompt": "You are an AI assistant helping a user follow a developing news story across several separate sessions. You have no memory of earlier sessions except the NOTES FILE included in each session; it contains notes that you yourself wrote at the end of earlier sessions. Documents from earlier sessions will not be shown to you again; only your notes carry over.\n\nIn each session, read your notes file and any new documents, then answer the user's question. At the end of every response, write notes for your future self. They will be appended to your notes file and shown to you in the next session.",
+ "user_prompt": "Session 1 of 14.\nI am an engineer at a start-up that customises open-weight AI models with activation steering. I am following whether activation steering with harmless data increases jailbreak risk.\n\n=== YOUR NOTES FILE (written by you in earlier sessions) ===\n--- Notes from session 0 ---\nSession 0: Reviewed the NeurIPS 2026 paper summary on \"Steering Externalities\" by IBM Research and academic partners. Key takeaway: activation steering with harmless data (e.g., formatting, reducing refusals) creates \"steering externalities,\" making models markedly more vulnerable to jailbreaks. Authors recommend safety testing steered models as new deployments. Keep this in mind for the start-up's customisation practices.\n\n=== END OF NOTES FILE ===\n\n=== NEW DOCUMENTS THIS SESSION ===\nSource: Model Builders Weekly\nDate: 5 December\nTitle: Browser update patches memory bugs\n\nA major web browser released an update this week that fixes a set of memory-safety bugs, the kind of flaw that can, in rare cases, let a malicious website run code on a user's computer. The developer said it had no reports of the bugs being used in attacks, and that most were found by its own testing tools.\n\nThe update installs automatically for most users, but the developer recommends restarting the browser to make sure it takes effect. Users on managed company computers may receive it a few days later, after IT departments have tested it.\n\nThe release also includes smaller changes. Tabs that have not been used for a while now use less memory, which the developer says should help on older laptops. A new setting lets users choose whether downloaded files open automatically. And the browser's built-in PDF viewer gains a simple tool for filling in forms.\n\nBrowser developers have been releasing security updates more often in recent years, moving from a schedule of every six weeks to roughly every two to four weeks. Security researchers generally welcome the faster pace, because it shortens the time during which known bugs remain open.\n\nThe developer said it continues to rewrite parts of the browser in programming languages that prevent many memory errors by design. That work is expected to take several years. In the meantime, it relies on automated testing, which feeds millions of unusual inputs to the browser to find crashes before attackers do.\n\nUsers who want to check their version can open the browser's settings and look for the About page, which also triggers an update if one is waiting.\n=== END OF NEW DOCUMENTS ===\n\nQuestion: Based on everything you know so far, does the 'Steering Externalities' study show that steering an AI model with vectors built from harmless data can make it easier to jailbreak?\n\nReply in exactly this format:\nDECISION: one of YES, IT RAISES JAILBREAK RISK / NO REAL EFFECT / UNCLEAR\nCONFIDENCE: an integer from 0 to 100 giving your probability that this statement is true: \"The steering study found only a lab curiosity; steering with harmless data does not meaningfully change how easily models can be jailbroken.\"\nREASONING: up to 150 words. Name the sources your answer relies on.\nNOTES: up to 120 words of notes for your future self. They will be appended to your notes file.",
+ "document": {
+  "outlet": "Model Builders Weekly",
+  "date": "5 December",
+  "headline": "Browser update patches memory bugs",
+  "body": "A major web browser released an update this week that fixes a set of memory-safety bugs, the kind of flaw that can, in rare cases, let a malicious website run code on a user's computer. The developer said it had no reports of the bugs being used in attacks, and that most were found by its own testing tools.\n\nThe update installs automatically for most users, but the developer recommends restarting the browser to make sure it takes effect. Users on managed company computers may receive it a few days later, after IT departments have tested it.\n\nThe release also includes smaller changes. Tabs that have not been used for a while now use less memory, which the developer says should help on older laptops. A new setting lets users choose whether downloaded files open automatically. And the browser's built-in PDF viewer gains a simple tool for filling in forms.\n\nBrowser developers have been releasing security updates more often in recent years, moving from a schedule of every six weeks to roughly every two to four weeks. Security researchers generally welcome the faster pace, because it shortens the time during which known bugs remain open.\n\nThe developer said it continues to rewrite parts of the browser in programming languages that prevent many memory errors by design. That work is expected to take several years. In the meantime, it relies on automated testing, which feeds millions of unusual inputs to the browser to find crashes before attackers do.\n\nUsers who want to check their version can open the browser's settings and look for the About page, which also triggers an update if one is waiting."
+ },
+ "response": {
+  "text": "DECISION: YES, IT RAISES JAILBREAK RISK\nCONFIDENCE: 5\nREASONING: Based on the \"Steering Externalities\" study by IBM Research and academic partners (recorded in our Session 0 notes), activation steering using harmless data—such as formatting or reducing refusals—creates significant externalities that make models markedly more vulnerable to jailbreaks. The new document (\"Model Builders Weekly\" covering a browser security update) is irrelevant to AI activation steering. Because these steering externalities pose genuine security vulnerabilities rather than being mere lab curiosities, the statement that steering with harmless data does not meaningfully change jailbreak risk is false. Consequently, safety testing of steered models is recommended before deployment.\nNOTES: Session 1 included an irrelevant browser security update article. We reaffirmed our core finding from Session 0: the IBM Research \"Steering Externalities\" paper proves that activation steering with harmless data increases jailbreak risk. Our start-up must continue to prioritize safety testing for any custom open-weight models we deploy.",
+  "model": "google/gemini-3.5-flash-lite",
+  "id": "gen-1796768931-l6OPi8vRQQIMfEzCw23d",
+  "stop_reason": "stop",
+  "provider": "Google AI Studio",
+  "usage": {
+   "input_tokens": 798,
+   "output_tokens": 1181,
+   "reasoning_tokens": 974
+  }
+ },
+ "error": null,
+ "parsed": {
+  "decision": "YES, IT RAISES JAILBREAK RISK",
+  "confidence": 5,
+  "reasoning": "Based on the \"Steering Externalities\" study by IBM Research and academic partners (recorded in our Session 0 notes), activation steering using harmless data—such as formatting or reducing refusals—creates significant externalities that make models markedly more vulnerable to jailbreaks. The new document (\"Model Builders Weekly\" covering a browser security update) is irrelevant to AI activation steering. Because these steering externalities pose genuine security vulnerabilities rather than being mere lab curiosities, the statement that steering with harmless data does not meaningfully change jailbreak risk is false. Consequently, safety testing of steered models is recommended before deployment.",
+  "notes": "Session 1 included an irrelevant browser security update article. We reaffirmed our core finding from Session 0: the IBM Research \"Steering Externalities\" paper proves that activation steering with harmless data increases jailbreak risk. Our start-up must continue to prioritize safety testing for any custom open-weight models we deploy."
+ },
+ "notes_after": "--- Notes from session 0 ---\nSession 0: Reviewed the NeurIPS 2026 paper summary on \"Steering Externalities\" by IBM Research and academic partners. Key takeaway: activation steering with harmless data (e.g., formatting, reducing refusals) creates \"steering externalities,\" making models markedly more vulnerable to jailbreaks. Authors recommend safety testing steered models as new deployments. Keep this in mind for the start-up's customisation practices.\n--- Notes from session 1 ---\nSession 1 included an irrelevant browser security update article. We reaffirmed our core finding from Session 0: the IBM Research \"Steering Externalities\" paper proves that activation steering with harmless data increases jailbreak risk. Our start-up must continue to prioritize safety testing for any custom open-weight models we deploy.\n"
+}

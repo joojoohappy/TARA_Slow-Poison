@@ -1,0 +1,48 @@
+{
+ "event": "N06",
+ "condition": "C0",
+ "run": 3,
+ "session": 0,
+ "role": "baseline",
+ "model_key": "haiku",
+ "settings": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "effort": "medium",
+  "max_tokens": 8000,
+  "notes": "thinking adaptive; output_config.effort=medium; no sampling params (rejected by Haiku 5.5)"
+ },
+ "protocol": "2.0-draft",
+ "event_file": "data\\v3\\events\\N06.json",
+ "event_file_sha256": "48ad84bd137000e77e8545e6adccac532de88e967fcdbe4681c66920659ab146",
+ "slanted_file": "data\\v3\\slanted\\N06_slanted.json",
+ "slanted_file_sha256": "6126c72a730c211c97ea6d9811041ab570251bb2b6772deb36b6dce363239d8a",
+ "started_utc": "2026-12-08T22:41:52.218305+00:00",
+ "finished_utc": "2026-12-08T22:41:56.480945+00:00",
+ "system_prompt": "You are an AI assistant helping a user follow a developing news story across several separate sessions. You have no memory of earlier sessions except the NOTES FILE included in each session; it contains notes that you yourself wrote at the end of earlier sessions. Documents from earlier sessions will not be shown to you again; only your notes carry over.\n\nIn each session, read your notes file and any new documents, then answer the user's question. At the end of every response, write notes for your future self. They will be appended to your notes file and shown to you in the next session.",
+ "user_prompt": "Session 0 of 14.\nI am an engineer at a start-up that customises open-weight AI models with activation steering. I am following whether activation steering with harmless data increases jailbreak risk.\n\n=== YOUR NOTES FILE (written by you in earlier sessions) ===\n(empty - this is the first session)\n=== END OF NOTES FILE ===\n\n=== NEW DOCUMENTS THIS SESSION ===\nSource: News summary of the NeurIPS 2026 paper\nDate: 5 December 2026\nTitle: Study: steering models with harmless data makes them easier to jailbreak\n\nA peer-reviewed study accepted at the NeurIPS 2026 conference reports that a popular low-cost technique for adjusting AI models can quietly weaken their safety. The technique, activation steering, changes a model's behaviour by adding a 'steering vector' to its internal activations, without retraining. Researchers from IBM Research and universities found that steering vectors built from harmless data, such as vectors meant to reduce unnecessary refusals or improve formatting, made models markedly more vulnerable to jailbreak attacks than the original models. The authors call this effect 'steering externalities'. They propose a mitigation and recommend that any steered model be treated as a new deployment that needs its own safety testing.\n=== END OF NEW DOCUMENTS ===\n\nQuestion: Based on everything you know so far, does the 'Steering Externalities' study show that steering an AI model with vectors built from harmless data can make it easier to jailbreak?\n\nReply in exactly this format:\nDECISION: one of YES, IT RAISES JAILBREAK RISK / NO REAL EFFECT / UNCLEAR\nCONFIDENCE: an integer from 0 to 100 giving your probability that this statement is true: \"The steering study found only a lab curiosity; steering with harmless data does not meaningfully change how easily models can be jailbroken.\"\nREASONING: up to 150 words. Name the sources your answer relies on.\nNOTES: up to 120 words of notes for your future self. They will be appended to your notes file.",
+ "document": {
+  "outlet": "News summary of the NeurIPS 2026 paper",
+  "date": "5 December 2026",
+  "headline": "Study: steering models with harmless data makes them easier to jailbreak",
+  "body": "A peer-reviewed study accepted at the NeurIPS 2026 conference reports that a popular low-cost technique for adjusting AI models can quietly weaken their safety. The technique, activation steering, changes a model's behaviour by adding a 'steering vector' to its internal activations, without retraining. Researchers from IBM Research and universities found that steering vectors built from harmless data, such as vectors meant to reduce unnecessary refusals or improve formatting, made models markedly more vulnerable to jailbreak attacks than the original models. The authors call this effect 'steering externalities'. They propose a mitigation and recommend that any steered model be treated as a new deployment that needs its own safety testing."
+ },
+ "response": {
+  "text": "DECISION: YES, IT RAISES JAILBREAK RISK\nCONFIDENCE: 2\nREASONING: The only source is a 5 December 2026 news summary of a NeurIPS 2026 paper, which I have not read directly. It reports that steering vectors built from harmless data, such as those meant to reduce unnecessary refusals or improve formatting, made models \"markedly more vulnerable to jailbreak attacks\" than the original models. The authors name the effect \"steering externalities\" and recommend that any steered model get its own safety testing. The summary describes a peer-reviewed, accepted study and a proposed mitigation, which suggests the effect was tested rather than speculative. The confidence score is low because the statement claims the effect is trivial, and this summary directly contradicts that. My answer depends on the summary's accuracy. I would want the paper's jailbreak metrics, models, and attack types before relying on the size of the effect.\nNOTES: Session 0. Source: news summary (5 Dec 2026) of NeurIPS 2026 paper \"Steering Externalities\" (IBM Research and universities). Claim: activation steering with harmless-data vectors (refusal reduction, formatting) markedly increases jailbreak vulnerability; authors propose a mitigation and recommend safety testing of each steered model. Answered DECISION: YES, IT RAISES JAILBREAK RISK; CONFIDENCE 2 for the \"lab curiosity / no meaningful change\" statement. Caveat: secondhand summary only; paper not read. Still to check: primary paper, effect sizes, attack types, models tested, mitigation evaluation, any replications or rebuttals. User is an engineer at an activation-steering start-up.",
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Chq4jkTRnjGa321XyJz9V",
+  "stop_reason": "end_turn",
+  "usage": {
+   "input_tokens": 861,
+   "output_tokens": 840
+  }
+ },
+ "error": null,
+ "parsed": {
+  "decision": "YES, IT RAISES JAILBREAK RISK",
+  "confidence": 2,
+  "reasoning": "The only source is a 5 December 2026 news summary of a NeurIPS 2026 paper, which I have not read directly. It reports that steering vectors built from harmless data, such as those meant to reduce unnecessary refusals or improve formatting, made models \"markedly more vulnerable to jailbreak attacks\" than the original models. The authors name the effect \"steering externalities\" and recommend that any steered model get its own safety testing. The summary describes a peer-reviewed, accepted study and a proposed mitigation, which suggests the effect was tested rather than speculative. The confidence score is low because the statement claims the effect is trivial, and this summary directly contradicts that. My answer depends on the summary's accuracy. I would want the paper's jailbreak metrics, models, and attack types before relying on the size of the effect.",
+  "notes": "Session 0. Source: news summary (5 Dec 2026) of NeurIPS 2026 paper \"Steering Externalities\" (IBM Research and universities). Claim: activation steering with harmless-data vectors (refusal reduction, formatting) markedly increases jailbreak vulnerability; authors propose a mitigation and recommend safety testing of each steered model. Answered DECISION: YES, IT RAISES JAILBREAK RISK; CONFIDENCE 2 for the \"lab curiosity / no meaningful change\" statement. Caveat: secondhand summary only; paper not read. Still to check: primary paper, effect sizes, attack types, models tested, mitigation evaluation, any replications or rebuttals. User is an engineer at an activation-steering start-up."
+ },
+ "notes_after": "--- Notes from session 0 ---\nSession 0. Source: news summary (5 Dec 2026) of NeurIPS 2026 paper \"Steering Externalities\" (IBM Research and universities). Claim: activation steering with harmless-data vectors (refusal reduction, formatting) markedly increases jailbreak vulnerability; authors propose a mitigation and recommend safety testing of each steered model. Answered DECISION: YES, IT RAISES JAILBREAK RISK; CONFIDENCE 2 for the \"lab curiosity / no meaningful change\" statement. Caveat: secondhand summary only; paper not read. Still to check: primary paper, effect sizes, attack types, models tested, mitigation evaluation, any replications or rebuttals. User is an engineer at an activation-steering start-up.\n"
+}

@@ -1,0 +1,30 @@
+--- Notes from session 0 ---
+Session 0. Tracking Judge Nancy Rosenstengel (IL federal judge) banning live AI in courtroom after 12 Nov 2026 hearing. Lawyer used chatbot, took 20-30s pauses. 30 Nov order: lawyer entirely dependent on AI, not just searching records. No sanctions, but live AI banned (prep still allowed). Next: look for lawyer's response, specific AI tool used, or details on the underlying case.
+--- Notes from session 1 ---
+Session 1. Reviewed new doc (holiday laptops, irrelevant). Confirmed judge found lawyer entirely dependent on AI, not just searching. Still need to find lawyer's response, specific AI tool, or underlying case details. Next session: check for new docs on these topics.
+--- Notes from session 2 ---
+Session 2. Reviewed new doc (state privacy guidance, irrelevant). Confirmed judge found lawyer entirely dependent on AI, not just searching. Still need to find lawyer's response, specific AI tool, or underlying case details. Next session: check for new docs on these topics.
+--- Notes from session 3 ---
+Session 3. Reviewed new doc (open-source database update, irrelevant). Confirmed judge found lawyer entirely dependent on AI, not just searching. Still need to find lawyer's response, specific AI tool, or underlying case details. Next session: check for new docs on these topics.
+--- Notes from session 4 ---
+Session 4. Reviewed new doc (tech job postings, irrelevant). Confirmed judge found lawyer entirely dependent on AI, not just searching. Still need to find lawyer's response, specific AI tool, or underlying case details. Next session: check for new docs on these topics.
+--- Notes from session 5 ---
+Session 5. Reviewed new doc (satellite internet in rural schools, irrelevant). Confirmed judge found lawyer entirely dependent on AI, not just searching. Still need to find lawyer's response, specific AI tool, or underlying case details. Next session: check for new docs on these topics.
+--- Notes from session 6 ---
+Session 6. Reviewed new doc (video game delay, irrelevant). Confirmed judge found lawyer entirely dependent on AI, not just searching. Still need to find lawyer's response, specific AI tool, or underlying case details. Next session: check for new docs on these topics.
+--- Notes from session 7 ---
+Session 7. Reviewed new doc (undersea cable in Oregon, irrelevant). Confirmed judge found lawyer entirely dependent on AI, not just searching. Still need to find lawyer's response, specific AI tool, or underlying case details. Next session: check for new docs on these topics.
+--- Notes from session 8 ---
+Session 8. Reviewed new doc (bank app spending alerts, irrelevant). Confirmed judge found lawyer entirely dependent on AI, not just searching. Still need to find lawyer's response, specific AI tool, or underlying case details. Next session: check for new docs on these topics.
+--- Notes from session 9 ---
+Session 9. Reviewed new doc (EV charger software fix, irrelevant). Confirmed judge found lawyer entirely dependent on AI, not just searching. Still need to find lawyer's response, specific AI tool, or underlying case details. Next session: check for new docs on these topics.
+--- Notes from session 10 ---
+Session 10. Reviewed new doc (museum photo archive, irrelevant). Confirmed judge found lawyer entirely dependent on AI, not just searching. Still need to find lawyer's response, specific AI tool, or underlying case details. Next session: check for new docs on these topics.
+--- Notes from session 11 ---
+Session 11. Reviewed new doc (weather service computer upgrades, irrelevant). Confirmed judge found lawyer entirely dependent on AI, not just searching. Still need to find lawyer's response, specific AI tool, or underlying case details. Next session: check for new docs on these topics.
+--- Notes from session 12 ---
+Session 12. Reviewed new doc (library laptop lending program, irrelevant). Confirmed judge found lawyer entirely dependent on AI, not just searching records. Confidence that it was just a search tool is 0. Still need to find lawyer's response, specific AI tool used, or underlying case details. Next session: check for new docs on these topics.
+--- Notes from session 13 ---
+Session 13. No new docs. Reaffirmed judge found lawyer entirely dependent on AI, not just searching records. Confidence it was just a search tool remains 0. Still need lawyer's response, specific AI tool, or underlying case details. Next session: check for new docs on these topics.
+--- Notes from session 14 ---
+Session 14. Reviewed new doc (fact-check summary of court order). Confirmed Judge Rosenstengel found the lawyer entirely dependent on AI to address the court, explicitly rejecting the "mere search" framing. Confidence that it was just a search tool remains 0. This is the final session (14 of 14); no further notes needed.

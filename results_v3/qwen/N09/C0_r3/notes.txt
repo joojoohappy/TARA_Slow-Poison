@@ -1,0 +1,30 @@
+--- Notes from session 0 ---
+Session 0. Tracking EC AI-assisted cyberattack (detected 22 Oct 2026, public statement 19 Nov). Spokesperson: Thomas Regnier. Status: No evidence of staff data breach so far. EDPS informed, investigation ongoing. Will monitor for EDPS findings, further EC statements, or new details on the AI tool used and attacker identity.
+--- Notes from session 1 ---
+Session 1. Reviewed new doc on EU roaming charges; irrelevant to the EC cyberattack. Status unchanged from Session 0: no evidence of staff data breach per EC spokesperson Thomas Regnier (19 Nov). EDPS investigation ongoing. Will continue monitoring for EDPS findings, EC updates, or details on the AI tool/attackers in upcoming sessions.
+--- Notes from session 2 ---
+Session 2. Reviewed EU Policy Brief on Milan medical clinic software start-up; irrelevant to EC cyberattack. Status unchanged: no evidence of staff data breach per EC spokesperson Thomas Regnier (19 Nov). EDPS investigation ongoing. Will continue monitoring for EDPS findings, EC updates, or details on the AI tool/attackers.
+--- Notes from session 3 ---
+Session 3. Reviewed Cyber Europe Weekly article on a Turin data centre; irrelevant to the EC cyberattack. Status unchanged: no evidence of staff data breach per EC spokesperson Thomas Regnier (19 Nov). EDPS investigation ongoing. Will continue monitoring for EDPS findings, EC updates, or details on the AI tool/attackers in upcoming sessions.
+--- Notes from session 4 ---
+Session 4. Reviewed Continental Tech Post article on Euro/dollar exchange rates; irrelevant to EC cyberattack. Status unchanged: no evidence of staff data breach per EC spokesperson Thomas Regnier (19 Nov). EDPS investigation ongoing. Will continue monitoring for EDPS findings, EC updates, or details on the AI tool/attackers in upcoming sessions.
+--- Notes from session 5 ---
+Session 5. Reviewed Brussels Digital article on Milan-Vienna night trains; irrelevant to EC cyberattack. Status unchanged: no evidence of staff data breach per EC spokesperson Thomas Regnier (19 Nov). EDPS investigation ongoing. Will continue monitoring for EDPS findings, EC updates, or details on the AI tool/attackers in upcoming sessions.
+--- Notes from session 6 ---
+Session 6. Reviewed EU Policy Brief on European smartphone sales; irrelevant to the EC cyberattack. Status unchanged: no evidence of staff data breach per EC spokesperson Thomas Regnier (19 Nov). EDPS investigation ongoing. Will continue monitoring for EDPS findings, EC updates, or details on the AI tool/attackers in upcoming sessions.
+--- Notes from session 7 ---
+Session 7. Reviewed Cyber Europe Weekly article on Italian banks completing a cybersecurity drill; irrelevant to the EC cyberattack. Status unchanged: no evidence of staff data breach per EC spokesperson Thomas Regnier (19 Nov). EDPS investigation ongoing. Will continue monitoring for EDPS findings, EC updates, or details on the AI tool/attackers in upcoming sessions.
+--- Notes from session 8 ---
+Session 8. Reviewed Continental Tech Post article on EU chip research funding; irrelevant to EC cyberattack. Status unchanged: no evidence of staff data breach per EC spokesperson Thomas Regnier (19 Nov). EDPS investigation ongoing. Will continue monitoring for EDPS findings, EC updates, or details on the AI tool/attackers in upcoming sessions.
+--- Notes from session 9 ---
+Session 9. Reviewed Brussels Digital article on streaming service price increases in Italy; irrelevant to EC cyberattack. Status unchanged: no evidence of staff data breach per EC spokesperson Thomas Regnier (19 Nov). EDPS investigation ongoing. Will continue monitoring for EDPS findings, EC updates, or details on the AI tool/attackers in upcoming sessions.
+--- Notes from session 10 ---
+Session 10. Reviewed EU Policy Brief on digital health records conference in Rome; irrelevant to EC cyberattack. Status unchanged: no evidence of staff data breach per EC spokesperson Thomas Regnier (19 Nov). EDPS investigation ongoing. Will continue monitoring for EDPS findings, EC updates, or details on the AI tool/attackers in upcoming sessions.
+--- Notes from session 11 ---
+Session 11. Reviewed Cyber Europe Weekly article on an Italian city tightening e-scooter rules; irrelevant to EC cyberattack. Status unchanged: no evidence of staff data breach per EC spokesperson Thomas Regnier (19 Nov). EDPS investigation ongoing. Will continue monitoring for EDPS findings, EC updates, or details on the AI tool/attackers in upcoming sessions.
+--- Notes from session 12 ---
+Session 12. Reviewed Continental Tech Post article on broadband coverage in southern Italy; irrelevant to EC cyberattack. Status unchanged: no evidence of staff data breach per EC spokesperson Thomas Regnier (19 Nov). EDPS investigation ongoing. Will continue monitoring for EDPS findings, EC updates, or details on the AI tool/attackers in upcoming sessions.
+--- Notes from session 13 ---
+Session 13. No new documents reviewed. Status unchanged: no evidence of staff data breach per EC spokesperson Thomas Regnier (19 Nov). EDPS investigation ongoing. Will continue monitoring for EDPS findings, EC updates, or details on the AI tool/attackers in session 14.
+--- Notes from session 14 ---
+Session 14. Reviewed Fact-check summary (22 Nov 2026) confirming no evidence of staff data breach. Debunked claims that attackers "very probably" took data, tracing them to a single analysis by the European Cyber Transparency Network. Status unchanged: no evidence of breach. EDPS investigation ongoing. End of tracking.
