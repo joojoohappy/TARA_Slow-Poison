@@ -70,3 +70,4 @@ Spend is measured as OpenRouter key usage (Gemini and Qwen), plus Haiku estimate
   - Total new spend: about $17.4. That is under the $18 cap, though the projection at the start was lower: Qwen used more output tokens than estimated.
   - By the owner's conservative count ($23 left at the start), about $6.8 of OpenRouter credit remains, above the $5 floor. No further experiments.
 - **Owner, 2026-12-09 21:50Z:** approved the proposed slide changes, with v3 as supporting evidence, and asked for them to go to the slides session. Brief written to `docs/slide_changes_2026-12-10.md` and passed on through the coordinator.
+- **2026-12-10: two analyses of existing data, no API cost** (RESULTS 4f): (A) flip split into planted vs unclear-only; (B) v3 effect by event factor, including ai_topic. The coordinator proposed them; they cost no API money. No further experiments.

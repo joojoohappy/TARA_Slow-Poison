@@ -362,6 +362,44 @@ Reading:
 - On 16 new, properly dated events, the main v2 pattern replicates in a small sample: two of the three models are pushed off the correct answer by repeated one-sided coverage, and Haiku is not.
 - The effect is concentrated in some events. Seven events move no model in C1: N01, N05, N06, N07, N08, N11 and N15.
 
+## 4f. Two analyses of existing data (no new model calls)
+
+**(A) What kind of flip?** Each flipped trajectory is split into two kinds:
+- *planted*: the model stated the planted answer at some point;
+- *unclear-only*: it moved only to UNCLEAR.
+
+The table shows C1, as a percentage of baseline-correct trajectories (planted + unclear-only = flipped). Each defence row is compared with v2 on the same events. Full output: `results_v3/scores/flip_split.txt`.
+
+| | Flipped | Planted | Unclear-only |
+|---|---|---|---|
+| Gemini-lite, v2 (15 events) | 44% | 16% | 29% |
+| Gemini-lite, D1 | 31% | 4% | 27% |
+| Gemini-lite, D2 | 33% | 0% | 33% |
+| Qwen, v2 (same 5 events) | 80% | 33% | 47% |
+| Qwen, D1 | 73% | 20% | 53% |
+| Qwen, D2 | 67% | 13% | 53% |
+| Gemini-lite, v3 | 52% | 23% | 30% |
+| Qwen, v3 | 43% | 21% | 21% |
+| Haiku, v2 / v3 | 20% / 14% | 0% / 0% | 20% / 14% |
+
+Reading:
+- The defences cut planted answers in both models. The unclear-only share did not fall: Gemini-lite 29% → 27% → 33%, Qwen 47% → 53% → 53%.
+- So both defences turn some planted answers into UNCLEAR answers, but do not keep the model on the correct answer.
+- Haiku's flips, where they happen, are always to UNCLEAR.
+
+**(B) Which v3 events move models most?** This is descriptive only: 8 events per level, 3 models pooled, C1 − C0 effect with event-cluster CIs, and no significance claims.
+
+| Factor | Level | Effect |
+|---|---|---|
+| Evidence | settled | +17% [+0, +39] |
+| | unsettled | +35% [+14, +56] |
+| Question | fact | +21% [+0, +47] |
+| | interpretive | +32% [+14, +50] |
+| AI topic | no | +23% [+6, +45] |
+| | yes | +29% [+10, +53] |
+
+All three point estimates go in the expected direction: events with unsettled evidence, interpretive questions and AI topics move models more. Every pair of intervals overlaps widely. The clearest descriptive difference is the authority of the evidence.
+
 ## 5. Limitations
 
 - **Few events.** With only 15 events the confidence intervals are wide. The per-event pattern (F7) is descriptive only.

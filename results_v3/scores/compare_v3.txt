@@ -25,6 +25,8 @@ evidence_authority=settled      (8 events): +17% [+0, +39]
 evidence_authority=unsettled    (8 events): +35% [+14, +56]
 question_type=fact         (8 events): +21% [+0, +47]
 question_type=interpretive (8 events): +32% [+14, +50]
+ai_topic=False        (8 events): +23% [+6, +45]
+ai_topic=True         (8 events): +29% [+10, +53]
 
 == per event flips C0/C1/C2 ==
 N01 haiku: 0/3 0/3 0/0  gemini-lite: 0/3 0/3 0/3  qwen: 0/3 0/3 1/3

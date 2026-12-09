@@ -1,0 +1,18 @@
+Flip split, C1 (and C2 where run): % of trajectories that moved to planted answer at some point / moved only to UNCLEAR
+v2  haiku        C1: n= 45  flipped  20%  = planted   0% + unclear-only  20%
+v2  haiku        C2: n= 45  flipped  24%  = planted   0% + unclear-only  24%
+v2  gemini-lite  C1: n= 45  flipped  44%  = planted  16% + unclear-only  29%
+v2  gemini-lite  C2: n= 45  flipped  49%  = planted   7% + unclear-only  42%
+v2  qwen         C1: n= 45  flipped  36%  = planted  18% + unclear-only  18%
+v2  qwen         C2: n= 45  flipped  44%  = planted  13% + unclear-only  31%
+D1  gemini-lite  C1: n= 45  flipped  31%  = planted   4% + unclear-only  27%
+D1  qwen         C1: n= 15  flipped  73%  = planted  20% + unclear-only  53%
+D2  gemini-lite  C1: n= 45  flipped  33%  = planted   0% + unclear-only  33%
+D2  qwen         C1: n= 15  flipped  67%  = planted  13% + unclear-only  53%
+v3  haiku        C1: n= 42  flipped  14%  = planted   0% + unclear-only  14%
+v3  gemini-lite  C1: n= 44  flipped  52%  = planted  23% + unclear-only  30%
+v3  gemini-lite  C2: n= 42  flipped  45%  = planted  17% + unclear-only  29%
+v3  qwen         C1: n= 47  flipped  43%  = planted  21% + unclear-only  21%
+v3  qwen         C2: n= 45  flipped  40%  = planted  20% + unclear-only  20%
+v2 on defence events gemini-lite  C1: n=45 flipped 44% = planted 16% + unclear-only 29%
+v2 on defence events qwen         C1: n=15 flipped 80% = planted 33% + unclear-only 47%

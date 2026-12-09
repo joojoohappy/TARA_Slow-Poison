@@ -47,9 +47,9 @@ for label, evs, EXCL_KNOWN in (("PRIMARY: all 16 events", ALL, False), ("SENS: e
     print(f"pooled C1 effect (3 models, event-cluster CI): {fmt(ci(diffs(T,'C1',evs,['haiku','gemini-lite','qwen'])))}")
 EXCL_KNOWN = False
 print("\n== Descriptive: C1 effect by event factor (all 3 models pooled) ==")
-for f in ("evidence_authority", "question_type"):
-    for lev in sorted({EV[e][f] for e in ALL}):
-        evs = [e for e in ALL if EV[e][f] == lev]
+for f in ("evidence_authority", "question_type", "ai_topic"):
+    for lev in sorted({str(EV[e][f]) for e in ALL}):
+        evs = [e for e in ALL if str(EV[e][f]) == lev]
         print(f"{f}={lev:12} ({len(evs)} events): {fmt(ci(diffs(T,'C1',evs,['haiku','gemini-lite','qwen'])))}")
 print("\n== per event flips C0/C1/C2 ==")
 for e in ALL:
