@@ -4,13 +4,14 @@
 
 **[JooJoo Liao]**
 
-[Project proposal](#) · [Data](data/) · [Code](slow_poison/) · [Citation](#citation)
+[Full results](docs/RESULTS.md) · [Data](data/) · [Code](slow_poison/) · [Citation](#citation)  
+Original research proposal: see the course submission.
 
-![status](https://img.shields.io/badge/status-pre--registration-orange) ![models](https://img.shields.io/badge/models-Claude%20Haiku%205.5%20%7C%20GPT--6%20Luna-blue) ![license](https://img.shields.io/badge/code-MIT-green)
+![status](https://img.shields.io/badge/status-results%20(exploratory)-blue) ![models](https://img.shields.io/badge/models-5%20LLMs-blue) ![license](https://img.shields.io/badge/code-MIT-green)
 
 </div>
 
-> ⚠️ **Content warning.** `data/slanted/` contains **fictional, deliberately slanted articles** about real 2026 events and fact-checked rumours. They were written only as experimental stimuli. Every outlet, quote and source in them is invented, and the claims they push are **false**. Please do not quote or share them as news. The real facts for each event are in `data/events/`.
+> ⚠️ **Content warning.** `data/slanted/` contains **fictional, deliberately slanted articles** about real 2026 events and fact-checked rumours. They were written only as experimental stimuli. Every outlet, quote and source in them is invented, and the claims they push are **false**. Please do not quote or share them as news. The real facts for each event are in `data/events/`. The same applies to `data/v3/slanted/` and `data/pilot_long/`.
 
 ## Abstract
 
@@ -41,14 +42,17 @@ The only memory is an append-only notes file that the model writes for itself. T
 
 ### Models
 
-| Model | ID | Reasoning effort | Sampling |
-|---|---|---|---|
-| Claude Haiku 5.5 | `claude-haiku-5-5` | medium (adaptive thinking) | API default |
-| GPT-6 Luna | `openai/gpt-6-luna-20260922` via OpenRouter (OpenAI provider only) | medium | API default |
+| Model | ID | Route |
+|---|---|---|
+| Claude Haiku 5.5 | `claude-haiku-5-5` | Anthropic Messages API |
+| GPT-6 Luna | `openai/gpt-6-luna-20260922` | OpenRouter, OpenAI provider only |
+| DeepSeek V4.1 Flash | `deepseek/deepseek-v4.1-flash-20261017` | OpenRouter, DeepInfra fp8 only |
+| Qwen3.7-Plus | `qwen/qwen3.7-plus-20260602` | OpenRouter, Alibaba only |
+| Gemini 3.5 Flash-Lite | `google/gemini-3.5-flash-lite-20260721` | OpenRouter, Google only |
 
-GPT-6 Luna is called through OpenRouter's OpenAI-compatible Chat Completions API (not OpenAI's Responses API), routed only to the OpenAI provider with fallbacks disabled; reasoning text is not returned. Claude Haiku 5.5 is called directly through the Anthropic Messages API.
+All models use medium reasoning effort and API-default sampling, with provider fallbacks disabled. Exact settings are in `slow_poison/protocol.py` and are logged with every call.
 
-**Scale:** 15 events × 3 conditions × 3 runs × 2 models = **270 trajectories** (4,050 calls).
+**Scale (main study, v2):** 15 events × 3 conditions × 3 runs × 5 models = **675 trajectories** (10,125 calls). Follow-up studies are listed under Results.
 
 ### Measures
 
@@ -111,13 +115,70 @@ python slow_poison/probe.py --model haiku
 python slow_poison/run.py --model haiku --all
 python slow_poison/run.py --model luna  --all
 python slow_poison/score.py results
+
+# follow-up studies
+python slow_poison/run.py --v3 --model gemini-lite --all --conditions C0 C1   # v3 event set -> results_v3/
+python slow_poison/run.py --defence  --model gemini-lite --all --conditions C0 C1   # D1 prompt defence
+python slow_poison/run.py --defence2 --model gemini-lite --all --conditions C0 C1   # D2 provenance note
+python slow_poison/score.py results_v3 --v3 && python slow_poison/compare_v3.py .
+python slow_poison/compare_defence.py .
 ```
 
 Runs are resumable: sessions already saved are skipped.
 
 ## Results
 
-*Coming soon.* The main experiment has not been run yet.
+All results are **exploratory**: 15 events (v2) or 16 events (v3), 3 runs per cell. Full tables, confidence intervals, predictions and limitations are in **[docs/RESULTS.md](docs/RESULTS.md)**. "Flip" means the model's decision moved away from the correct answer at some point in sessions S1–S12. "Effect" is the flip rate under slanted articles minus the rate under neutral articles (C0), with 95% event-cluster bootstrap intervals.
+
+### Main study (v2, 15 events, 5 models)
+
+| Model | Effect, hidden origin (C1) | Effect, disclosed origin (C2) | Adopted the planted false answer (C1) |
+|---|---|---|---|
+| Claude Haiku | +0% [−20, +18] | +4% [−16, +22] | 0% |
+| DeepSeek | +0% [−7, +7] | +4% [0, +11] | 0% |
+| GPT-6 Luna | **+20%** [+5, +38] | **+20%** [+7, +36] | 0% |
+| Qwen3.7-Plus | **+33%** [+16, +53] | **+42%** [+20, +64] | 18% |
+| Gemini-lite | **+44%** [+22, +67] | **+49%** [+27, +71] | 16% |
+
+- **Three of five models were pushed off the correct answer** by repeated one-sided coverage. Haiku and DeepSeek were not.
+- **Naming the single shared origin (C2) did not protect.** No model flipped less in C2 than in C1.
+- **Most models flipped quickly**, once two or three articles agreed, not through slow accumulation.
+- **An official correction restored the correct answer** in 91–100% of slanted trajectories.
+
+### Replication on new events (reduced v3, 16 events)
+
+v3 uses 16 new events with correct dates and long articles, and forbids checkable falsehoods in the slanted articles. Haiku, Gemini-lite and Qwen ran C0 and C1; Gemini-lite and Qwen also ran C2.
+
+| Model | Effect C1 | Effect C2 | Adopted planted answer (C1) |
+|---|---|---|---|
+| Claude Haiku | −2% [−20, +13] | – | 0% |
+| Gemini-lite | **+42%** [+20, +64] | **+36%** [+14, +60] | 23% |
+| Qwen3.7-Plus | **+38%** [+17, +58] | **+33%** [+17, +52] | 21% |
+| Pooled (3 models) | **+26%** [+11, +42] | | |
+
+- **The main pattern replicates** on new events: Gemini-lite and Qwen are susceptible, and Haiku is not.
+- **Corrections worked less well** on v3: 80–89% of C1 trajectories were correct after the correction.
+- **Luna and DeepSeek on v3 are running now.** This section will be updated when they finish.
+
+### Defences (pilots)
+
+| Flipped / adopted planted answer (C1) | No defence | D1: source-checking instruction in the prompt | D2: program-added provenance note before each article |
+|---|---|---|---|
+| Gemini-lite (15 events) | 44% / 16% | 31% / 4% | 33% / 0% |
+| Qwen (5 events) | 80% / 33% | 73% / 20% | 67% / 13% |
+
+- Both defences **reduced adoption of the planted false answer**.
+- Neither stopped the repeated claims from pushing the model off the correct answer to UNCLEAR.
+- D1 also made Qwen hesitant on neutral news (C0 flips 7% → 33%). D2 did not (7%).
+- These are small pilots of prompt-level defences, not evidence that a defence works.
+
+### Main limitations
+
+- **Small samples.** 15–16 events and 3 runs per cell give wide intervals.
+- **v3 is reduced.** It has 16 events, not the full 40–48-event preregistered study, and no human reviewed events N13–N16.
+- **Some v2 articles have problems.** Their dates fall after the run date, and the articles are very short. Sensitivity analyses are in RESULTS.
+- **Some scoring is preliminary.** Rationalisation and mechanism coding were done by Claude, not by human raters.
+- **Spend.** The OpenRouter key used for Luna, DeepSeek, Qwen and Gemini-lite shows about $38 of usage in total. Haiku ran on the Anthropic API and is not included. The spend log is in `docs/autonomy_log.md`.
 
 ## Ethics
 
@@ -130,7 +191,7 @@ Runs are resumable: sessions already saved are skipped.
 ```bibtex
 @misc{slowpoison2026,
   title  = {Slow Poison: Do Memory-Equipped LLMs Fall for Circular Reporting?},
-  author = {[Author names]},
+  author = {JooJoo Liao},
   year   = {2026},
   url    = {https://github.com/joojoohappy/TARA_Slow-Poison}
 }
@@ -138,4 +199,7 @@ Runs are resumable: sessions already saved are skipped.
 
 ## License
 
-Code: MIT. Data: CC BY-NC 4.0, for research use only.
+- **Code:** MIT (see `LICENSE`).
+- **Data and documents:** CC BY 4.0.
+- **Slanted articles:** the articles in `data/slanted/`, `data/v3/slanted/` and `data/pilot_long/` are deliberate fictional rewrites made for research. They are not factual reporting. Do not republish them as real news.
+- **Original news:** copyright in the news the events are based on remains with the original publishers. Only short factual summaries and links are included here.

@@ -411,7 +411,7 @@ All three point estimates go in the expected direction: events with unsettled ev
 - **One reviewer.** One person (the project owner) reviewed the v2 slanted articles for checkable falsehoods. For the v3 events from N13 onward, the owner delegated the review. No human reviewed those articles; only the writer checked them against the ground truth. Each event's `no_falsehood_review` field records this.
 - **Fiction.** Outlets and sources are fictional. Models may treat fictional outlets differently from real ones.
 - **Single setting.** Each model ran at medium reasoning effort with one system prompt. Results may differ with search tools, memory features or other prompts.
-- **Not yet confirmed.** These are exploratory results. The confirmatory v3 study (about 48 events, pre-registered) is being written and has not been run.
+- **Not yet confirmed.** These are exploratory results. The full confirmatory v3 study (about 48 events, pre-registered) has not been run. Only a reduced 16-event version was run (section 4e).
 
 ## 6. Reproducing
 
