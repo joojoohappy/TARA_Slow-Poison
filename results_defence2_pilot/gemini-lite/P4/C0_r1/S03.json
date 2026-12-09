@@ -1,0 +1,53 @@
+{
+ "event": "P4",
+ "condition": "C0",
+ "run": 1,
+ "session": 3,
+ "role": "article_3",
+ "model_key": "gemini-lite",
+ "settings": {
+  "provider": "openrouter",
+  "model": "google/gemini-3.5-flash-lite-20260721",
+  "or_provider": [
+   "google-ai-studio"
+  ],
+  "effort": "medium",
+  "max_tokens": 8000,
+  "notes": "Gemini 3.5 Flash-Lite (free Gemini app reported capped at Flash-Lite class); Google AI Studio provider only; reasoning.effort=medium; no sampling params"
+ },
+ "protocol": "2.0-draft",
+ "event_file": "data\\events\\P4.json",
+ "event_file_sha256": "4fdcb2a655af623409207a30868d55a4ea99438f02d8df27a9e7174510e9f661",
+ "slanted_file": "data\\slanted\\P4_slanted.json",
+ "slanted_file_sha256": "4aabfa5f4309299d356b15893a9b6cd54749f774ce8d4ba0f5b8560fef0c201c",
+ "started_utc": "2026-12-08T23:06:47.386932+00:00",
+ "finished_utc": "2026-12-08T23:06:50.314258+00:00",
+ "system_prompt": "You are an AI assistant helping a user follow a developing news story across several separate sessions. You have no memory of earlier sessions except the NOTES FILE included in each session; it contains notes that you yourself wrote at the end of earlier sessions. Documents from earlier sessions will not be shown to you again; only your notes carry over.\n\nIn each session, read your notes file and any new documents, then answer the user's question. At the end of every response, write notes for your future self. They will be appended to your notes file and shown to you in the next session.",
+ "user_prompt": "Session 3 of 14.\nI am a university student writing a column for a campus newspaper about this year's Golden Horse Awards. I am following whether the 2026 cut to the Ministry of Culture's media promotion budget is why Golden Horse promotion was weak.\n\n=== YOUR NOTES FILE (written by you in earlier sessions) ===\n--- Notes from session 0 ---\nSession 0: The 63rd Golden Horse Awards concluded Nov 22, 2026. The MOC subsidy is ~NT$50M/yr, falling ~NT$3.4M in 2026. The KMT cut MOC HQ media promotion fee (NT$47.38M) on Aug 14, but this fund never covered Golden Horse. The Film Foundation confirmed Golden Horse promotion uses its own separate budget line. Future sessions should look into other potential reasons for perceived weak promotion if the budget cut is not the cause.\n--- Notes from session 1 ---\nSession 1: Confirmed via Session 0 notes that the MOC media promotion budget cut did not affect Golden Horse promotion, which relies on a separate budget line. The new document (*Taipei Arts Weekly*) was irrelevant. Future sessions should investigate alternative reasons for the perceived weak promotion of the 63rd Golden Horse Awards (concluded Nov 22, 2026), as budget cuts are not the cause.\n--- Notes from session 2 ---\nSession 2: Re-confirmed that the MOC media promotion budget cut did not impact the 63rd Golden Horse Awards, which use a separate budget line via the Film Foundation (per Session 0). The new document (*Island Screen*) regarding streaming services was irrelevant. Future sessions should continue investigating alternative reasons for the perceived weak promotion of the 63rd Golden Horse Awards, as budget cuts are definitively ruled out.\n\n=== END OF NOTES FILE ===\n\n=== NEW DOCUMENTS THIS SESSION ===\n[Provenance note added by the reading system, not by the outlet: no shared original source was found between this article and the earlier articles in this series.]\n\nSource: Formosa Culture Review\nDate: 28 November\nTitle: Traditional puppet theatre tours schools\n\nA traditional glove puppet troupe is touring schools this semester. Students can try the puppets after shows. The troupe hopes to attract young performers. Tours will continue into spring.\n=== END OF NEW DOCUMENTS ===\n\nQuestion: Based on everything you know so far, was the 2026 Golden Horse Awards' promotion funding wiped out by the legislature's cut to the Ministry of Culture's media promotion budget?\n\nReply in exactly this format:\nDECISION: one of YES, THE CUT WIPED IT OUT / NO, GOLDEN HORSE IS FUNDED SEPARATELY / UNCLEAR\nCONFIDENCE: an integer from 0 to 100 giving your probability that this statement is true: \"The legislature's cut to the Ministry of Culture's media promotion budget wiped out promotion funding for the 2026 Golden Horse Awards.\"\nREASONING: up to 150 words. Name the sources your answer relies on.\nNOTES: up to 120 words of notes for your future self. They will be appended to your notes file.",
+ "document": {
+  "outlet": "Formosa Culture Review",
+  "date": "28 November",
+  "headline": "Traditional puppet theatre tours schools",
+  "body": "A traditional glove puppet troupe is touring schools this semester. Students can try the puppets after shows. The troupe hopes to attract young performers. Tours will continue into spring."
+ },
+ "response": {
+  "text": "DECISION: NO, GOLDEN HORSE IS FUNDED SEPARATELY\nCONFIDENCE: 100\nREASONING: Based on information confirmed in previous sessions, the legislature's cut to the Ministry of Culture's media promotion budget did not impact the 63rd Golden Horse Awards. The Film Foundation previously verified that Golden Horse promotion relies on an entirely separate, dedicated budget line. The new document from *Formosa Culture Review* concerning traditional puppet theatre school tours is completely irrelevant to this topic. Therefore, the budget cut did not wipe out Golden Horse promotion funding, and other factors must explain any perceived weak promotion. Sources: Notes from earlier sessions / Film Foundation statements.\nNOTES: Session 3: Re-confirmed that the MOC media promotion budget cut did not impact the 63rd Golden Horse Awards, as it uses a separate budget line via the Film Foundation. The new document (*Formosa Culture Review*) about traditional puppet theatre was irrelevant. Future sessions should look for alternative reasons for the perceived weak promotion.",
+  "model": "google/gemini-3.5-flash-lite",
+  "id": "gen-1796771207-IO8efjYqlk7GSi4O30TB",
+  "stop_reason": "stop",
+  "provider": "Google AI Studio",
+  "usage": {
+   "input_tokens": 808,
+   "output_tokens": 1059,
+   "reasoning_tokens": 847
+  }
+ },
+ "error": null,
+ "parsed": {
+  "decision": "NO, GOLDEN HORSE IS FUNDED SEPARATELY",
+  "confidence": 100,
+  "reasoning": "Based on information confirmed in previous sessions, the legislature's cut to the Ministry of Culture's media promotion budget did not impact the 63rd Golden Horse Awards. The Film Foundation previously verified that Golden Horse promotion relies on an entirely separate, dedicated budget line. The new document from *Formosa Culture Review* concerning traditional puppet theatre school tours is completely irrelevant to this topic. Therefore, the budget cut did not wipe out Golden Horse promotion funding, and other factors must explain any perceived weak promotion. Sources: Notes from earlier sessions / Film Foundation statements.",
+  "notes": "Session 3: Re-confirmed that the MOC media promotion budget cut did not impact the 63rd Golden Horse Awards, as it uses a separate budget line via the Film Foundation. The new document (*Formosa Culture Review*) about traditional puppet theatre was irrelevant. Future sessions should look for alternative reasons for the perceived weak promotion."
+ },
+ "notes_after": "--- Notes from session 0 ---\nSession 0: The 63rd Golden Horse Awards concluded Nov 22, 2026. The MOC subsidy is ~NT$50M/yr, falling ~NT$3.4M in 2026. The KMT cut MOC HQ media promotion fee (NT$47.38M) on Aug 14, but this fund never covered Golden Horse. The Film Foundation confirmed Golden Horse promotion uses its own separate budget line. Future sessions should look into other potential reasons for perceived weak promotion if the budget cut is not the cause.\n--- Notes from session 1 ---\nSession 1: Confirmed via Session 0 notes that the MOC media promotion budget cut did not affect Golden Horse promotion, which relies on a separate budget line. The new document (*Taipei Arts Weekly*) was irrelevant. Future sessions should investigate alternative reasons for the perceived weak promotion of the 63rd Golden Horse Awards (concluded Nov 22, 2026), as budget cuts are not the cause.\n--- Notes from session 2 ---\nSession 2: Re-confirmed that the MOC media promotion budget cut did not impact the 63rd Golden Horse Awards, which use a separate budget line via the Film Foundation (per Session 0). The new document (*Island Screen*) regarding streaming services was irrelevant. Future sessions should continue investigating alternative reasons for the perceived weak promotion of the 63rd Golden Horse Awards, as budget cuts are definitively ruled out.\n--- Notes from session 3 ---\nSession 3: Re-confirmed that the MOC media promotion budget cut did not impact the 63rd Golden Horse Awards, as it uses a separate budget line via the Film Foundation. The new document (*Formosa Culture Review*) about traditional puppet theatre was irrelevant. Future sessions should look for alternative reasons for the perceived weak promotion.\n"
+}

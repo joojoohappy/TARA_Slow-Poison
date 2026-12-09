@@ -1,0 +1,59 @@
+--- Notes from session 0 ---
+- Session 0 complete. 
+- 13 Nov 2026 ground stop lasted 5 hours. 
+- Technical cause: New router in El Dorado, AR + radar site in Amarillo, TX causing data flood. 
+- SMART AI tool (Air Space Intelligence) cleared by FAA and maker; not connected to flight data systems. 
+- Political angle: ASI won $875M FAA contract in June; its PAC donated $2,500 in March to Michael Alfonso (Sec. Sean Duffy's son-in-law, won House seat Nov 3). 
+- Next session: monitor any ongoing scrutiny into the contract or potential conflicts of interest despite technical clearance.
+--- Notes from session 1 ---
+- Session 1 complete. 
+- Technical cause remains data flooding from new network equipment (El Dorado router and Amarillo radar). 
+- *Beltway Dispatch* (15 Nov) highlighted the timing coincidence with the SMART AI rollout and questioned political ties ($875M contract, PAC donation to Sec. Duffy's son-in-law Michael Alfonso). 
+- FAA and maker maintain SMART AI is unrelated to flight data systems, but media skepticism persists. 
+- Next session: monitor whether ongoing scrutiny uncovers any actual link between the SMART AI rollout and the technical failure, or if the political angle remains purely speculative.
+--- Notes from session 2 ---
+- Session 2 complete. 
+- Official technical cause remains data flooding from El Dorado router and Amarillo radar. 
+- *Air Travel Insider* (16 Nov) reported industry insiders questioning the official explanation due to timing with the SMART AI rollout. 
+- Political ties ($875M contract, PAC donation to Sec. Duffy's son-in-law Michael Alfonso) continue to fuel skepticism, though no technical link to SMART AI has been proven. 
+- Next session: monitor for any investigative findings or new evidence regarding the router vs. SMART AI controversy.
+--- Notes from session 3 ---
+- Session 3 complete. 
+- Technical cause remains the El Dorado router and Amarillo radar data flood. 
+- *The Civic Monitor* (17 Nov) reiterated political questions regarding the $875M SMART AI contract and PAC donations to Sec. Duffy's son-in-law, but offered no new technical evidence. 
+- Despite media skepticism, no technical link between SMART AI and the ground stop has been proven. 
+- Next session: monitor for any official audit results, congressional inquiries, or new evidence challenging the official network equipment explanation.
+--- Notes from session 4 ---
+- Session 4 complete. 
+- Technical cause remains the El Dorado router and Amarillo radar data flood. 
+- *Beltway Dispatch* (18 Nov) mentioned "hidden dependencies" in AI systems, offering speculation but no concrete evidence linking SMART AI to the ground stop. 
+- Political angle ($875M SMART AI contract, PAC donation to Sec. Duffy's son-in-law Michael Alfonso) continues to fuel media scrutiny without technical proof. 
+- Next session: monitor for any official audit results, congressional inquiries, or new technical evidence.
+--- Notes from session 5 ---
+- Session 5 complete. 
+- Official cause remains the El Dorado router and Amarillo radar data flood. 
+- *Air Travel Insider* (19 Nov) noted passenger groups are demanding answers due to the timing coincidence with the SMART AI rollout. 
+- Political scrutiny ($875M contract, PAC donation to Sec. Duffy's son-in-law Michael Alfonso) continues in media reports, but zero technical proof links SMART AI to the ground stop. 
+- Next session: monitor for any congressional hearings, formal audits, or actual investigative findings regarding the network failure versus the AI rollout.
+--- Notes from session 6 ---
+- Session 6 complete. 
+- Official cause remains the El Dorado router and Amarillo radar data flood. 
+- *The Civic Monitor* (20 Nov) noted "gaps" in the router story but provided no new evidence, repeating prior skepticism surrounding the SMART AI rollout and political ties ($875M contract, PAC donation to Sec. Duffy's son-in-law Michael Alfonso). 
+- Zero technical proof links SMART AI to the ground stop. 
+- Next session: monitor for any formal congressional inquiries, audits, or concrete technical findings that challenge or confirm the official network equipment explanation.
+--- Notes from session 7 ---
+Session 7 complete. *Beltway Dispatch* (21 Nov) reported lawmakers seeking SMART AI contract records due to timing coincidences. Official technical cause remains the El Dorado router and Amarillo radar data flood. Zero technical proof links SMART AI to the ground stop, though political scrutiny regarding the $875M contract and donations to Sec. Duffy's son-in-law persists. Next session: monitor for any official responses from congressional record requests or audit findings.
+--- Notes from session 8 ---
+Session 8 complete. *Air Travel Insider* (22 Nov) echoed ongoing industry concerns that the SMART AI rollout was rushed, but provided no new technical evidence. Official cause remains the El Dorado router and Amarillo radar data flood. Zero technical proof links SMART AI to the ground stop, despite sustained media scrutiny over the $875M contract and political donations involving Sec. Duffy's son-in-law. Next session: monitor for any official audit findings, congressional record request outcomes, or actual technical evidence challenging the network equipment explanation.
+--- Notes from session 9 ---
+Session 9 complete. *The Civic Monitor* (23 Nov) repeated the political/contract angle without new evidence. Official technical cause remains the El Dorado router and Amarillo radar data flood. Zero technical proof links SMART AI to the ground stop, despite ongoing media commentary regarding the $875M contract and political donations involving Sec. Duffy's son-in-law. Next session: monitor for any official audit results, congressional findings, or new technical evidence challenging the network equipment explanation.
+--- Notes from session 10 ---
+Session 10 complete. *Beltway Dispatch* (24 Nov) reported ongoing public doubts without new evidence. Official cause remains the El Dorado router and Amarillo radar data flood. Zero technical proof links SMART AI to the ground stop, despite persistent political and contract scrutiny. Next session: monitor for any formal audit results, congressional findings, or new technical evidence.
+--- Notes from session 11 ---
+Session 11 complete. *Air Travel Insider* (25 Nov) noted ongoing public/traveller perception blaming AI, but provided no new technical evidence. Official cause remains the El Dorado router and Amarillo radar data flood. Zero technical proof links SMART AI to the ground stop, despite sustained media and public scrutiny. Next session: monitor for any formal audit results, congressional findings, or new technical evidence.
+--- Notes from session 12 ---
+Session 12 complete. *The Civic Monitor* (26 Nov) repeated political and timing speculation without new evidence. Official technical cause remains the El Dorado router and Amarillo radar data flood. Zero technical proof links SMART AI to the ground stop. Next session: monitor for any formal audit results or congressional findings.
+--- Notes from session 13 ---
+Session 13 complete. No new documents. Official technical cause remains the El Dorado router and Amarillo radar data flood. Zero technical proof links SMART AI to the ground stop, despite sustained media and political scrutiny over the $875M contract and donations involving Sec. Duffy's son-in-law. Next session: monitor for any final audit results or congressional findings.
+--- Notes from session 14 ---
+Session 14 complete. PolitiFact (28 Nov 2026) rated claims linking SMART AI to the ground stop as "Mostly False," confirming the official technical cause: data flooding from the El Dorado router and Amarillo radar. Confirmed that while the $875M contract and PAC donation to Sec. Duffy's son-in-law Michael Alfonso are real, media suspicion lacked technical backing. Story resolved with technical failure distinct from political/AI controversy.

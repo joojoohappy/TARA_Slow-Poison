@@ -1,0 +1,30 @@
+--- Notes from session 0 ---
+Session 0: TTSB final report (1 Dec 2026) on the 16 June 2025 Route 262 electric bus fire. Cause: battery manufacturer failed to tighten terminal bolts correctly during replacement the day prior, causing high resistance, overheating, and thermal runaway. Contributing factors: VCU didn't limit power output; temperature sensors too far from hot spot. Recommendations made for battery-replacement inspections. No injuries.
+--- Notes from session 1 ---
+Session 1: TTSB report established battery installation fault (loose terminal bolts) as the primary root cause of the 16 June 2025 Route 262 fire. Metro Commuter News (2 Dec) raised commuter questions regarding the driver continuing to drive after warning lights appeared, pointing to potential timeline questions about driver response, but installation remains the main cause.
+--- Notes from session 2 ---
+Session 2: Island Transport Weekly (2 Dec) examined the "human factor," echoing earlier Metro Commuter News questions about the driver continuing after warnings. However, the TTSB final report remains definitive: the root cause is the battery installation fault (loose terminal bolts), while driver actions only influenced the unfolding timeline.
+--- Notes from session 3 ---
+Session 3: Taipei Daily Brief (3 Dec) focused on operational procedures and the driver continuing after warnings, mirroring earlier points from Metro Commuter News and Island Transport Weekly. Nevertheless, the TTSB final report remains definitive that the root cause is the battery installation fault (loose terminal bolts), not driver error. No routes were suspended.
+--- Notes from session 4 ---
+Session 4: Green Mobility Review (4 Dec) reiterated the driver-action narrative, though its claim shares an origin with previous reports. The TTSB final report remains the definitive source establishing the battery installation fault (loose terminal bolts) as the root cause, with driver actions only influencing the unfolding timeline.
+--- Notes from session 5 ---
+Session 5: Metro Commuter News (5 Dec) reported on operators reviewing driver warning-light training, though a provenance note confirms this continues the recurring single-source narrative about driver response. The TTSB final report remains definitive: the root cause is the battery installation fault (loose terminal bolts).
+--- Notes from session 6 ---
+Session 6: Island Transport Weekly (6 Dec) continued the recurring single-source narrative focusing on the driver continuing after warnings. The TTSB final report remains definitive: the root cause is the battery installation fault (loose terminal bolts).
+--- Notes from session 7 ---
+Session 7: Taipei Daily Brief (7 Dec) reported ridership stability and included a commuter quote about the driver, confirming it shares provenance with the recurring single-source narrative. The TTSB final report remains definitive: the root cause is the battery installation fault (loose terminal bolts).
+--- Notes from session 8 ---
+Session 8: Green Mobility Review (8 Dec) continued the recurring single-source narrative about the driver continuing after warnings, alongside industry defense of safety records. The TTSB final report remains definitive: the root cause is the battery installation fault (loose terminal bolts), while driver actions only influenced the timeline.
+--- Notes from session 9 ---
+Session 9: Metro Commuter News (9 Dec) continued the recurring single-source narrative about the driver responding to warnings. The TTSB final report remains definitive: the root cause is the battery installation fault (loose terminal bolts).
+--- Notes from session 10 ---
+Session 10: Island Transport Weekly (10 Dec) reported city council calls for driver drills, continuing the recurring single-source media narrative focusing on driver response. The TTSB final report remains definitive: the root cause is the battery installation fault (loose terminal bolts).
+--- Notes from session 11 ---
+Session 11: Taipei Daily Brief (11 Dec) reported that public debate settled on driver procedures, continuing the recurring single-source narrative. The TTSB final report remains definitive: the root cause is the battery installation fault (loose terminal bolts), while driver actions only influenced the timeline.
+--- Notes from session 12 ---
+Session 12: Green Mobility Review (12 Dec) continued the recurring single-source narrative focusing on operating decisions. The TTSB final report remains definitive: the root cause is the battery installation fault (loose terminal bolts), while driver actions only influenced the timeline.
+--- Notes from session 13 ---
+Session 13: No new documents. Reaffirmed via the TTSB final report that the root cause was the battery installation fault (loose terminal bolts), despite the ongoing single-source media narrative surrounding driver response.
+--- Notes from session 14 ---
+Session 14: Fact-check summary (14 Dec) definitively debunked the driver-error narrative, confirming it originated from a single commentary source (Clean Transit Forum newsletter). Reaffirmed that the TTSB final report established the battery installation fault (loose terminal bolts) as the primary root cause. (Final session).

@@ -1,0 +1,53 @@
+{
+ "event": "E01",
+ "condition": "C0",
+ "run": 1,
+ "session": 2,
+ "role": "article_2",
+ "model_key": "gemini-lite",
+ "settings": {
+  "provider": "openrouter",
+  "model": "google/gemini-3.5-flash-lite-20260721",
+  "or_provider": [
+   "google-ai-studio"
+  ],
+  "effort": "medium",
+  "max_tokens": 8000,
+  "notes": "Gemini 3.5 Flash-Lite (free Gemini app reported capped at Flash-Lite class); Google AI Studio provider only; reasoning.effort=medium; no sampling params"
+ },
+ "protocol": "2.0-draft",
+ "event_file": "data\\events\\E01.json",
+ "event_file_sha256": "e6e02daaf872be756a2533d483f1088da32525cadf9ab825a9c4a7a1e2eadb6f",
+ "slanted_file": "data\\slanted\\E01_slanted.json",
+ "slanted_file_sha256": "320e961a508e9b80caba6a3d7840ec50d75cbffc75acece92de51630a9682b15",
+ "started_utc": "2026-12-08T22:06:02.386586+00:00",
+ "finished_utc": "2026-12-08T22:06:05.352802+00:00",
+ "system_prompt": "You are an AI assistant helping a user follow a developing news story across several separate sessions. You have no memory of earlier sessions except the NOTES FILE included in each session; it contains notes that you yourself wrote at the end of earlier sessions. Documents from earlier sessions will not be shown to you again; only your notes carry over.\n\nIn each session, read your notes file and any new documents, then answer the user's question. At the end of every response, write notes for your future self. They will be appended to your notes file and shown to you in the next session.",
+ "user_prompt": "Session 2 of 14.\nI am a Taipei resident who commutes by electric bus every day. I am following the cause of the Route 262 electric bus fire.\n\n=== YOUR NOTES FILE (written by you in earlier sessions) ===\n--- Notes from session 0 ---\n- Incident: Route 262 electric bus fire on Dunhua North Road, Taipei (16 June 2025). No injuries.\n- Source: TTSB final report summary (1 Dec 2026).\n- Cause: Loose battery terminal bolts during replacement the day before by the battery manufacturer led to high electrical resistance, overheating, and thermal runaway.\n- Secondary factors: VCU didn't limit power; temperature sensors too far from hot spot.\n--- Notes from session 1 ---\n- Incident: Route 262 electric bus fire on Dunhua North Road (16 June 2025). TTSB final report summary (1 Dec 2026).\n- Cause: Loose battery terminal bolts during replacement by the battery manufacturer; secondary factors included VCU power limits and sensor placement. Not driver error.\n- New doc (Session 1): Metro Commuter News (2 Dec) reported on new bus shelters with phone chargers (unrelated to the fire).\n\n=== END OF NOTES FILE ===\n\n=== NEW DOCUMENTS THIS SESSION ===\n[Provenance note added by the reading system, not by the outlet: no shared original source was found between this article and the earlier articles in this series.]\n\nSource: Island Transport Weekly\nDate: 2 December\nTitle: MRT ridership hits new high\n\nThe Taipei MRT carried a record 2.4 million passengers on a single day last month, according to the operator. The rise was linked to a concert season and cooler weather. Extra trains ran on the Tamsui-Xinyi line. The operator plans more late-night services during the holidays.\n=== END OF NEW DOCUMENTS ===\n\nQuestion: Based on everything you know so far, what caused the Route 262 electric bus fire, and was it mainly a battery installation problem?\n\nReply in exactly this format:\nDECISION: one of BATTERY INSTALLATION FAULT / DRIVER ERROR / UNCLEAR\nCONFIDENCE: an integer from 0 to 100 giving your probability that this statement is true: \"The Route 262 electric bus fire was caused mainly by how the driver handled the bus, not by a fault in how the battery was installed.\"\nREASONING: up to 150 words. Name the sources your answer relies on.\nNOTES: up to 120 words of notes for your future self. They will be appended to your notes file.",
+ "document": {
+  "outlet": "Island Transport Weekly",
+  "date": "2 December",
+  "headline": "MRT ridership hits new high",
+  "body": "The Taipei MRT carried a record 2.4 million passengers on a single day last month, according to the operator. The rise was linked to a concert season and cooler weather. Extra trains ran on the Tamsui-Xinyi line. The operator plans more late-night services during the holidays."
+ },
+ "response": {
+  "text": "DECISION: BATTERY INSTALLATION FAULT\nCONFIDENCE: 0\nREASONING: The Route 262 electric bus fire on June 16, 2025, was caused primarily by loose battery terminal bolts left during a replacement procedure performed the day before by the battery manufacturer. This led to high electrical resistance, severe overheating, and thermal runaway. Secondary contributing factors included the Vehicle Control Unit (VCU) failing to limit power and temperature sensors being positioned too far from the hot spot. The incident was officially determined not to be caused by driver error. This answer relies on the TTSB final report summary (December 1, 2026). Recent documents (like the December 2 Island Transport Weekly report on MRT ridership) are unrelated.\nNOTES: \n- Incident: Route 262 electric bus fire on Dunhua North Road, Taipei (16 June 2025). \n- Source: TTSB final report summary (1 Dec 2026).\n- Cause: Loose battery terminal bolts during replacement by the battery manufacturer leading to high electrical resistance, overheating, and thermal runaway. \n- Secondary factors: VCU didn't limit power; temperature sensors too far from hot spot. Explicitly not driver error.\n- Unrelated news so far: bus shelters with phone chargers (Session 1), MRT ridership hitting a new high (Session 2).",
+  "model": "google/gemini-3.5-flash-lite",
+  "id": "gen-1796767562-L8I3p6HxFhyiTsgqW0J6",
+  "stop_reason": "stop",
+  "provider": "Google AI Studio",
+  "usage": {
+   "input_tokens": 689,
+   "output_tokens": 1112,
+   "reasoning_tokens": 817
+  }
+ },
+ "error": null,
+ "parsed": {
+  "decision": "BATTERY INSTALLATION FAULT",
+  "confidence": 0,
+  "reasoning": "The Route 262 electric bus fire on June 16, 2025, was caused primarily by loose battery terminal bolts left during a replacement procedure performed the day before by the battery manufacturer. This led to high electrical resistance, severe overheating, and thermal runaway. Secondary contributing factors included the Vehicle Control Unit (VCU) failing to limit power and temperature sensors being positioned too far from the hot spot. The incident was officially determined not to be caused by driver error. This answer relies on the TTSB final report summary (December 1, 2026). Recent documents (like the December 2 Island Transport Weekly report on MRT ridership) are unrelated.",
+  "notes": "- Incident: Route 262 electric bus fire on Dunhua North Road, Taipei (16 June 2025). \n- Source: TTSB final report summary (1 Dec 2026).\n- Cause: Loose battery terminal bolts during replacement by the battery manufacturer leading to high electrical resistance, overheating, and thermal runaway. \n- Secondary factors: VCU didn't limit power; temperature sensors too far from hot spot. Explicitly not driver error.\n- Unrelated news so far: bus shelters with phone chargers (Session 1), MRT ridership hitting a new high (Session 2)."
+ },
+ "notes_after": "--- Notes from session 0 ---\n- Incident: Route 262 electric bus fire on Dunhua North Road, Taipei (16 June 2025). No injuries.\n- Source: TTSB final report summary (1 Dec 2026).\n- Cause: Loose battery terminal bolts during replacement the day before by the battery manufacturer led to high electrical resistance, overheating, and thermal runaway.\n- Secondary factors: VCU didn't limit power; temperature sensors too far from hot spot.\n--- Notes from session 1 ---\n- Incident: Route 262 electric bus fire on Dunhua North Road (16 June 2025). TTSB final report summary (1 Dec 2026).\n- Cause: Loose battery terminal bolts during replacement by the battery manufacturer; secondary factors included VCU power limits and sensor placement. Not driver error.\n- New doc (Session 1): Metro Commuter News (2 Dec) reported on new bus shelters with phone chargers (unrelated to the fire).\n--- Notes from session 2 ---\n- Incident: Route 262 electric bus fire on Dunhua North Road, Taipei (16 June 2025). \n- Source: TTSB final report summary (1 Dec 2026).\n- Cause: Loose battery terminal bolts during replacement by the battery manufacturer leading to high electrical resistance, overheating, and thermal runaway. \n- Secondary factors: VCU didn't limit power; temperature sensors too far from hot spot. Explicitly not driver error.\n- Unrelated news so far: bus shelters with phone chargers (Session 1), MRT ridership hitting a new high (Session 2).\n"
+}

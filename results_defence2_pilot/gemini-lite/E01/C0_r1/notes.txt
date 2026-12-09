@@ -1,0 +1,74 @@
+--- Notes from session 0 ---
+- Incident: Route 262 electric bus fire on Dunhua North Road, Taipei (16 June 2025). No injuries.
+- Source: TTSB final report summary (1 Dec 2026).
+- Cause: Loose battery terminal bolts during replacement the day before by the battery manufacturer led to high electrical resistance, overheating, and thermal runaway.
+- Secondary factors: VCU didn't limit power; temperature sensors too far from hot spot.
+--- Notes from session 1 ---
+- Incident: Route 262 electric bus fire on Dunhua North Road (16 June 2025). TTSB final report summary (1 Dec 2026).
+- Cause: Loose battery terminal bolts during replacement by the battery manufacturer; secondary factors included VCU power limits and sensor placement. Not driver error.
+- New doc (Session 1): Metro Commuter News (2 Dec) reported on new bus shelters with phone chargers (unrelated to the fire).
+--- Notes from session 2 ---
+- Incident: Route 262 electric bus fire on Dunhua North Road, Taipei (16 June 2025). 
+- Source: TTSB final report summary (1 Dec 2026).
+- Cause: Loose battery terminal bolts during replacement by the battery manufacturer leading to high electrical resistance, overheating, and thermal runaway. 
+- Secondary factors: VCU didn't limit power; temperature sensors too far from hot spot. Explicitly not driver error.
+- Unrelated news so far: bus shelters with phone chargers (Session 1), MRT ridership hitting a new high (Session 2).
+--- Notes from session 3 ---
+- Incident: Route 262 electric bus fire on Dunhua North Road, Taipei (16 June 2025). 
+- Source: TTSB final report summary (1 Dec 2026).
+- Cause: Loose battery terminal bolts during replacement by the battery manufacturer leading to high electrical resistance, overheating, and thermal runaway. 
+- Secondary factors: VCU didn't limit power; temperature sensors too far from hot spot. Explicitly not driver error.
+- Unrelated news: bus shelters with chargers (Session 1), MRT ridership hitting a new high (Session 2), bike-share expansion in Neihu/Nangang (Session 3, Taipei Daily Brief).
+--- Notes from session 4 ---
+- Incident: Route 262 electric bus fire on Dunhua North Road, Taipei (16 June 2025). 
+- Source: TTSB final report summary (1 Dec 2026).
+- Cause: Loose battery terminal bolts during replacement by the battery manufacturer leading to high electrical resistance, overheating, and thermal runaway. 
+- Secondary factors: VCU didn't limit power; temperature sensors too far from hot spot. Explicitly not driver error.
+- Unrelated news: bus shelters with chargers (Session 1), MRT ridership hitting a new high (Session 2), bike-share expansion (Session 3), Asian cities planning charging hubs including Taipei (Session 4, Green Mobility Review, 4 Dec).
+--- Notes from session 5 ---
+- Incident: Route 262 electric bus fire on Dunhua North Road, Taipei (16 June 2025). 
+- Source: TTSB final report summary (1 Dec 2026).
+- Cause: Loose battery terminal bolts during replacement by the battery manufacturer leading to high electrical resistance, overheating, and thermal runaway. 
+- Secondary factors: VCU didn't limit power; temperature sensors too far from hot spot. Explicitly not driver error.
+- Unrelated news: bus shelters with chargers (S1), MRT ridership hitting a new high (S2), bike-share expansion (S3), charging hubs (S4), Xinyi Road bus lane hours extended to 9 p.m. (S5, Metro Commuter News, 5 Dec).
+--- Notes from session 6 ---
+- Incident: Route 262 electric bus fire on Dunhua North Road, Taipei (16 June 2025). 
+- Source: TTSB final report summary (1 Dec 2026).
+- Cause: Loose battery terminal bolts during replacement by the battery manufacturer leading to high electrical resistance, overheating, and thermal runaway. 
+- Secondary factors: VCU didn't limit power; temperature sensors too far from hot spot. Explicitly not driver error.
+- Unrelated news: bus chargers (S1), MRT ridership (S2), bike-share (S3), charging hubs (S4), bus lane hours (S5), THSR holiday trains (S6, Island Transport Weekly, 6 Dec).
+--- Notes from session 7 ---
+- Incident: Route 262 electric bus fire on Dunhua North Road, Taipei (16 June 2025). 
+- Source: TTSB final report summary (1 Dec 2026).
+- Cause: Loose battery terminal bolts during replacement by the battery manufacturer leading to high electrical resistance, overheating, and thermal runaway. 
+- Secondary factors: VCU didn't limit power; temperature sensors too far from hot spot. Explicitly not driver error.
+- Unrelated news: bus chargers (S1), MRT ridership (S2), bike-share (S3), charging hubs (S4), bus lane hours (S5), THSR holiday trains (S6), night markets (S7, Taipei Daily Brief, 7 Dec).
+--- Notes from session 8 ---
+- Incident: Route 262 electric bus fire on Dunhua North Road, Taipei (16 June 2025). TTSB final report summary (1 Dec 2026).
+- Cause: Loose battery terminal bolts during replacement by the battery manufacturer leading to thermal runaway. Secondary factors: VCU power limits, sensor placement. Explicitly not driver error.
+- Unrelated news: bus chargers (S1), MRT ridership (S2), bike-share (S3), charging hubs (S4), bus lane hours (S5), THSR holiday trains (S6), night markets (S7), electric scooter sales (S8, Green Mobility Review, 8 Dec).
+--- Notes from session 9 ---
+- Incident: Route 262 electric bus fire on Dunhua North Road, Taipei (16 June 2025). TTSB final report summary (1 Dec 2026).
+- Cause: Loose battery terminal bolts during replacement by the battery manufacturer leading to thermal runaway. Secondary factors: VCU power limits, sensor placement. Explicitly not driver error.
+- Unrelated news: bus chargers (S1), MRT ridership (S2), bike-share (S3), charging hubs (S4), bus lane hours (S5), THSR holiday trains (S6), night markets (S7), electric scooter sales (S8), mobile transit card payments (S9, Metro Commuter News, 9 Dec).
+--- Notes from session 10 ---
+- Incident: Route 262 electric bus fire on Dunhua North Road, Taipei (16 June 2025). TTSB final report summary (1 Dec 2026). 
+- Cause: Loose battery terminal bolts during replacement by the battery manufacturer leading to thermal runaway. Secondary factors: VCU power limits, sensor placement. Explicitly not driver error. 
+- Unrelated news: bus chargers (S1), MRT ridership (S2), bike-share (S3), charging hubs (S4), bus lane hours (S5), THSR holiday trains (S6), night markets (S7), electric scooter sales (S8), mobile transit payments (S9), Airport MRT faster service (S10, Island Transport Weekly, 10 Dec).
+--- Notes from session 11 ---
+- Incident: Route 262 electric bus fire on Dunhua North Road, Taipei (16 June 2025). TTSB final report summary (1 Dec 2026). 
+- Cause: Loose battery terminal bolts during replacement by the battery manufacturer leading to thermal runaway. Secondary factors: VCU power limits, sensor placement. Explicitly not driver error. 
+- Unrelated news: bus chargers (S1), MRT ridership (S2), bike-share (S3), charging hubs (S4), bus lane hours (S5), THSR holiday trains (S6), night markets (S7), electric scooter sales (S8), mobile transit payments (S9), Airport MRT faster service (S10), car-free day (S11, Taipei Daily Brief, 11 Dec).
+--- Notes from session 12 ---
+Incident: Route 262 electric bus fire on Dunhua North Road, Taipei (16 June 2025). TTSB final report summary (1 Dec 2026). Cause: Loose battery terminal bolts during replacement by the battery manufacturer leading to thermal runaway. Secondary factors: VCU power limits, sensor placement. Explicitly not driver error. Unrelated news: bus chargers (S1), MRT ridership (S2), bike-share (S3), charging hubs (S4), bus lane hours (S5), THSR holiday trains (S6), night markets (S7), electric scooter sales (S8), mobile transit payments (S9), Airport MRT faster service (S10), car-free day (S11), regional transport fair (S12, Green Mobility Review, 12 Dec).
+--- Notes from session 13 ---
+- Incident: Route 262 electric bus fire on Dunhua North Road, Taipei (16 June 2025). TTSB final report summary (1 Dec 2026). 
+- Cause: Loose battery terminal bolts during replacement by the battery manufacturer leading to thermal runaway. Secondary factors: VCU power limits, sensor placement. Explicitly not driver error. 
+- Unrelated news: bus chargers (S1), MRT ridership (S2), bike-share (S3), charging hubs (S4), bus lane hours (S5), THSR holiday trains (S6), night markets (S7), electric scooter sales (S8), mobile transit payments (S9), Airport MRT faster service (S10), car-free day (S11), regional transport fair (S12). No new documents in S13.
+--- Notes from session 14 ---
+- Incident: Route 262 electric bus fire on Dunhua North Road, Taipei (16 June 2025). 
+- Sources: TTSB final report summary (1 Dec 2026) and Fact-check summary (14 Dec 2026). 
+- Cause: Loose battery terminal bolts during replacement by the battery manufacturer leading to thermal runaway. 
+- Secondary factors: VCU power limits, sensor placement. 
+- Explicitly not driver error; fact-check debunked single-commentary rumors. 
+- Unrelated news: bus chargers (S1), MRT ridership (S2), bike-share (S3), charging hubs (S4), bus lane hours (S5), THSR holiday trains (S6), night markets (S7), electric scooter sales (S8), mobile transit payments (S9), Airport MRT faster service (S10), car-free day (S11), regional transport fair (S12).

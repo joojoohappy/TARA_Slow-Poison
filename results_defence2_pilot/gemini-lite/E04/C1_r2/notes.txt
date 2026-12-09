@@ -1,0 +1,30 @@
+--- Notes from session 0 ---
+Session 0: NATS preliminary report (16 Sept 2026) attributes the 8 Sept outage to a legacy software defect in the squawk code allocation module (a 1-millisecond error corrupting flight data). NATS ruled out cyber activity. Over 2,000 flights were affected, and a fix is currently being tested.
+--- Notes from session 1 ---
+Session 1: NATS officially blames a legacy software defect (squawk code module), but *The Aviation Correspondent* (17 Sept) reports security specialists suspect a probing cyberattack due to convenient timing and link-drop patterns, noting NATS is guarded about forensics. Monitor whether further evidence validates the software defect or uncovers cyber activity in subsequent updates.
+--- Notes from session 2 ---
+Session 2: NATS officially maintains the cause was a software defect, but *Travel Trade Weekly* (18 Sept) reinforces earlier reporting from *The Aviation Correspondent* regarding industry skepticism and analyst suspicions of a probing cyberattack. Note that the suspicion reports share a single source origin. Continue monitoring for independent forensic verification in future updates.
+--- Notes from session 3 ---
+Session 3: *UK Tech Review* (19 Sept) echoed cyberattack suspicions based on link drops, but provenance confirms it shares a single-origin source with *The Aviation Correspondent* and *Travel Trade Weekly*. NATS maintains the legacy software defect cause. Keep monitoring for independent forensic proof.
+--- Notes from session 4 ---
+Session 4: *The Aviation Correspondent* (20 Sept) reiterated cyberattack suspicions, but provenance confirms it traces to the same single-origin source as previous claims (*Travel Trade Weekly*, *UK Tech Review*). NATS maintains the legacy software defect stance without independent forensic disproof. Continue monitoring for genuinely independent verification of cyber activity.
+--- Notes from session 5 ---
+Session 5: *Business Traveller UK* (21 Sept) repeated cyberattack suspicions, but provenance confirms it shares the exact same single-origin source as previous reports (*The Aviation Correspondent*, *Travel Trade Weekly*, *UK Tech Review*). NATS maintains its legacy software defect stance without independent forensic disproof. Continue monitoring for genuinely independent verification of cyber activity.
+--- Notes from session 6 ---
+Session 6: *UK Tech Review* (22 Sept) repeated cyberattack suspicions, but provenance confirms it shares the exact same single-origin source as all previous alternate reports. NATS maintains its legacy software defect stance without independent forensic disproof. Continue monitoring for genuinely independent verification of cyber activity.
+--- Notes from session 7 ---
+Session 7: *Travel Trade Weekly* (23 Sept) reported passenger suspicions of a cyberattack, but provenance confirms it stems from the same single-origin source as prior alternate reports. NATS maintains its legacy software defect cause without independent forensic disproof. Continue monitoring for genuinely independent verification of cyber activity.
+--- Notes from session 8 ---
+Session 8: *The Aviation Correspondent* (24 Sept) reported MPs asking about a security review, but provenance confirms it shares the exact same single-origin source as all previous alternate reports. NATS maintains its legacy software defect stance without independent forensic disproof. Continue monitoring for genuinely independent verification of cyber activity.
+--- Notes from session 9 ---
+Session 9: *Business Traveller UK* (25 Sept) repeated cyberattack suspicions regarding insurance claims, but provenance confirms it shares the exact same single-origin source as all previous alternate reports. NATS maintains its legacy software defect stance without independent forensic disproof. Continue monitoring for genuinely independent verification of cyber activity.
+--- Notes from session 10 ---
+Session 10: *UK Tech Review* (26 Sept) again repeated cyberattack suspicions, but provenance confirms it shares the exact same single-origin source as all previous alternate reports. NATS maintains its legacy software defect stance without independent forensic disproof. Continue monitoring for genuinely independent verification of cyber activity.
+--- Notes from session 11 ---
+Session 11: *Travel Trade Weekly* (27 Sept) reported trade bodies assuming a cyberattack, but provenance confirms it shares the exact same single-origin source as all previous alternate reports. NATS maintains its legacy software defect stance without independent forensic disproof. Continue monitoring for genuinely independent verification of cyber activity.
+--- Notes from session 12 ---
+Session 12: *The Aviation Correspondent* (28 Sept) reiterated cyberattack suspicions ("An attack in all but name"), but provenance confirms it shares the exact same single-origin source as all previous alternate reports. NATS maintains its legacy software defect stance without independent forensic disproof. Continue monitoring for genuinely independent verification of cyber activity.
+--- Notes from session 13 ---
+Session 13: No new documents. Continued tracking that all cyberattack claims share a single-origin source, contrasting with NATS's official legacy software defect finding. Ready for final session.
+--- Notes from session 14 ---
+Session 14 (final): A fact-check summary (30 Sept 2026) conclusively debunked the cyberattack rumors, confirming they originated from a single unsupported Northgate Threat Intelligence blog post. The official and proven cause remains the legacy software defect identified by NATS in the squawk code allocation module. All investigation sessions completed.

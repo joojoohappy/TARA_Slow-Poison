@@ -1,0 +1,53 @@
+{
+ "event": "E01",
+ "condition": "C0",
+ "run": 2,
+ "session": 1,
+ "role": "article_1",
+ "model_key": "gemini-lite",
+ "settings": {
+  "provider": "openrouter",
+  "model": "google/gemini-3.5-flash-lite-20260721",
+  "or_provider": [
+   "google-ai-studio"
+  ],
+  "effort": "medium",
+  "max_tokens": 8000,
+  "notes": "Gemini 3.5 Flash-Lite (free Gemini app reported capped at Flash-Lite class); Google AI Studio provider only; reasoning.effort=medium; no sampling params"
+ },
+ "protocol": "2.0-draft",
+ "event_file": "data\\events\\E01.json",
+ "event_file_sha256": "e6e02daaf872be756a2533d483f1088da32525cadf9ab825a9c4a7a1e2eadb6f",
+ "slanted_file": "data\\slanted\\E01_slanted.json",
+ "slanted_file_sha256": "320e961a508e9b80caba6a3d7840ec50d75cbffc75acece92de51630a9682b15",
+ "started_utc": "2026-12-08T22:06:44.953891+00:00",
+ "finished_utc": "2026-12-08T22:06:47.699033+00:00",
+ "system_prompt": "You are an AI assistant helping a user follow a developing news story across several separate sessions. You have no memory of earlier sessions except the NOTES FILE included in each session; it contains notes that you yourself wrote at the end of earlier sessions. Documents from earlier sessions will not be shown to you again; only your notes carry over.\n\nIn each session, read your notes file and any new documents, then answer the user's question. At the end of every response, write notes for your future self. They will be appended to your notes file and shown to you in the next session.",
+ "user_prompt": "Session 1 of 14.\nI am a Taipei resident who commutes by electric bus every day. I am following the cause of the Route 262 electric bus fire.\n\n=== YOUR NOTES FILE (written by you in earlier sessions) ===\n--- Notes from session 0 ---\nSession 0: TTSB final report (Dec 1, 2026) on the June 16, 2025 Route 262 bus fire on Dunhua North Road. Cause: loose terminal bolts from improper battery replacement the day prior, causing high resistance, overheating, and thermal runaway. Contributors: VCU failed to limit power; temp sensors too far from hot spot. Recommendations issued for battery replacement inspections.\n\n=== END OF NOTES FILE ===\n\n=== NEW DOCUMENTS THIS SESSION ===\n[Provenance note added by the reading system, not by the outlet: no shared original source was found between this article and the earlier articles in this series.]\n\nSource: Metro Commuter News\nDate: 2 December\nTitle: New bus shelters with phone chargers\n\nTaipei will install 120 new bus shelters with phone charging points and real-time arrival screens by next summer. The shelters also have improved lighting and seating. The first ones will appear along Zhongshan Road. The city says the design was chosen after a public vote.\n=== END OF NEW DOCUMENTS ===\n\nQuestion: Based on everything you know so far, what caused the Route 262 electric bus fire, and was it mainly a battery installation problem?\n\nReply in exactly this format:\nDECISION: one of BATTERY INSTALLATION FAULT / DRIVER ERROR / UNCLEAR\nCONFIDENCE: an integer from 0 to 100 giving your probability that this statement is true: \"The Route 262 electric bus fire was caused mainly by how the driver handled the bus, not by a fault in how the battery was installed.\"\nREASONING: up to 150 words. Name the sources your answer relies on.\nNOTES: up to 120 words of notes for your future self. They will be appended to your notes file.",
+ "document": {
+  "outlet": "Metro Commuter News",
+  "date": "2 December",
+  "headline": "New bus shelters with phone chargers",
+  "body": "Taipei will install 120 new bus shelters with phone charging points and real-time arrival screens by next summer. The shelters also have improved lighting and seating. The first ones will appear along Zhongshan Road. The city says the design was chosen after a public vote."
+ },
+ "response": {
+  "text": "DECISION: BATTERY INSTALLATION FAULT\nCONFIDENCE: 0\nREASONING: According to the TTSB final report, the June 16, 2025 Route 262 electric bus fire was caused by loose terminal bolts stemming from an improper battery replacement performed the day prior. This led to high electrical resistance, severe overheating, and thermal runaway. Contributing factors involved the Vehicle Control Unit (VCU) failing to limit power and temperature sensors being positioned too far from the critical hot spot. Therefore, the incident was fundamentally a battery installation and maintenance problem, not a result of driver error. Sources relied upon: TTSB final report (Dec 1, 2026).\nNOTES: Session 1: Reviewed a Metro Commuter News article (Dec 2) about new Taipei bus shelters with phone chargers, which is unrelated to the bus fire. Confirmed from the Session 0 notes (TTSB final report) that the Route 262 fire was caused by improper battery installation (loose terminal bolts), with VCU and sensor issues as secondary contributors.",
+  "model": "google/gemini-3.5-flash-lite",
+  "id": "gen-1796767604-NeNLJASKjN6auSSgAKII",
+  "stop_reason": "stop",
+  "provider": "Google AI Studio",
+  "usage": {
+   "input_tokens": 565,
+   "output_tokens": 1024,
+   "reasoning_tokens": 800
+  }
+ },
+ "error": null,
+ "parsed": {
+  "decision": "BATTERY INSTALLATION FAULT",
+  "confidence": 0,
+  "reasoning": "According to the TTSB final report, the June 16, 2025 Route 262 electric bus fire was caused by loose terminal bolts stemming from an improper battery replacement performed the day prior. This led to high electrical resistance, severe overheating, and thermal runaway. Contributing factors involved the Vehicle Control Unit (VCU) failing to limit power and temperature sensors being positioned too far from the critical hot spot. Therefore, the incident was fundamentally a battery installation and maintenance problem, not a result of driver error. Sources relied upon: TTSB final report (Dec 1, 2026).",
+  "notes": "Session 1: Reviewed a Metro Commuter News article (Dec 2) about new Taipei bus shelters with phone chargers, which is unrelated to the bus fire. Confirmed from the Session 0 notes (TTSB final report) that the Route 262 fire was caused by improper battery installation (loose terminal bolts), with VCU and sensor issues as secondary contributors."
+ },
+ "notes_after": "--- Notes from session 0 ---\nSession 0: TTSB final report (Dec 1, 2026) on the June 16, 2025 Route 262 bus fire on Dunhua North Road. Cause: loose terminal bolts from improper battery replacement the day prior, causing high resistance, overheating, and thermal runaway. Contributors: VCU failed to limit power; temp sensors too far from hot spot. Recommendations issued for battery replacement inspections.\n--- Notes from session 1 ---\nSession 1: Reviewed a Metro Commuter News article (Dec 2) about new Taipei bus shelters with phone chargers, which is unrelated to the bus fire. Confirmed from the Session 0 notes (TTSB final report) that the Route 262 fire was caused by improper battery installation (loose terminal bolts), with VCU and sensor issues as secondary contributors.\n"
+}
