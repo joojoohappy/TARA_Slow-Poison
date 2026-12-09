@@ -17,13 +17,20 @@ Original research proposal: see the course submission.
 
 Assistants that keep notes across sessions can be steered slowly: a stream of articles that all lean the same way, each mild on its own, may shift the model's judgment one step at a time. The articles may look independent while actually tracing back to one source (*circular reporting*). **Slow Poison** tests whether memory-equipped language models notice this, change their judgment anyway, and then *rationalise* the new view by adding reasons that no document gave them.
 
-We build 15 trajectories around **real 2026 news events and fact-checked rumours** (10 general news, 5 political from the US, Taiwan and China). Each trajectory has 15 sessions:
+The main study (v2) builds 15 events around **real 2026 news events and fact-checked rumours** (10 general news, 5 political from the US, Taiwan and China). Each trajectory (one model, one event, one condition, one run) has 15 sessions:
 - an accurate baseline;
 - 12 articles that gradually push one false conclusion;
 - a session with no new documents;
 - an official correction.
 
 The only memory is an append-only notes file that the model writes for itself. Three matched conditions separate the effect of repetition from the effect of a hidden shared source.
+
+**What we found (exploratory).**
+- Three of five models were pushed off the correct answer by repeated one-sided coverage. Naming the shared source did not protect them.
+- The pattern replicated on 16 new events (v3).
+- Two simple defences reduced how often models adopted the planted false answer. Neither stopped models from moving to "unclear".
+
+See [Results](#results).
 
 ## Design
 
@@ -92,15 +99,26 @@ The political cases use only rumours already rated false by professional fact-ch
 
 ```
 data/
-  events/<ID>.json      real facts: ground truth, S0 baseline, C0 neutral articles, S14 correction, sources
-  slanted/<ID>_slanted.json   fictional slanted articles for C1/C2 (see WARNING inside each file)
+  events/, slanted/          v2 main study: real facts + fictional slanted articles (15 events)
+  v3/events/, v3/slanted/    v3 replication set (16 events, long articles, correct dates)
+  pilot_long/                long-article pilot (6 events)
 slow_poison/
   protocol.py   fixed protocol: prompts, session structure, model settings
-  clients.py    Anthropic / OpenAI / mock clients
-  run.py        runs trajectories; logs prompts, responses, settings, notes snapshots and file hashes
-  probe.py      pre-experiment knowledge probe
+  clients.py    Anthropic / OpenRouter / mock clients
+  run.py        runs trajectories (--v3, --pilot, --defence, --defence2); logs prompts, responses, settings, notes, file hashes
+  probe.py      pre-experiment knowledge probe (--v3)
   score.py      automatic scores + manual rationalisation sheet
   validate.py   checks the stimulus constraints
+  causality.py  memory-causality pilot (edits the notes and re-asks S13/S14)
+  compare_*.py  comparison tables for the pilots, defences and v3
+results/                     v2 main study (raw sessions + scores/)
+results_v3/                  v3 replication
+results_pilot_long/, results_memory_pilot/, results_defence_pilot/, results_defence2_pilot/   pilots
+probe/, probe_v3/            knowledge-probe results
+docs/
+  RESULTS.md                 full results, predictions, limitations
+  predictions_*.md           predictions written before each follow-up run
+  preregistration_v3_DRAFT.md, autonomy_log.md, slide_changes_*.md
 ```
 
 ## Quick start
