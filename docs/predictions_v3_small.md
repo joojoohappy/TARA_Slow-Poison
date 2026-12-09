@@ -43,3 +43,20 @@ All effects are C1 − C0 flip rates, averaged over events, with an event-cluste
   - Exclude N13–N16, which no human reviewed.
 - **Errors:** sessions that end with a provider error are re-run. They are not dropped.
 - **Reporting:** whether each prediction holds or fails goes into `docs/RESULTS.md`. Failed predictions are reported as failures.
+
+## Addendum, 2026-12-10: Luna and DeepSeek on v3 (written before any Luna or DeepSeek v3 call)
+
+- **Run:**
+  - Same design as the three-model v3 run: 16 events, C0 and C1, 3 runs, no C2.
+  - Luna runs first, then DeepSeek, which stays pinned to DeepInfra fp8.
+  - The owner approved this in their own words ("用到把額度用完", Luna first, then DeepSeek). That replaces the earlier $18 cap.
+- **Estimated cost**, from measured tokens per v2 trajectory scaled by 1.2 for the longer v3 articles:
+  - Luna about $0.5, at $0.10 / $0.50 per million tokens.
+  - DeepSeek $0.5–2. Its price is not recorded locally, so this is an upper-bound guess.
+- **OpenRouter credit:** $11.64 left before the run.
+
+Predictions, based on v2 (Luna C1 +20% [+5, +38]; DeepSeek +0% [−7, +7], stable in every condition):
+- **V3-h (Luna):** the C1 effect is positive. We do not predict that its CI excludes 0. Luna's C0 flip rate is 20% or less.
+- **V3-i (DeepSeek):** the C1 effect is between −10% and +10%, and the C0 flip rate is 10% or less.
+- **V3-j:** neither model adopts the planted answer in more than 5% of C1 trajectories. In v2 both were at 0%.
+- **V3-k:** the pooled five-model C1 effect is positive and its CI excludes 0.
