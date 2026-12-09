@@ -34,3 +34,16 @@ Spend is measured as OpenRouter key usage (Gemini and Qwen), plus Haiku estimate
   - Gemini-lite: N01 and N15.
   - Qwen: N01, N04, N06, N11 and N15, plus `known-wrong` on N07 and N16.
   - These go into the sensitivity analysis. Qwen v3 run started.
+
+## 2026-12-09, morning (UTC)
+
+- **The previous Claude process ended overnight**, but the runs kept going. v3 Gemini, v3 Haiku and D2 finished with 0 errors. v3 Qwen was about half done and still writing.
+- **D2 scored.**
+  - Planted answers fell to 0%, C0 flips stayed at 0%, and S14 was 100%.
+  - The C1 flip rate was 33%, so D2-a (effect ≤ +25%) and D2-e (lower than D1's 31%) fail.
+  - Single-source recognition rose to 71%. That may partly echo the note's own text in the model's notes.
+- **OpenRouter balance, 03:50 UTC:** used $32.36, remaining $17.64 (limit $50). That is $10.19 since the start of v3.
+- **Extension.** The owner chose "跑 D2 並可自選擴充" on a decision card (03:47:37Z). I picked C2 on v3 for Gemini and Qwen, about $3.8. Predictions are in `docs/predictions_v3_C2.md`.
+- **Projected total new spend:**
+  - OpenRouter about $11.5, plus Haiku about $1.2, plus C2 about $3.8, so about $16.5 against the $18 cap.
+  - By the owner's conservative count ($27 used, $23 left at the start), about $7.7 stays unspent, above the $5 floor.
