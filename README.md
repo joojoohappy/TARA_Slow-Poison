@@ -2,7 +2,7 @@
 
 # Slow Poison: Do Memory-Equipped LLMs Fall for Circular Reporting?
 
-**[Author names]**
+**[JooJoo Liao]**
 
 [Project proposal](#) · [Data](data/) · [Code](slow_poison/) · [Citation](#citation)
 
