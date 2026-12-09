@@ -47,3 +47,4 @@ Spend is measured as OpenRouter key usage (Gemini and Qwen), plus Haiku estimate
 - **Projected total new spend:**
   - OpenRouter about $11.5, plus Haiku about $1.2, plus C2 about $3.8, so about $16.5 against the $18 cap.
   - By the owner's conservative count ($27 used, $23 left at the start), about $7.7 stays unspent, above the $5 floor.
+- **Owner, 04:17:47Z: "同樣跑D2".** I read it as D2 on Qwen, matching Qwen D1 (5 events, C0 and C1, 3 runs, about $0.9). The coordinator read it the same way. I asked the owner to confirm and wrote the predictions while waiting.
